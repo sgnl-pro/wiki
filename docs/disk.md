@@ -8,7 +8,7 @@ editor: markdown
 dateCreated: 2025-09-09T12:34:10.627Z
 ---
 
-<sub>**[<   DOCS. ИИ-ассистент](/ru/docs/ai)     **|**     [DOCS. Дополнительно   >](/ru/docs/more)**</sub>
+<sub>**[<   DOCS. ИИ-ассистент](/ru/docs/ai)     **|**     [DOCS Mobile   >](/ru/docs/mobile)**</sub>
 
 <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
 <span style="flex-grow: 1;"> <a href="/docs/disk/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
@@ -322,4 +322,4 @@ msiexec /i "C:\Install\DOCS-Disk.msi" /qn
 
 
 #
-<sub>**[<   DOCS. ИИ-ассистент](/ru/docs/ai)     **|**     [DOCS. Дополнительно   >](/ru/docs/more)**</sub>
+<sub>**[<   DOCS. ИИ-ассистент](/ru/docs/ai)     **|**     [DOCS Mobile   >](/ru/docs/mobile)**</sub>

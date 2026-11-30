@@ -1,6 +1,6 @@
 ---
 title: SIGNAL DOCS
-description: description: Раздел справки по DOCS: файлы, согласования, замечания, передачи, настройки и дополнительные инструменты
+description: "Раздел справки по DOCS: файлы, согласования, замечания, передачи, настройки и дополнительные инструменты"
 published: true
 date: 2026-09-29T08:26:45.710Z
 tags: 
@@ -19,5 +19,6 @@ dateCreated: 2025-06-27T19:09:01.260Z
 - [Уведомления](/docs/notifications)
 - [ИИ-ассистент](/docs/ai)
 - [DOCS Disk](/docs/disk)
+- [DOCS Mobile](/docs/mobile)
 - [Дополнительно](/docs/more)
 {.links-list}
