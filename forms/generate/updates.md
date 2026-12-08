@@ -21,6 +21,11 @@ dateCreated: 2026-08-20T16:22:32.342Z
 :hammer_and_wrench: — исправление ошибок
 
 ----
+**[2026.22](/general/updates/2026-22)** ^08.12.2026^
+
+:sparkles: В [шаблонах DOCX](/forms/generate#directory-data) доступны ГОСТ или ТУ материала через `MaterialStandard` и связанные нормативные документы вида работ через `WorkTypeNtd`.
+
+----
 **[2026.21](/general/updates/2026-21)** ^23.11.2026^
 
 :sparkles: В [шаблоны DOCX](/forms/generate#system-properties) можно подставлять системные данные связанных форм, свойства пользователей и начало и конец интервала бронирования.

@@ -330,6 +330,15 @@ Email последнего редактора | `{{_form.modifiedBy.email}}` | `
 | `WorkTypeType` | Тип |
 | `WorkTypeUnit` | Единица измерения |
 | `WorkTypeUnitPrice` | Стоимость за единицу |
+| `WorkTypeNtd` | Массив связанных нормативных документов со свойствами из таблицы «НТД» |
+
+Чтобы вывести шифр и название каждого НТД для одиночного поля вида работ `workType`, используйте цикл:
+
+```text
+{{#workType.WorkTypeNtd}}
+{{NtdCode}} — {{NtdName}}
+{{/workType.WorkTypeNtd}}
+```
 
 ###### Материалы
 
@@ -340,6 +349,7 @@ Email последнего редактора | `{{_form.modifiedBy.email}}` | `
 | `MaterialType` | Тип |
 | `MaterialUnit` | Единица измерения |
 | `MaterialUnitPrice` | Стоимость за единицу |
+| `MaterialStandard` | ГОСТ или ТУ материала. Например, `{{material.MaterialStandard}}` для поля `material` |
 
 ###### НТД
 
