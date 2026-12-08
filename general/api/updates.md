@@ -27,7 +27,7 @@ dateCreated: 2026-08-27T17:14:26.407Z
 
 :fire: Для [SIGNAL Viewer](/general/api#reference-models) добавили запуск конвертации версии файла, получение состояния и временных ссылок на результат.
 
-:sparkles: Начиная с версии 2026.22.1, [API FORMS](/general/api#reference-forms) возвращает этапы последнего прохождения формы и их типы.
+:sparkles: [API FORMS](/general/api#reference-forms) возвращает этапы последнего прохождения формы и их типы.
 
 ----
 **[2026.21](/general/updates/2026-21)** ^23.11.2026^
