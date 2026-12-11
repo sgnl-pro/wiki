@@ -2,7 +2,7 @@
 title: FORMS. Библиотека форм — История изменений
 description: Изменения состава библиотеки, полей, ключей и схем связей форм
 published: true
-date: 2026-12-11T06:25:32.000Z
+date: 2026-12-11T06:51:08.000Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-21T10:00:00.935Z

@@ -2,7 +2,7 @@
 title: FORMS. Библиотека форм
 description: Рабочие типы форм, их поля и ключи для шаблонов DOCX. Пример связей форм при подготовке АОСР
 published: true
-date: 2026-12-11T06:25:32.000Z
+date: 2026-12-11T06:51:08.000Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-21T09:59:55.435Z
@@ -26,8 +26,8 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 Состав связей, обязательность и условия заполнения зависят от [настроек полей](/forms/builder). Нажмите на схему, чтобы открыть её в полном размере.
 
-<a href="/forms/library/links-aosr.svg" target="_blank" rel="noopener">
-<img src="/forms/library/links-aosr.svg" alt="Пример связей форм для подготовки акта освидетельствования скрытых работ: источники данных, генерация документов и подписание файлов" width="1200" style="max-width: 100%; height: auto;">
+<a href="/%D0%B0%D0%BE%D1%81%D1%80_%E2%80%94_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B8_%D0%B8_%D0%BF%D1%80%D0%B5%D1%84%D0%B8%D0%BA%D1%81%D1%8B.svg" target="_blank" rel="noopener">
+<img src="/%D0%B0%D0%BE%D1%81%D1%80_%E2%80%94_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B8_%D0%B8_%D0%BF%D1%80%D0%B5%D1%84%D0%B8%D0%BA%D1%81%D1%8B.svg" alt="Пример связей форм для подготовки акта освидетельствования скрытых работ: источники данных, генерация документов и подписание файлов" width="1200" style="max-width: 100%; height: auto;">
 </a>
 
 Подробнее: [генерация документов](/forms/generate), [согласование и подписание файлов](/docs/reviews).
