@@ -2,7 +2,7 @@
 title: TOOLS. Согласование
 description: 
 published: true
-date: 2026-12-14T13:40:32.403Z
+date: 2026-12-14T13:42:03.480Z
 tags: tools
 editor: markdown
 dateCreated: 2025-09-21T11:29:02.534Z
