@@ -1,8 +1,8 @@
 ---
 title: Insp-admin
 description: 
-published: true
-date: 2026-11-10T08:55:47.211Z
+published: false
+date: 2026-12-18T15:30:53.966Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-10T07:52:06.190Z
