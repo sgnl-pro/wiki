@@ -1,8 +1,8 @@
 ---
 title: Vvedenie
 description: 
-published: true
-date: 2026-11-10T08:57:56.216Z
+published: false
+date: 2026-12-18T15:31:11.466Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-10T07:51:25.182Z
