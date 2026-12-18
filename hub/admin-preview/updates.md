@@ -1,11 +1,11 @@
 ---
 title: HUB. Администратор — История изменений (копия)
-description:
-published: true
-date: 2026-09-15T11:11:31.128Z
+description: 
+published: false
+date: 2026-12-18T15:30:51.137Z
 tags: hub
 editor: markdown
-dateCreated: 2026-09-15T11:11:31.128Z
+dateCreated: 2026-09-15T12:07:23.380Z
 ---
 
 <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
