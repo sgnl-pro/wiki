@@ -19,7 +19,7 @@ dateCreated: 2025-10-16T13:16:45.534Z
 <div class="toc-grid">
   <!-- 1. Офисные документы -->
   <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#1-офисные-документы">1. Офисные документы</a></h4>
+    <h4 class="toc-card-title"><a href="#viewer-office">1. Офисные документы</a></h4>
     <ul class="toc-list">
       <li><a href="#office"><span class="toc-badge">1.1</span> Работа с DOCX, XLSX, PPTX</a></li>
       <li><a href="#mpp"><span class="toc-badge">1.2</span> Создание графиков MPP</a></li>
@@ -28,7 +28,7 @@ dateCreated: 2025-10-16T13:16:45.534Z
 
   <!-- 2. CAD -->
   <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#2-cad">2. CAD</a></h4>
+    <h4 class="toc-card-title"><a href="#viewer-cad">2. CAD</a></h4>
     <ul class="toc-list">
       <li><a href="#bim"><span class="toc-badge">2.1</span> Просмотр BIM-моделей</a></li>
       <li><a href="#signal-navigation">Управление SIGNAL Viewer</a></li>
@@ -44,7 +44,7 @@ dateCreated: 2025-10-16T13:16:45.534Z
 
   <!-- 3. PDF -->
   <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#3-pdf">3. PDF</a></h4>
+    <h4 class="toc-card-title"><a href="#viewer-pdf">3. PDF</a></h4>
     <ul class="toc-list">
       <li><a href="#pdf"><span class="toc-badge">3.1</span> Просмотр PDF</a></li>
       <li><a href="#drawingCompare"><span class="toc-badge">3.2</span> Сравнение PDF</a></li>
@@ -53,7 +53,7 @@ dateCreated: 2025-10-16T13:16:45.534Z
 
   <!-- 4. Прочее -->
   <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#4-прочее">4. Прочее</a></h4>
+    <h4 class="toc-card-title"><a href="#viewer-other">4. Прочее</a></h4>
     <ul class="toc-list">
       <li><a href="#xml"><span class="toc-badge">4.1</span> Создание документов XML</a></li>
       <li><a href="#markdown"><span class="toc-badge">4.2</span> Создание интерактивных справок</a></li>
@@ -68,6 +68,7 @@ dateCreated: 2025-10-16T13:16:45.534Z
 
   
 ## 1. Офисные документы
+<span id="viewer-office"></span>
 
   
 SIGNAL поддерживает форматы файлов Microsoft Office в двух просмотрщиках - Collabora и MS Office. Первый просмотрщик также поддерживает и редактуру документа прямо в браузере.
@@ -132,6 +133,7 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
   
   
 ## 2. CAD
+<span id="viewer-cad"></span>
 ### Вкладки {.tabset}
 
   
@@ -403,6 +405,7 @@ SIGNAL DOCS имеет возможность работы с облаками �
   
   
 ## 3. PDF
+<span id="viewer-pdf"></span>
 ### Вкладки {.tabset}
 
 #### 3.1. Просмотр PDF
@@ -567,6 +570,7 @@ SIGNAL DOCS имеет возможность работы с облаками �
   
   
 ## 4. Прочее
+<span id="viewer-other"></span>
 ### Вкладки {.tabset}
   
   
