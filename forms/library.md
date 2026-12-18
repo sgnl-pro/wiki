@@ -2,7 +2,7 @@
 title: FORMS. Библиотека форм
 description: "Поля и ключи для шаблонов DOCX, связи между формами и пошаговые инструкции по ОЖР, АОСР, вызовам и предписаниям строительного контроля"
 published: true
-date: 2026-12-18T14:14:44.006Z
+date: 2026-12-18T14:24:44.611Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-21T09:59:55.435Z
@@ -15,7 +15,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 В [перечень форм](#fields) входят рабочие типы из конструктора, в которых не больше 50 действующих полей. Тестовые, архивные и помеченные «в планах» типы в перечень не включены.
 
-### Пример связей форм {#links}
+### Пример связей форм {#form-links}
 
 На схеме показаны основные связи при подготовке **акта освидетельствования скрытых работ (АОСР)**. Внутри блока «Заполнение форм» стрелка направлена от источника данных к форме, в которой эти данные используются.
 
@@ -43,7 +43,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Справочники</h2></summary>
+<summary><h4>Справочники</h4></summary>
 
 <a id="form-materialy"></a>
 
@@ -151,7 +151,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Общие сведения</h2></summary>
+<summary><h4>Общие сведения</h4></summary>
 
 <a id="form-organizatsii"></a>
 
@@ -261,7 +261,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Проектирование</h2></summary>
+<summary><h4>Проектирование</h4></summary>
 
 <a id="form-znp-rd-maf"></a>
 
@@ -315,7 +315,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Документы ИД</h2></summary>
+<summary><h4>Документы ИД</h4></summary>
 
 <a id="form-is"></a>
 
@@ -417,7 +417,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Журналы общего управления</h2></summary>
+<summary><h4>Журналы общего управления</h4></summary>
 
 <a id="form-titulnyy-list-ozhr"></a>
 
@@ -607,7 +607,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Журналы геодезических работ и ГРО</h2></summary>
+<summary><h4>Журналы геодезических работ и ГРО</h4></summary>
 
 <a id="form-titulnyy-list-zhurnala-geodezicheskih-rabot"></a>
 
@@ -681,7 +681,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Журналы земляных, буровых и свайных работ</h2></summary>
+<summary><h4>Журналы земляных, буровых и свайных работ</h4></summary>
 
 <a id="form-titul-zhzr"></a>
 
@@ -979,7 +979,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Несущие конструкции и общестроительные работы</h2></summary>
+<summary><h4>Несущие конструкции и общестроительные работы</h4></summary>
 
 <a id="form-titulnye-listy-spetszhurnalov"></a>
 
@@ -1249,7 +1249,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Журналы трубопроводов и кабельных сетей</h2></summary>
+<summary><h4>Журналы трубопроводов и кабельных сетей</h4></summary>
 
 <a id="form-titul-zhst"></a>
 
@@ -1620,7 +1620,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Журналы лаборатории и неразрушающего контроля</h2></summary>
+<summary><h4>Журналы лаборатории и неразрушающего контроля</h4></summary>
 
 <a id="form-titul-zhnk"></a>
 
@@ -1761,7 +1761,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Акты ИД</h2></summary>
+<summary><h4>Акты ИД</h4></summary>
 
 <a id="form-aosr"></a>
 
@@ -2112,7 +2112,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Сопровождение строительства</h2></summary>
+<summary><h4>Сопровождение строительства</h4></summary>
 
 <a id="form-dokumenty"></a>
 
@@ -2282,7 +2282,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Строительный контроль</h2></summary>
+<summary><h4>Строительный контроль</h4></summary>
 
 <a id="form-zapisi-zhurnala-vyzova"></a>
 
@@ -2527,7 +2527,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Организационные документы</h2></summary>
+<summary><h4>Организационные документы</h4></summary>
 
 <a id="form-sotrudniki"></a>
 
@@ -2705,7 +2705,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Финансовые документы</h2></summary>
+<summary><h4>Финансовые документы</h4></summary>
 
 <a id="form-dogovor-podryada"></a>
 
@@ -2760,7 +2760,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Структура объекта</h2></summary>
+<summary><h4>Структура объекта</h4></summary>
 
 <a id="form-korpus"></a>
 
@@ -2815,7 +2815,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 
 <details>
 
-<summary><h2>Журнал авторского надзора</h2></summary>
+<summary><h4>Журнал авторского надзора</h4></summary>
 
 <a id="form-titul-zhan"></a>
 
@@ -2920,7 +2920,7 @@ dateCreated: 2026-10-21T09:59:55.435Z
 | Инженер ПТО, производитель работ | [Указать участников](#participants), [оформить расход материалов](#materials), [заполнить ОЖР](#ozhr) и [создать акт](#create-act) |
 | Проверяющий и подписант | [Проверить документ](#check-act), [открыть комплект](#package) и [подписать файлы](#signing) |
 
-В примере показан демопроект ЖК «СИГНАЛ». Состав полей, шаблоны и ответственные зависят от настроек вашего проекта. На первой вкладке можно посмотреть [схему связей форм](#links).
+В примере показан демопроект ЖК «СИГНАЛ». Состав полей, шаблоны и ответственные зависят от настроек вашего проекта. На первой вкладке можно посмотреть [схему связей форм](#form-links).
 
 ### Администрирование проекта {#administration}
 

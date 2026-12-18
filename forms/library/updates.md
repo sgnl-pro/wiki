@@ -2,7 +2,7 @@
 title: FORMS. Библиотека форм — История изменений
 description: Изменения библиотеки форм, полей, ключей для шаблонов и пошаговых инструкций
 published: true
-date: 2026-12-18T14:14:44.006Z
+date: 2026-12-18T14:24:44.611Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-21T10:00:00.935Z
@@ -23,7 +23,7 @@ dateCreated: 2026-10-21T10:00:00.935Z
 ----
 **Библиотека и инструкции по заполнению форм** ^18.12.2026^
 
-:sparkles: Объединили библиотеку и примеры работы с формами на одной странице. На первой вкладке сохранили [схему связей](/forms/library#links) и [перечень форм с ключами для шаблонов](/forms/library#fields).
+:sparkles: Объединили библиотеку и примеры работы с формами на одной странице. На первой вкладке сохранили [схему связей](/forms/library#form-links) и [перечень форм с ключами для шаблонов](/forms/library#fields).
 
 - На вкладке [«ОЖР и АОСР»](/forms/library#aosr) собрали инструкции по [настройке проекта](/forms/library#access), [выбору источников данных](/forms/library#sources), [ведению ОЖР](/forms/library#ozhr) и [подготовке АОСР](/forms/library#create-act). Показали, как [отправить комплект](/forms/library#package) и [подписать файлы в DOCS](/forms/library#signing).
 - В [раздел «Администрирование проекта»](/forms/library#administration) включили таблицы [«Поля и шаблоны»](/forms/library#templates). Показали, как проверить [представителей](/forms/library#representatives), [пункты 1–7 акта](/forms/library#act-fields) и [разделы ОЖР](/forms/library#title-fields) по полям исходных форм.
