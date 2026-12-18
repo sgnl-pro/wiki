@@ -2,13 +2,13 @@
 title: FORMS. Библиотека форм
 description: Рабочие типы форм, их поля и ключи для шаблонов DOCX. Пример связей форм при подготовке АОСР
 published: true
-date: 2026-12-16T10:23:20.000Z
+date: 2026-12-18T13:43:29.000Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-21T09:59:55.435Z
 ---
 
-<sub>**[<   FORMS. Генерация документов](/forms/generate)     **|**     [DASHBOARD. Введение   >](/ru/dash/intro)**</sub>
+<sub>**[<   FORMS. Генерация документов](/forms/generate)     **|**     [FORMS. Примеры работы с формами   >](/ru/forms/examples)**</sub>
 
 <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
 <span style="flex-grow: 1;"> <a href="/forms/library/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений перечня форм)</a></span>
@@ -30,7 +30,9 @@ dateCreated: 2026-10-21T09:59:55.435Z
 <img src="/%D0%B0%D0%BE%D1%81%D1%80_%E2%80%94_%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%B8_%D0%B8_%D0%BF%D1%80%D0%B5%D1%84%D0%B8%D0%BA%D1%81%D1%8B.svg" alt="Пример связей форм для подготовки акта освидетельствования скрытых работ: источники данных, генерация документов и подписание файлов" width="1200" style="max-width: 100%; height: auto;">
 </a>
 
-Подробнее: [генерация документов](/forms/generate), [согласование и подписание файлов](/docs/reviews).
+В [пошаговой инструкции](/forms/examples#aosr) показано, как настроить проект, заполнить ОЖР и подписать АОСР в DOCS. В [таблицах полей и шаблонов](/forms/examples#templates) можно проверить, откуда в акт попадают фамилии представителей, работы, материалы и приложения.
+
+См. также [генерацию документов](/forms/generate) и [согласование и подписание файлов](/docs/reviews).
 
 ## Поля и ключи для шаблонов {#fields}
 
@@ -2911,4 +2913,4 @@ dateCreated: 2026-10-21T09:59:55.435Z
 </details>
 
 ---
-<sub>**[<   FORMS. Генерация документов](/forms/generate)     **|**     [DASHBOARD. Введение   >](/ru/dash/intro)**</sub>
+<sub>**[<   FORMS. Генерация документов](/forms/generate)     **|**     [FORMS. Примеры работы с формами   >](/ru/forms/examples)**</sub>
