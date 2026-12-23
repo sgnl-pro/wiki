@@ -14,9 +14,10 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 Раскройте название урока, чтобы посмотреть видео в справке. Под плеером можно выбрать другую площадку.
 
-[DOCS для пользователя](#docs-user) · [DOCS для администратора проекта](#docs-admin) · [DOCS Disk и DOCS Mobile](#docs-apps) · [HUB](#hub)
+# Вкладки {.tabset}
 
-## DOCS для пользователя {#docs-user}
+## DOCS для пользователя
+<span id="docs-user"></span>
 
 <details class="signal-video" style="margin: 0 0 0.75em;">
 <summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Часть I. Вход в проект и права доступа к папкам</strong> · 11:31</summary>
@@ -66,7 +67,8 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 </details>
 
-## DOCS для администратора проекта {#docs-admin}
+## DOCS для администратора проекта
+<span id="docs-admin"></span>
 
 <details class="signal-video" style="margin: 0 0 0.75em;">
 <summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Часть I. Создание проекта, добавление пользователей, права на папки и работа с файлами</strong> · 12:08</summary>
@@ -108,7 +110,8 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 </details>
 
-## DOCS Disk и DOCS Mobile {#docs-apps}
+## DOCS Disk и DOCS Mobile
+<span id="docs-apps"></span>
 
 <details class="signal-video" style="margin: 0 0 0.75em;">
 <summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Работа с DOCS Disk в Проводнике Windows</strong> · 1:58</summary>
@@ -126,7 +129,8 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 </details>
 
-## HUB {#hub}
+## HUB
+<span id="hub"></span>
 
 <details class="signal-video" style="margin: 0 0 0.75em;">
 <summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Регистрация пользователей, выдача лицензий и создание компании в HUB</strong> · 10:27</summary>
@@ -136,7 +140,8 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 </details>
 
+#
+
 [Все видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/)
 
-#
 <sub>**[<   SIGNAL. Частые вопросы](/ru/general/faq)     **|**     [SIGNAL. Поддержка   >](/ru/general/support)**</sub>
