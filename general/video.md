@@ -2,7 +2,7 @@
 title: Видеоинструкции
 description: Работа в DOCS, настройка проектов, приложения DOCS Disk и DOCS Mobile, администрирование HUB
 published: true
-date: 2026-12-23T08:17:49.068Z
+date: 2026-12-23T08:41:11.856Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-23T08:17:49.068Z
@@ -15,6 +15,17 @@ dateCreated: 2026-12-23T08:17:49.068Z
 Раскройте название урока, чтобы посмотреть видео в справке. Под плеером можно выбрать другую площадку.
 
 # Вкладки {.tabset}
+  
+## HUB
+<span id="hub"></span>
+
+<details class="signal-video" style="margin: 0 0 0.75em;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Регистрация пользователей, выдача лицензий и создание компании в HUB</strong> · 10:27</summary>
+<iframe src="https://rutube.ru/play/embed/bc30683a2ead5fb4eecf1e87e80383a4?autoplay=false" title="Регистрация пользователей, выдача лицензий и создание компании в HUB" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/bc30683a2ead5fb4eecf1e87e80383a4/) · [Telegram](https://t.me/signal_docs/188) · [YouTube](https://youtu.be/vHpK0phOz4w) · [VK](https://vk.com/video-223002264_456239031)
+
+</details>
 
 ## DOCS для пользователя
 <span id="docs-user"></span>
@@ -126,17 +137,6 @@ dateCreated: 2026-12-23T08:17:49.068Z
 <iframe src="https://rutube.ru/play/embed/7c98ac2ad6e19c6202e22ce343d85cfe?autoplay=false" title="Работа с замечаниями в DOCS Mobile без интернета" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
 
 [Открыть на RUTUBE](https://rutube.ru/video/7c98ac2ad6e19c6202e22ce343d85cfe/) · [Telegram](https://t.me/signal_docs/521)
-
-</details>
-
-## HUB
-<span id="hub"></span>
-
-<details class="signal-video" style="margin: 0 0 0.75em;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Регистрация пользователей, выдача лицензий и создание компании в HUB</strong> · 10:27</summary>
-<iframe src="https://rutube.ru/play/embed/bc30683a2ead5fb4eecf1e87e80383a4?autoplay=false" title="Регистрация пользователей, выдача лицензий и создание компании в HUB" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
-
-[Открыть на RUTUBE](https://rutube.ru/video/bc30683a2ead5fb4eecf1e87e80383a4/) · [Telegram](https://t.me/signal_docs/188) · [YouTube](https://youtu.be/vHpK0phOz4w) · [VK](https://vk.com/video-223002264_456239031)
 
 </details>
 
