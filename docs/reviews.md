@@ -613,8 +613,13 @@ dateCreated: 2025-09-09T12:22:52.543Z
 > Описанные здесь функции доступны только **Администратору проекта**
 > {.is-warning}
   
-> См. также видеоинструкцию по настройке маршрутов согласования [Telegram](https://t.me/signal_docs/223) [YouTube](https://youtu.be/sJSfiUyzFkM)	[Rutube](https://rutube.ru/video/private/2a701de2947896e9640b16a4b3ee289b/?p=DZVhkcrU6mNHRJL7Cej3pQ) [VK](https://vk.com/video-223002264_456239043)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Настройка маршрутов согласования</strong> · 9:42</summary>
+<iframe src="https://rutube.ru/play/embed/2a701de2947896e9640b16a4b3ee289b?autoplay=false" title="Настройка маршрутов согласования" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/2a701de2947896e9640b16a4b3ee289b/) · [Telegram](https://t.me/signal_docs/223) · [YouTube](https://youtu.be/sJSfiUyzFkM) · [VK](https://vk.com/video-223002264_456239043)
+
+</details>
 
 В настройках проекта вы можете создавать типы согласований, к каждому из которых назначать уровни доступа по ролям и маршруты согласований. В маршрутах настраиваются основные этапы согласования, этап нанесения штампа и/или QR, этапы подписания, а также копирование согласованных файлов и оповещение.
   

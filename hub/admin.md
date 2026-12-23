@@ -19,8 +19,13 @@ dateCreated: 2025-06-24T16:53:52.277Z
 > Для управления организацией и её настройками нужны права **Администратора** компании. Регистрация аккаунта и настройки собственного профиля доступны пользователю без этой роли.
 > {.is-warning}
   
-> См. также видеоинструкцию по администрированию SIGNAL HUB: **[Telegram](https://t.me/signal_docs/188) [YouTube](https://youtu.be/vHpK0phOz4w?si=Skqy6mQrakER48nM)	[Rutube](https://rutube.ru/video/bc30683a2ead5fb4eecf1e87e80383a4/?r=wd) [VK](https://vk.com/video-223002264_456239031)**
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Регистрация пользователей, выдача лицензий и создание компании в HUB</strong> · 10:27</summary>
+<iframe src="https://rutube.ru/play/embed/bc30683a2ead5fb4eecf1e87e80383a4?autoplay=false" title="Регистрация пользователей, выдача лицензий и создание компании в HUB" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/bc30683a2ead5fb4eecf1e87e80383a4/) · [Telegram](https://t.me/signal_docs/188) · [YouTube](https://youtu.be/vHpK0phOz4w) · [VK](https://vk.com/video-223002264_456239031)
+
+</details>
   
 <!-- Оглавление в виде карточек -->
 <div class="toc-grid">

@@ -16,8 +16,13 @@ dateCreated: 2025-06-24T17:30:45.102Z
   
 ----
   
-> См. также видеоинструкцию по авторизации и правам доступа: **[Telegram](https://t.me/signal_docs/255) [YouTube](https://youtu.be/m3YP_LYgpcM) [Rutube](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) [VK](https://vkvideo.ru/video-223002264_456239057)**
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Вход в проект и права доступа к папкам</strong> · 11:31</summary>
+<iframe src="https://rutube.ru/play/embed/e03d00bc13f1ec5f9a5349f4e0cf0c23?autoplay=false" title="Вход в проект и права доступа к папкам" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) · [Telegram](https://t.me/signal_docs/255) · [YouTube](https://youtu.be/m3YP_LYgpcM) · [VK](https://vkvideo.ru/video-223002264_456239057)
+
+</details>
 
 <div class="toc-card toc-green">
   <h4 class="toc-card-title"><a href="?toc_target=account#account">1. Регистрация и вход</a></h4>

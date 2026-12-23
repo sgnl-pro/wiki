@@ -142,8 +142,13 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 #### 2.1. Просмотр BIM-моделей
 ##### 2.1. Просмотр BIM-моделей {#bim}
   
-> См. также видеоинструкцию по работе с BIM моделями: [Telegram](https://t.me/signal_docs/316)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сборка BIM-моделей</strong> · 13:30</summary>
+<iframe src="https://rutube.ru/play/embed/f39934525e1ec6c4ac2b8e79101c6c75?autoplay=false" title="Просмотр и сборка BIM-моделей" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
+
+</details>
   
 > Среда общих данных SIGNAL DOCS поддерживает работу с цифровыми информационными моделями прямо в браузере вашего устройства. Просматривайте свойства элементов, комментируйте модели, а также сравнивайте их версии.
 {.is-info}  
@@ -252,8 +257,13 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 #### 2.2. Сборки BIM-моделей
 ##### 2.2. Сборки BIM-моделей {#assemblies}
   
-> См. также видеоинструкцию по работе с BIM моделями: [Telegram](https://t.me/signal_docs/316)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сборка BIM-моделей</strong> · 13:30</summary>
+<iframe src="https://rutube.ru/play/embed/f39934525e1ec6c4ac2b8e79101c6c75?autoplay=false" title="Просмотр и сборка BIM-моделей" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
+
+</details>
   
 В SIGNAL DOCS есть возможность собрать сводную модель проекта. Со сводной моделью также доступны инструменты замечаний и все стандартные инструменты просмотра BIM-моделей.
 
@@ -290,8 +300,13 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 #### 2.3. Сравнение BIM-моделей
 ##### 2.3. Сравнение BIM-моделей {#modelCompare}
   
-> См. также видеоинструкцию по работе с BIM моделями: [Telegram](https://t.me/signal_docs/316)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сборка BIM-моделей</strong> · 13:30</summary>
+<iframe src="https://rutube.ru/play/embed/f39934525e1ec6c4ac2b8e79101c6c75?autoplay=false" title="Просмотр и сборка BIM-моделей" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
+
+</details>
   
 Для перехода в режим сравнения нажмите 
 
@@ -412,8 +427,13 @@ SIGNAL DOCS имеет возможность работы с облаками �
 ##### 3.1. Просмотр PDF {#pdf}
 
 При работе с инструментом пометок рисуйте левой кнопкой мыши. Чтобы передвинуть лист, зажмите среднюю кнопку и перетащите его. После перемещения можно продолжить рисовать тем же инструментом.
-> См. также видеоинструкцию по работе с PDF: [Telegram](https://t.me/signal_docs/284) [YouTube](https://youtu.be/APrrvpOYETM)	[Rutube](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) [VK](https://vkvideo.ru/video-223002264_456239070)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сравнение PDF</strong> · 12:57</summary>
+<iframe src="https://rutube.ru/play/embed/6c121c69bdea591e00e8cee06e5cbdc1?autoplay=false" title="Просмотр и сравнение PDF" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) · [Telegram](https://t.me/signal_docs/284) · [YouTube](https://youtu.be/APrrvpOYETM) · [VK](https://vkvideo.ru/video-223002264_456239070)
+
+</details>
 
 > Наведитесь на инструмент, чтобы увидеть подсказку
 {.is-info}
@@ -506,8 +526,13 @@ SIGNAL DOCS имеет возможность работы с облаками �
 #### 3.2. Сравнение PDF
 ##### 3.2. Сравнение PDF {#drawingCompare}
 
-> См. также видеоинструкцию по работе с PDF: [Telegram](https://t.me/signal_docs/284) [YouTube](https://youtu.be/APrrvpOYETM)	[Rutube](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) [VK](https://vkvideo.ru/video-223002264_456239070)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сравнение PDF</strong> · 12:57</summary>
+<iframe src="https://rutube.ru/play/embed/6c121c69bdea591e00e8cee06e5cbdc1?autoplay=false" title="Просмотр и сравнение PDF" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) · [Telegram](https://t.me/signal_docs/284) · [YouTube](https://youtu.be/APrrvpOYETM) · [VK](https://vkvideo.ru/video-223002264_456239070)
+
+</details>
   
 Для перехода в режим сравнения нажмите
 

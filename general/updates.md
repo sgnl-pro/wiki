@@ -10,8 +10,11 @@ dateCreated: 2025-09-25T13:55:16.192Z
 
 <sub>**[<   SIGNAL. Поддержка](/ru/general/support)     **|**     [SIGNAL. Публичный API   >](/ru/general/api)**</sub>
 
-> См. также новости разработки в видеоформате: **[Telegram](https://t.me/signal_docs) [YouTube](https://youtube.com/playlist?list=PLtTaFDza_glCo_-5EBKg303YwiEXWG85K&si=mpVEam-DxdVom_dQ)	[Rutube](https://rutube.ru/plst/558794?r=wd) [VK](https://vkvideo.ru/playlist/-223002264_6)**
-> Для пользователей SIGNAL также доступен **[Telegram канал](https://t.me/+3JUq6QQyHkUyYzMy)** с информацией об этих и о более ранних обновлениях.
+> [Последние видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/) · [Плейлист «Обновления ПО»](https://rutube.ru/plst/558794/)
+>
+> Смотрите новости разработки в [Telegram](https://t.me/signal_docs), на [YouTube](https://youtube.com/playlist?list=PLtTaFDza_glCo_-5EBKg303YwiEXWG85K) и в [VK Видео](https://vkvideo.ru/playlist/-223002264_6).
+>
+> В [Telegram-канале для пользователей SIGNAL](https://t.me/+3JUq6QQyHkUyYzMy) собраны сообщения об этих и более ранних обновлениях.
 {.is-info}
 
 ---

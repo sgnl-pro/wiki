@@ -15,8 +15,13 @@ dateCreated: 2025-09-09T12:10:08.827Z
 </summary>
   
 ----
-> См. также видеоинструкцию по работе с замечаниями: **[Telegram](https://t.me/signal_docs/305) [YouTube](https://youtu.be/yON9Jtl_ifg)	[Rutube](https://rutube.ru/video/5adeaf2ce0acb999e8ff5b2568b5e6a8/) [VK](https://vkvideo.ru/video-223002264_456239085)**
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Замечания в документах и BIM-моделях</strong> · 14:01</summary>
+<iframe src="https://rutube.ru/play/embed/5adeaf2ce0acb999e8ff5b2568b5e6a8?autoplay=false" title="Замечания в документах и BIM-моделях" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/5adeaf2ce0acb999e8ff5b2568b5e6a8/) · [Telegram](https://t.me/signal_docs/305) · [YouTube](https://youtu.be/yON9Jtl_ifg) · [VK](https://vkvideo.ru/video-223002264_456239085)
+
+</details>
 
 
 <div class="toc-grid">
@@ -324,8 +329,13 @@ dateCreated: 2025-09-09T12:10:08.827Z
 ## 5. Реестр замечаний
 ###### 5. Реестр замечаний {#register}
   
-> См. также видеоинструкцию по работе с реестром замечаний: [Telegram](https://t.me/signal_docs/303) [YouTube](https://youtu.be/x99hg1513T0)	[Rutube](https://rutube.ru/video/fd149dcd26349dbe0b3f6243bea8bba4/) [VK](https://vkvideo.ru/video-223002264_456239083)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Реестр замечаний</strong> · 13:03</summary>
+<iframe src="https://rutube.ru/play/embed/fd149dcd26349dbe0b3f6243bea8bba4?autoplay=false" title="Реестр замечаний" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/fd149dcd26349dbe0b3f6243bea8bba4/) · [Telegram](https://t.me/signal_docs/303) · [YouTube](https://youtu.be/x99hg1513T0) · [VK](https://vkvideo.ru/video-223002264_456239083)
+
+</details>
   
 Все доступные пользователю замечания проекта отображаются в таблице раздела «Замечания».
 
@@ -372,8 +382,13 @@ dateCreated: 2025-09-09T12:10:08.827Z
 > Описанные здесь функции доступны только **Администратору проекта**
 > {.is-warning}
   
-> См. также видеоинструкцию по настройке замечаний и атрибутов: [Telegram](https://t.me/signal_docs/198) [YouTube](https://youtu.be/0ki2I6Tl2KE)	[Rutube](https://rutube.ru/video/ff98be6edbe568e45ddec40a0ebce695/) [VK](https://vk.com/wall-223002264_14)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Настройка типов замечаний и атрибутов</strong> · 12:02</summary>
+<iframe src="https://rutube.ru/play/embed/ff98be6edbe568e45ddec40a0ebce695?autoplay=false" title="Настройка типов замечаний и атрибутов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/ff98be6edbe568e45ddec40a0ebce695/) · [Telegram](https://t.me/signal_docs/198) · [YouTube](https://youtu.be/0ki2I6Tl2KE) · [VK](https://vk.com/wall-223002264_14)
+
+</details>
 
 Администратор проекта имеет доступ как к настройкам замечаний проекта, так и к редактированию любого замечания (см. [инструкцию по работе с замечаниями для пользователя](/ru/docs/issues)).
 
@@ -395,8 +410,13 @@ dateCreated: 2025-09-09T12:10:08.827Z
 #### 6.1. Доступы
 ###### 6.1. Доступы {#access}
 
-> См. также видеоинструкцию по ролевым доступам замечаний: [Telegram](https://t.me/signal_docs/208) [YouTube](https://youtu.be/X0aCckILkgc)	[Rutube](https://rutube.ru/video/df489d86a1ea6129a017b0d04bba640a/) [VK](https://vk.com/wall-223002264_19)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Доступ к замечаниям по ролям</strong> · 10:25</summary>
+<iframe src="https://rutube.ru/play/embed/df489d86a1ea6129a017b0d04bba640a?autoplay=false" title="Доступ к замечаниям по ролям" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/df489d86a1ea6129a017b0d04bba640a/) · [Telegram](https://t.me/signal_docs/208) · [YouTube](https://youtu.be/X0aCckILkgc) · [VK](https://vk.com/wall-223002264_19)
+
+</details>
 
 Доступ к типу замечания определяется ролью пользователя (см. [HUB. Администратор → Создание ролей](/ru/hub/admin)) и его назначением на замечание.
 

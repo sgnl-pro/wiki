@@ -262,8 +262,13 @@ dateCreated: 2025-09-09T09:17:01.781Z
 ## 3. Фильтрация
 ###### 3. Фильтрация {#filters}
   
-> См. также видеоинструкцию по работе с фильтрами, полям и атрибутам: [Telegram](https://t.me/signal_docs/259) [YouTube](https://youtu.be/FnXnPphpW18)	[Rutube](https://rutube.ru/video/711c787788f1e03131a05563ba28599c/) [VK](https://vkvideo.ru/video-223002264_456239058)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Фильтры, поля и атрибуты</strong> · 12:34</summary>
+<iframe src="https://rutube.ru/play/embed/711c787788f1e03131a05563ba28599c?autoplay=false" title="Фильтры, поля и атрибуты" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/711c787788f1e03131a05563ba28599c/) · [Telegram](https://t.me/signal_docs/259) · [YouTube](https://youtu.be/FnXnPphpW18) · [VK](https://vkvideo.ru/video-223002264_456239058)
+
+</details>
   
 Для работы с файлами доступна панель быстрых фильтров, расположенная в верхней части экрана, а также фильтры по атрибутам и поисковая строка
 
@@ -313,8 +318,13 @@ dateCreated: 2025-09-09T09:17:01.781Z
 > Описанные здесь функции доступны только **Администратору проекта**
 > {.is-warning}  
   
-> См. также видеоинструкцию по авторизации и правам доступа: **[Telegram](https://t.me/signal_docs/255) [YouTube](https://youtu.be/m3YP_LYgpcM)	[Rutube](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) [VK](https://vkvideo.ru/video-223002264_456239057)**
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Вход в проект и права доступа к папкам</strong> · 11:31</summary>
+<iframe src="https://rutube.ru/play/embed/e03d00bc13f1ec5f9a5349f4e0cf0c23?autoplay=false" title="Вход в проект и права доступа к папкам" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) · [Telegram](https://t.me/signal_docs/255) · [YouTube](https://youtu.be/m3YP_LYgpcM) · [VK](https://vkvideo.ru/video-223002264_456239057)
+
+</details>
   
 ### Вкладки {.tabset}
 #### 5.1. Создание структуры дерева
@@ -375,8 +385,13 @@ dateCreated: 2025-09-09T09:17:01.781Z
 #### 5.3. Настройка прав доступа к папкам
 ###### 5.3. Настройка прав доступа к папкам {#access_folders}
   
-> См. также видеоинструкцию по настройке прав доступа: **[Telegram](https://t.me/sgnlpro/194) [YouTube](https://youtu.be/QwunTC_lYDo?si=KzwE04tc3VoZgmfk)	[Rutube](https://rutube.ru/video/328b9099b6b7bea60e0235993cab47ab/?r=wd) [VK](https://vk.com/wall-223002264_13)**
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Создание проекта, добавление пользователей, права на папки и работа с файлами</strong> · 12:08</summary>
+<iframe src="https://rutube.ru/play/embed/328b9099b6b7bea60e0235993cab47ab?autoplay=false" title="Создание проекта, добавление пользователей, права на папки и работа с файлами" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/328b9099b6b7bea60e0235993cab47ab/) · [Telegram](https://t.me/signal_docs/194) · [YouTube](https://youtu.be/QwunTC_lYDo) · [VK](https://vk.com/wall-223002264_13)
+
+</details>
   
 В SIGNAL DOCS администраторы проекта могут давать различные права доступа пользователям и ролям на конкретные папки.
 

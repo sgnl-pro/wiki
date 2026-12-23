@@ -18,8 +18,13 @@ dateCreated: 2025-09-09T12:34:10.627Z
 
 **SIGNAL DOCS Disk** — приложение для Windows, которое показывает проекты, папки и файлы DOCS прямо в Проводнике. Открывайте файлы в установленных программах, редактируйте и сохраняйте их: изменения автоматически отправляются в DOCS как новые версии. Изменения коллег также появляются на вашем компьютере.
 
-> См. [видеообзор работы с DOCS Disk в Проводнике Windows](https://t.me/signal_docs/519).
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Работа с DOCS Disk в Проводнике Windows</strong> · 1:58</summary>
+<iframe src="https://rutube.ru/play/embed/732fe01debccdafe5c9a533b74af129e?autoplay=false" title="Работа с DOCS Disk в Проводнике Windows" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/732fe01debccdafe5c9a533b74af129e/) · [Telegram](https://t.me/signal_docs/519)
+
+</details>
 
 > Прежний DOCS Disk с командами «Получить» и «Отправить» остаётся доступен. Его инструкция перенесена в [«DOCS. Дополнительно» → «DOCS Disk — прежняя версия»](/docs/more#legacy-disk).
 {.is-info}

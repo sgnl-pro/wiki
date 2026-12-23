@@ -91,8 +91,13 @@ dateCreated: 2025-09-09T08:02:36.643Z
 ## 1. Атрибуты
 ###### 1. Атрибуты {#project-attributes}
   
-> См. также видеоинструкцию по настройке замечаний и атрибутов: [Telegram](https://t.me/sgnlpro/198) [YouTube](https://youtu.be/0ki2I6Tl2KE)	[Rutube](https://rutube.ru/video/ff98be6edbe568e45ddec40a0ebce695/) [VK](https://vk.com/wall-223002264_14)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Настройка типов замечаний и атрибутов</strong> · 12:02</summary>
+<iframe src="https://rutube.ru/play/embed/ff98be6edbe568e45ddec40a0ebce695?autoplay=false" title="Настройка типов замечаний и атрибутов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/ff98be6edbe568e45ddec40a0ebce695/) · [Telegram](https://t.me/signal_docs/198) · [YouTube](https://youtu.be/0ki2I6Tl2KE) · [VK](https://vk.com/wall-223002264_14)
+
+</details>
 
 Атрибуты — дополнительные поля для заполнения информации по замечаниям, папкам и файлам. Атрибуты необходимы для дополнительной фильтрации, а также дополнения документации в СОД необходимыми метаданными.
 
@@ -136,8 +141,13 @@ dateCreated: 2025-09-09T08:02:36.643Z
   
 ## 2. Сервисы
 ###### 2. Сервисы {#services}
-> См. также видеоинструкцию по прочим настройкам: [Telegram](https://t.me/sgnlpro/231) [YouTube](https://youtu.be/sisd758B0tM)	[Rutube](https://rutube.ru/video/private/da44a5f3ead58f1d37c4e7bba841833b/?p=_mjhTQOP2yHqHrhM15zYdA) [VK](https://vk.com/video-223002264_456239046)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Сервисы, уведомления, доверенности и шаблоны проектов</strong> · 8:18</summary>
+<iframe src="https://rutube.ru/play/embed/da44a5f3ead58f1d37c4e7bba841833b?autoplay=false" title="Сервисы, уведомления, доверенности и шаблоны проектов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/da44a5f3ead58f1d37c4e7bba841833b/) · [Telegram](https://t.me/signal_docs/231) · [YouTube](https://youtu.be/sisd758B0tM) · [VK](https://vk.com/video-223002264_456239046)
+
+</details>
 
   В разделе **Сервисы** происходит настройка инструментов просмотра моделей а также дополнительные настройки проекта.
   ![services_main.png](/sgnl_docs/docs_services/services_main.png)
@@ -323,8 +333,13 @@ dateCreated: 2025-09-09T08:02:36.643Z
       
 ## 4. Доверенности
 ###### 4. Доверенности {#powerOfAttorney}  
-> См. видеоинструкцию по прочим настройкам: [Telegram](https://t.me/sgnlpro/231) [YouTube](https://youtu.be/sisd758B0tM)	[Rutube](https://rutube.ru/video/private/da44a5f3ead58f1d37c4e7bba841833b/?p=_mjhTQOP2yHqHrhM15zYdA) [VK](https://vk.com/video-223002264_456239046)
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Сервисы, уведомления, доверенности и шаблоны проектов</strong> · 8:18</summary>
+<iframe src="https://rutube.ru/play/embed/da44a5f3ead58f1d37c4e7bba841833b?autoplay=false" title="Сервисы, уведомления, доверенности и шаблоны проектов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/da44a5f3ead58f1d37c4e7bba841833b/) · [Telegram](https://t.me/signal_docs/231) · [YouTube](https://youtu.be/sisd758B0tM) · [VK](https://vk.com/video-223002264_456239046)
+
+</details>
   
   Для юридической значимости ЭЦП в SIGNAL DOCS есть возможность подкрепить машиночитаемые доверенности (МЧД) - это электронный документ в формате XML, который юридически подтверждает полномочия сотрудника действовать от имени организации.
   Прикрепленные доверенности будут скачиваться вместе с подписанным ЭЦП документом

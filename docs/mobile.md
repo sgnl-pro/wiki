@@ -23,8 +23,13 @@ dateCreated: 2026-11-30T13:42:56.983Z
 - Добавляйте в проект фотографии и видео с камеры или из галереи.
 - Создавайте замечания, в том числе с точкой на листе PDF. Меняйте статус, прикладывайте вложения и оставляйте комментарии.
 
-> См. [видеообзор работы с замечаниями в DOCS Mobile](https://t.me/signal_docs/521).
-{.is-info}
+<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
+<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Работа с замечаниями в DOCS Mobile без интернета</strong> · 1:28</summary>
+<iframe src="https://rutube.ru/play/embed/7c98ac2ad6e19c6202e22ce343d85cfe?autoplay=false" title="Работа с замечаниями в DOCS Mobile без интернета" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+
+[Открыть на RUTUBE](https://rutube.ru/video/7c98ac2ad6e19c6202e22ce343d85cfe/) · [Telegram](https://t.me/signal_docs/521)
+
+</details>
 
 > Для создания папок, переименования, перемещения и удаления файлов, работы с версиями и согласованиями, а также для настройки проекта используйте веб-версию DOCS.
 {.is-info}
