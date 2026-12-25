@@ -1,6 +1,6 @@
 ---
 title: DASHBOARD. Карточки 10. Общие — История изменений
-description:
+description: История изменений карточек DASHBOARD группы 10
 published: true
 date: 2026-09-23T12:29:00.000Z
 tags: dash
@@ -19,6 +19,11 @@ dateCreated: 2026-09-23T12:29:00.000Z
 :fire: — новые возможности
 :sparkles: — доработки функционала
 :hammer_and_wrench: — исправление ошибок
+
+----
+**[2026.23](/general/updates/2026-23)** ^24.12.2026^
+
+:hammer_and_wrench: Исправили открытие [карточки 15](/dash/cards-10#card-15) после привязки данных, при которых возникала ошибка.
 
 ----
 **[2026.18](/general/updates/2026-18)** ^28.09.2026^

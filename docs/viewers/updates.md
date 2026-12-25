@@ -21,6 +21,15 @@ dateCreated: 2026-08-31T00:00:00.000Z
 :hammer_and_wrench: — исправление ошибок
 
 ----
+**[2026.23](/general/updates/2026-23)** ^24.12.2026^
+
+:sparkles: В [SIGNAL Viewer](/docs/viewers#signal-properties) идентификатор S Id элемента IFC сохраняется между версиями при неизменном GlobalId.
+
+:sparkles: [Файлы HTML](/docs/viewers#html-preview) открываются во всех браузерах. По внешним ссылкам можно переходить после подтверждения.
+
+:hammer_and_wrench: В Tangl Viewer исправили отображение модели по высоте окна.
+
+----
 **[2026.22](/general/updates/2026-22)** ^08.12.2026^
 
 :fire: Добавили [предпросмотр HTML](/docs/viewers#html-preview) в DOCS и по публичной ссылке.

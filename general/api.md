@@ -1,6 +1,6 @@
 ---
 title: SIGNAL. Публичный API
-description: Ссылки на документацию публичного API SIGNAL, примеры использования и авторизация в Swagger
+description: Подключение к публичному API SIGNAL, примеры запросов, справочник методов v1 и v2, разрешения и схемы ответов
 published: true
 date: 2026-11-24T05:33:34.232Z
 tags: general
@@ -70,7 +70,7 @@ dateCreated: 2025-11-06T14:53:09.140Z
 
 -  Адрес API: `https://api.sgnl.pro`. 
 - Swagger: https://api.sgnl.pro/openapi/swagger/index.html
-- ReDoc: https://api.sgnl.pro/openapi/redoc-v1/index.html
+- Схемы запросов и ответов в ReDoc для [API v1](https://api.sgnl.pro/openapi/redoc-v1/index.html) и [API v2](https://api.sgnl.pro/openapi/redoc-v2/index.html).
 
 
 #### Вход в Swagger
@@ -373,6 +373,8 @@ console.log("itemId:", item.data);
 
 По умолчанию скрипт скачает последнюю версию. Для этого интеграции нужны `docs:version:list` и `docs:item:read`. Если нужна конкретная версия, укажите `SIGNAL_VERSION_ID` — поле `id` нужной записи из `GET /public/v1/versions`. Тогда достаточно `docs:item:read`.
 
+Если одну версию файла сделали актуальной повторно, в истории появятся две записи с одинаковым номером версии. Чтобы различить их, используйте `itemVersionId` и дату добавления `itemVersionAdded`. Для отображения номера версии используйте `itemVirtualVersionNumber`.
+
 Файл появится локально после завершения скачивания. В `SIGNAL_OUTPUT` задайте путь с нужным расширением, например `document.pdf`. По умолчанию файл сохранится как `download.bin`.
 
 **Python** — `download.py`. Запуск — `python download.py`.
@@ -518,6 +520,7 @@ console.log("Файл сохранён:", destination);
 Используйте пример, чтобы собрать данные для своего отчёта по согласованию. Задайте `SIGNAL_PROJECT_ID` и `SIGNAL_REVIEW_ID`. Результат сохранится в `review.json`. Для другого имени задайте `SIGNAL_OUTPUT`.
 
 - `review` — данные согласования. Этапы и подписания последней версии находятся в `topVersion.stages` и `topVersion.signings`.
+- В полях `review.planStartDate` и `review.planDate` указаны плановые даты начала и завершения. Чтобы [изменить сроки](#ref-v1-review-update), запросите для интеграции разрешение `docs:review:update`.
 - `itemVersionIdsByReviewVersion` — список идентификаторов версий файлов для этой версии согласования. Ключ словаря — идентификатор версии согласования.
 
 Для другой версии согласования используйте `POST /public/v1/reviews/versions`. Детали конкретной версии элемента возвращает `GET /public/v1/items/item-version`.
@@ -744,6 +747,8 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 #### Файлы
 ###### 3.1. Файлы и версии {#reference-v1}
 
+**Номер версии и запись в истории.** В [списке версий](#ref-v1-version-list) поле `id` идентифицирует версию файла, а `itemVersionId` — конкретную запись в истории. Например, если после v2 снова сделать актуальной v1, запись получит порядковый номер `itemVersionNumber` 3 и новую дату `itemVersionAdded`. В интерфейсе останется номер 1 из поля `itemVirtualVersionNumber`.
+
 <div aria-label="Справочник API — Файлы" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
 <thead>
@@ -834,16 +839,16 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">name</code>, <code style="white-space:normal;overflow-wrap:anywhere">objectId</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — идентификатор в <code style="white-space:normal;overflow-wrap:anywhere">data</code>.</div></details></td>
 </tr>
 <tr>
-<td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">GET /public/v1/versions</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Version/operation/VersionListV1">ReDoc</a></td>
+<td style="overflow-wrap:anywhere"><span id="ref-v1-version-list"></span><code style="white-space:normal;overflow-wrap:anywhere">GET /public/v1/versions</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Version/operation/VersionListV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Возвращает версии элемента.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:version:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В URL передайте <code style="white-space:normal;overflow-wrap:anywhere">itemId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — массив версий файла. Для скачивания используйте поле <code style="white-space:normal;overflow-wrap:anywhere">id</code> как <code style="white-space:normal;overflow-wrap:anywhere">versionId</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В URL передайте <code style="white-space:normal;overflow-wrap:anywhere">itemId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — массив версий файла. Для скачивания используйте поле <code style="white-space:normal;overflow-wrap:anywhere">id</code> как <code style="white-space:normal;overflow-wrap:anywhere">versionId</code>. Для каждой записи <code style="white-space:normal;overflow-wrap:anywhere">itemVersionAdded</code> содержит дату и время добавления в историю по UTC, <code style="white-space:normal;overflow-wrap:anywhere">itemVirtualVersionNumber</code> — номер версии в интерфейсе.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/versions/find-batch</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Version/operation/VersionListBatchV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Возвращает версии для набора элементов.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:version:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">itemIds</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">itemId</code> и <code style="white-space:normal;overflow-wrap:anywhere">attachedVersions</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">itemIds</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">itemId</code> и <code style="white-space:normal;overflow-wrap:anywhere">attachedVersions</code>. Для каждой версии в <code style="white-space:normal;overflow-wrap:anywhere">attachedVersions[]</code> доступны <code style="white-space:normal;overflow-wrap:anywhere">itemVersionAdded</code> (дата и время добавления в историю по UTC) и <code style="white-space:normal;overflow-wrap:anywhere">itemVirtualVersionNumber</code> (отображаемый номер).</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">GET /public/v1/versions/count</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Version/operation/VersionCountV1">ReDoc</a></td>
@@ -1086,7 +1091,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v1-issueevents"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/issues/events</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/IssueEvents/operation/IssueEventsListV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Возвращает события замечаний по фильтру с пагинацией.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:issue:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">issueId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">itemId</code> и <code style="white-space:normal;overflow-wrap:anywhere">type</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">issueId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">itemId</code> и <code style="white-space:normal;overflow-wrap:anywhere">type</code>. В событии создания замечания название связанного файла передаётся в <code style="white-space:normal;overflow-wrap:anywhere">itemName</code>. При смене файла используйте <code style="white-space:normal;overflow-wrap:anywhere">previousItemName</code> и <code style="white-space:normal;overflow-wrap:anywhere">newItemName</code>.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/issues/events/count</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/IssueEvents/operation/IssueEventsListCountV1">ReDoc</a></td>
@@ -1113,6 +1118,20 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 #### Согласования
 ###### 3.4. Согласования {#reference-reviews}
 
+**Как изменить плановые даты.** Вызовите [PATCH /public/v1/reviews](#ref-v1-review-update). Чтобы изменить только начало, передайте `id` согласования и `planStartDate`. При проверке срока система учитывает и уже заданную дату завершения. Если новый старт позже неё, передайте обе даты в одном запросе.
+
+Пример тела запроса с датами по UTC. Замените `id` идентификатором согласования.
+
+```json
+{
+  "id": "12345678-1234-4123-8123-123456789abc",
+  "planStartDate": { "value": "2026-12-25T09:00:00Z" },
+  "planDate": { "value": "2026-12-28T15:00:00Z" }
+}
+```
+
+Чтобы оставить прежнюю дату, пропустите поле. Чтобы очистить дату начала, передайте `"planStartDate": { "value": null }`. Проверьте результат в [списке согласований](#ref-v1-review).
+
 <div aria-label="Справочник API — Согласования" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
 <thead>
@@ -1128,13 +1147,13 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v1-review"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/reviews</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Review/operation/ReviewListV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Возвращает согласования проекта.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:review:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В теле JSON. В объекте <code style="white-space:normal;overflow-wrap:anywhere">find</code> укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — массив согласований. В поле <code style="white-space:normal;overflow-wrap:anywhere">topVersion</code> содержатся данные последней версии.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В теле JSON. В объекте <code style="white-space:normal;overflow-wrap:anywhere">find</code> укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — массив согласований. В поле <code style="white-space:normal;overflow-wrap:anywhere">topVersion</code> содержатся данные последней версии. Поля <code style="white-space:normal;overflow-wrap:anywhere">planStartDate</code> и <code style="white-space:normal;overflow-wrap:anywhere">planDate</code> содержат плановые начало и окончание согласования.</div></details></td>
 </tr>
 <tr>
-<td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">PATCH /public/v1/reviews</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Review/operation/ReviewUpdateV1">ReDoc</a></td>
-<td style="overflow-wrap:anywhere">Изменяет основные сведения согласования.</td>
+<td style="overflow-wrap:anywhere"><span id="ref-v1-review-update"></span><code style="white-space:normal;overflow-wrap:anywhere">PATCH /public/v1/reviews</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Review/operation/ReviewUpdateV1">ReDoc</a></td>
+<td style="overflow-wrap:anywhere">Изменяет сведения о согласовании, включая плановые даты начала и завершения.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:review:update</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">id</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — без тела.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>Укажите <code style="white-space:normal;overflow-wrap:anywhere">id</code>. Для изменения начала или окончания передайте <code style="white-space:normal;overflow-wrap:anywhere">planStartDate.value</code> или <code style="white-space:normal;overflow-wrap:anywhere">planDate.value</code> с датой и временем. Начало не может быть позже окончания.<br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — без тела.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/reviews/count</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Review/operation/ReviewListCountV1">ReDoc</a></td>
@@ -1227,6 +1246,12 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 #### Передачи
 ###### 3.5. Передачи {#reference-transfers}
 
+**Как получить ссылку для получателя.** По [списку типов](#ref-v1-documentstransfertype) проверьте `settings.publicShared`. Значение `true` разрешает отправлять передачи этого типа по ссылке. Для конкретного пакета запросите [действующую ссылку](#ref-v1-transfer-share) по его `id`. Метод возвращает уже созданную ссылку.
+
+Передавайте адрес только получателю пакета. По ссылке он может работать с передачей без входа в SIGNAL в пределах настроек её типа.
+
+Чтобы узнать, кто получил пакет, сопоставьте `recipient` в списке с `currentAcceptance` в карточке. Первое поле показывает адресата отправки. Во втором находятся фактические действия получателя. Для анонимного просмотра поле `viewedBy` может быть пустым. Проверьте `viewedByRecipient` и `viewedAt`.
+
 <div aria-label="Справочник API — Передачи" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
 <thead>
@@ -1242,13 +1267,19 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v1-documentstransfer"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/documents-transfers</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/DocumentsTransfer/operation/DocumentsTransferListV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Ищет передачи документов по фильтру с пагинацией.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:docs_transfer:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">name</code> и <code style="white-space:normal;overflow-wrap:anywhere">number</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">name</code> и <code style="white-space:normal;overflow-wrap:anywhere">number</code>. В каждой записи доступны <code style="white-space:normal;overflow-wrap:anywhere">modified</code> и <code style="white-space:normal;overflow-wrap:anywhere">modifiedBy</code>. В <code style="white-space:normal;overflow-wrap:anywhere">recipient</code> возвращается адресат отправки (пользователь, роль или email), в <code style="white-space:normal;overflow-wrap:anywhere">receivedBy</code> — кто принял передачу.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">GET /public/v1/documents-transfers</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/DocumentsTransfer/operation/DocumentsTransferGetAllDataV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Возвращает подробные сведения об одной передаче документов по её идентификатору.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:docs_transfer:read</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В URL передайте <code style="white-space:normal;overflow-wrap:anywhere">id</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — данные передачи, включая номер <code style="white-space:normal;overflow-wrap:anywhere">number</code>, статус <code style="white-space:normal;overflow-wrap:anywhere">status</code> и сведения о текущей приёмке <code style="white-space:normal;overflow-wrap:anywhere">currentAcceptance</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В URL передайте <code style="white-space:normal;overflow-wrap:anywhere">id</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — данные передачи, включая номер <code style="white-space:normal;overflow-wrap:anywhere">number</code>, статус <code style="white-space:normal;overflow-wrap:anywhere">status</code> и сведения о текущей приёмке <code style="white-space:normal;overflow-wrap:anywhere">currentAcceptance</code>. Последнее изменение описывают <code style="white-space:normal;overflow-wrap:anywhere">modified</code> и <code style="white-space:normal;overflow-wrap:anywhere">modifiedBy</code>. В <code style="white-space:normal;overflow-wrap:anywhere">currentAcceptance</code> проверяйте <code style="white-space:normal;overflow-wrap:anywhere">viewedByRecipient</code>, <code style="white-space:normal;overflow-wrap:anywhere">receivedBy</code> и <code style="white-space:normal;overflow-wrap:anywhere">rejectedBy</code>. Для <code style="white-space:normal;overflow-wrap:anywhere">type = User</code> в <code style="white-space:normal;overflow-wrap:anywhere">identifier</code> указан идентификатор пользователя, для <code style="white-space:normal;overflow-wrap:anywhere">Anonymous</code> — указанное получателем имя. Даты действий содержатся в <code style="white-space:normal;overflow-wrap:anywhere">viewedAt</code>, <code style="white-space:normal;overflow-wrap:anywhere">receivedAt</code> и <code style="white-space:normal;overflow-wrap:anywhere">rejectedAt</code>.</div></details></td>
+</tr>
+<tr>
+<td style="overflow-wrap:anywhere"><span id="ref-v1-transfer-share"></span><code style="white-space:normal;overflow-wrap:anywhere">GET /public/v1/documents-transfers/public-share</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/DocumentsTransfer/operation/DocumentsTransferGetPublicShareV1">ReDoc</a></td>
+<td style="overflow-wrap:anywhere">Получает действующую публичную ссылку на передачу.</td>
+<td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:docs_transfer:update</code></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В строке запроса передайте <code style="white-space:normal;overflow-wrap:anywhere">id</code> пакета. Нужен доступ интеграции к передаче своей компании.<br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — адрес <code style="white-space:normal;overflow-wrap:anywhere">url</code> и последний день действия <code style="white-space:normal;overflow-wrap:anywhere">expiryDate</code> включительно по UTC. Для бессрочной ссылки дата равна <code style="white-space:normal;overflow-wrap:anywhere">null</code>. Если действующей ссылки нет, метод возвращает <code style="white-space:normal;overflow-wrap:anywhere">400</code>.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/documents-transfers/count</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/DocumentsTransfer/operation/DocumentsTransferListCountV1">ReDoc</a></td>
@@ -1302,7 +1333,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v1-documentstransfertype"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/documents-transfers/types</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/DocumentsTransferType/operation/DocumentsTransferTypeListV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Ищет типы передачи документов по фильтру.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:docs_transfer:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code> и <code style="white-space:normal;overflow-wrap:anywhere">name</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code> и <code style="white-space:normal;overflow-wrap:anywhere">name</code>. Поле <code style="white-space:normal;overflow-wrap:anywhere">settings.publicShared</code> показывает, разрешён ли для типа публичный режим.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><span id="ref-v1-acceptancecertificate"></span><code style="white-space:normal;overflow-wrap:anywhere">GET /public/v1/acceptance-certificates/download</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/AcceptanceCertificate/operation/AcceptanceCertificateDownloadV1">ReDoc</a></td>
@@ -1323,7 +1354,11 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 #### Формы
 ###### 3.6. Формы {#reference-forms}
 
-Чтобы получить состояния и даты этапов, вызовите [метод сводных данных формы](#ref-v1-projectform-summary). Сопоставьте `progress.stages[].stageTypeId` с `id` из [списка типов этапов](#ref-v1-form-stage-types), чтобы получить названия и порядок этапов. У формы без прохождения блок `progress` отсутствует или равен `null`. Начало и завершение этапа могут отсутствовать.
+**Выбор метода.** Если известны идентификаторы форм, запросите [сводку по списку в v1](#ref-v1-projectform-summary). Для отбора по нескольким проектам, типам и статусам используйте [поиск в v2](#ref-v2-forms-summary). Оба метода требуют `forms:project_form:read`.
+
+**Отбор по компании.** Для [выгрузки реестра](#ref-v1-projectform) укажите `find.counterpartyId.value`, а для подсчёта форм — `counterpartyId.value`. Передайте идентификатор компании или `null` для форм без компании. Чтобы снять ограничение фильтра, пропустите объект `counterpartyId`.
+
+**Этапы в v1.** Чтобы получить состояния и даты этапов, вызовите [метод сводных данных формы](#ref-v1-projectform-summary). Сопоставьте `progress.stages[].stageTypeId` с `id` из [списка типов этапов](#ref-v1-form-stage-types), чтобы получить названия и порядок этапов. У формы без прохождения блок `progress` отсутствует или равен `null`. Начало и завершение этапа могут отсутствовать.
 
 <div aria-label="Справочник API — Формы" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
@@ -1340,25 +1375,25 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v1-projectform"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/projects/forms</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/ProjectForm/operation/ProjectFormListV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Ищет формы проекта по фильтру и сортировке с пагинацией.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">forms:project_form:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В теле JSON. В объекте <code style="white-space:normal;overflow-wrap:anywhere">find</code> укажите <code style="white-space:normal;overflow-wrap:anywhere">formTypeId</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — записи реестра в <code style="white-space:normal;overflow-wrap:anywhere">projectFormEntries</code> и типы полей форм в <code style="white-space:normal;overflow-wrap:anywhere">usedFormFieldTypes</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В теле JSON. В объекте <code style="white-space:normal;overflow-wrap:anywhere">find</code> укажите <code style="white-space:normal;overflow-wrap:anywhere">formTypeId</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br> Для отбора по компании добавьте <code style="white-space:normal;overflow-wrap:anywhere">find.counterpartyId.value</code>.<br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — записи реестра в <code style="white-space:normal;overflow-wrap:anywhere">projectFormEntries</code> и типы полей форм в <code style="white-space:normal;overflow-wrap:anywhere">usedFormFieldTypes</code>. В <code style="white-space:normal;overflow-wrap:anywhere">projectFormEntries[].counterpartyId</code> указана компания формы или <code style="white-space:normal;overflow-wrap:anywhere">null</code>.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/projects/forms/count</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/ProjectForm/operation/ProjectFormListCountV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Подсчитывает формы проекта по фильтру.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">forms:project_form:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">formTypeId</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — число.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">formTypeId</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br> С помощью <code style="white-space:normal;overflow-wrap:anywhere">counterpartyId.value</code> можно отобрать формы компании. Значение <code style="white-space:normal;overflow-wrap:anywhere">null</code> внутри объекта выбирает формы без компании.<br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — число.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/projects/forms/get</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/ProjectForm/operation/ProjectFormGetV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Возвращает форму проекта по идентификатору.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">forms:project_form:read</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectFormId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — карточка формы с номером <code style="white-space:normal;overflow-wrap:anywhere">number</code>, статусом <code style="white-space:normal;overflow-wrap:anywhere">status</code> и полями <code style="white-space:normal;overflow-wrap:anywhere">projectFormFields</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectFormId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — карточка формы с номером <code style="white-space:normal;overflow-wrap:anywhere">number</code>, статусом <code style="white-space:normal;overflow-wrap:anywhere">status</code> и полями <code style="white-space:normal;overflow-wrap:anywhere">projectFormFields</code>. Поле <code style="white-space:normal;overflow-wrap:anywhere">counterpartyId</code> содержит идентификатор компании формы или <code style="white-space:normal;overflow-wrap:anywhere">null</code>.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><span id="ref-v1-projectform-summary"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/projects/forms/get-summary</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/ProjectForm/operation/ProjectFormGetSummaryV1">ReDoc</a></td>
-<td style="overflow-wrap:anywhere">Возвращает сводные данные указанных форм проекта.</td>
+<td style="overflow-wrap:anywhere">Возвращает сводные данные выбранных форм одного или нескольких проектов.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">forms:project_form:read</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>Передайте массивы <code style="white-space:normal;overflow-wrap:anywhere">projectFormIds</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectIds</code>.<br><br><strong>Ответ</strong><br>Массив записей с идентификатором, номером и статусом формы. С версии 2026.22 <code style="white-space:normal;overflow-wrap:anywhere">progress</code> содержит последнее прохождение и его <code style="white-space:normal;overflow-wrap:anywhere">stages</code>. Для каждого этапа возвращаются <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">stageTypeId</code>, <code style="white-space:normal;overflow-wrap:anywhere">status</code>, а также <code style="white-space:normal;overflow-wrap:anywhere">started</code> и <code style="white-space:normal;overflow-wrap:anywhere">completed</code>, когда эти даты известны.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>Передайте от 1 до 200 идентификаторов в каждом из массивов <code style="white-space:normal;overflow-wrap:anywhere">projectFormIds</code> и <code style="white-space:normal;overflow-wrap:anywhere">projectIds</code>.<br><br><strong>Ответ</strong><br>Массив записей с идентификатором, номером и статусом формы. <code style="white-space:normal;overflow-wrap:anywhere">formTypeId</code> определяет тип конструктора, <code style="white-space:normal;overflow-wrap:anywhere">projectFormTypeId</code> — конкретный вариант в проекте. В поле <code style="white-space:normal;overflow-wrap:anywhere">progress</code> находится последнее прохождение, в <code style="white-space:normal;overflow-wrap:anywhere">progress.stages</code> — его этапы. Для каждого этапа возвращаются <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">stageTypeId</code>, <code style="white-space:normal;overflow-wrap:anywhere">status</code>, а также <code style="white-space:normal;overflow-wrap:anywhere">started</code> и <code style="white-space:normal;overflow-wrap:anywhere">completed</code>, когда эти даты известны. Дата завершения последнего прохождения указана в <code style="white-space:normal;overflow-wrap:anywhere">progress.completed</code>.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/projects/forms/find-form-source</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/ProjectForm/operation/ProjectFormFindFormSourceV1">ReDoc</a></td>
@@ -1406,7 +1441,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v1-projectformtype"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/projects/forms/types</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/ProjectFormType/operation/ProjectFormTypeListV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Ищет типы форм проекта по фильтру.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">forms:project_form_type:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code> и <code style="white-space:normal;overflow-wrap:anywhere">formTypeId</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code> и <code style="white-space:normal;overflow-wrap:anywhere">formTypeId</code>. Признак <code style="white-space:normal;overflow-wrap:anywhere">restrictAccessByCounterparty</code> показывает, включено ли разграничение доступа по компаниям.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><span id="ref-v1-form-stage-types"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/forms/progress/stages/types</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/FormProgressStageType/operation/FormProgressStageTypeListV1">ReDoc</a></td>
@@ -1527,6 +1562,8 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 
 Перед [обновлением проекта через API v2](#ref-v2-project-update) соберите полный набор полей и атрибутов, которые нужно сохранить. Пропущенные необязательные значения очищаются или заменяются значениями по умолчанию.
 
+Для бюджета проекта укажите `cost` и валюту `currency`. При [создании проекта](#ref-v1-project-create) и [обновлении проекта](#ref-v2-project-update) поддерживаются в том числе `Aud`, `Bhd`, `Hkd`, `Idr`, `Myr`, `Omr`, `Php`, `Qar`, `Sar` и `Thb`. Полный перечень значений приведён в схеме запроса ReDoc.
+
 <div aria-label="Справочник API — HUB" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
 <thead>
@@ -1620,7 +1657,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v1-project-create"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v1/projects</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Project/operation/ProjectCreateV1">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Создаёт проект в компании интеграции.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">project:create</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>Передайте <code style="white-space:normal;overflow-wrap:anywhere">name</code>, <code style="white-space:normal;overflow-wrap:anywhere">status</code> и <code style="white-space:normal;overflow-wrap:anywhere">attributeValues</code>, включая все обязательные атрибуты. При необходимости задайте код, бренд, описание, даты, адрес, бюджет с валютой и модули проекта. Интеграции нужен доступ ко всем проектам компании.<br><br><strong>Ответ</strong><br>Идентификатор созданного проекта.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>Передайте <code style="white-space:normal;overflow-wrap:anywhere">name</code>, <code style="white-space:normal;overflow-wrap:anywhere">status</code> и <code style="white-space:normal;overflow-wrap:anywhere">attributeValues</code>, включая все обязательные атрибуты. При необходимости задайте код, бренд, описание, даты, адрес, бюджет с валютой и модули проекта. Интеграции нужен доступ ко всем проектам компании.<br> Для бюджета используйте <code style="white-space:normal;overflow-wrap:anywhere">cost</code> и <code style="white-space:normal;overflow-wrap:anywhere">currency</code>, например <code style="white-space:normal;overflow-wrap:anywhere">"currency": "Aud"</code>.<br><strong>Ответ</strong><br>Идентификатор созданного проекта.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">PATCH /public/v1/projects</code><br><a href="https://api.sgnl.pro/openapi/redoc-v1/index.html#tag/Project/operation/ProjectUpdateV1">ReDoc</a></td>
@@ -1907,6 +1944,44 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 #### API v2
 ###### 3.11. Методы v2 {#reference-v2}
 
+**Как выгрузить сводку форм по нескольким проектам**
+
+Вызовите [POST /public/v2/projects/forms/find-summary](#ref-v2-forms-summary) с разрешением `forms:project_form:read`. Укажите проекты компании, доступные интеграции. Для первого запроса передайте размер порции в `paging.take` без поля `cursor`.
+
+Пример запроса черновиков и форм на согласовании в двух проектах. Замените идентификаторы проектов своими.
+
+```json
+{
+  "projectIds": [
+    "11111111-1111-4111-8111-111111111111",
+    "22222222-2222-4222-8222-222222222222"
+  ],
+  "statuses": ["Draft", "InProgress"],
+  "deleted": false,
+  "paging": { "take": 100 }
+}
+```
+
+- Для всех вариантов типа конструктора используйте `formTypeIds`. Для конкретных вариантов типа в проектах укажите `projectFormTypeIds`.
+- Фильтр `stageTypeIds` находит формы, в маршруте которых есть указанный тип этапа, даже если согласование ещё не началось.
+- Передайте `deleted: false` для действующих форм или `deleted: true` для удалённых. Если пропустить поле, в выборку попадут и те и другие.
+
+Метод возвращает массив форм по возрастанию `modified`, при одинаковом времени — по `id`. Для следующей порции сохраните те же фильтры и скопируйте из последней формы оба значения без округления времени. Пример блока `paging` для следующего запроса.
+
+```json
+{
+  "paging": {
+    "take": 100,
+    "cursor": {
+      "modified": "2026-12-24T16:41:03.5597884Z",
+      "id": "33333333-3333-4333-8333-333333333333"
+    }
+  }
+}
+```
+
+Когда вернётся пустой массив, выгрузка завершена. В API v2 название и порядок этапов доступны в том же ответе. В `progress.stages[].stageType` доступны `id`, `name`, `order` и `orderType` на момент запуска маршрута, даже если позже этап изменили или удалили. Статус и даты начала и завершения находятся в `status`, `started` и `completed` самого этапа. У формы, которую ещё не отправляли на согласование, `progress` равен `null`.
+
 <div aria-label="Справочник API — API v2" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
 <thead>
@@ -1922,7 +1997,13 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><span id="ref-v2-project-update"></span><code style="white-space:normal;overflow-wrap:anywhere">PATCH /public/v2/projects</code><br><a href="https://api.sgnl.pro/openapi/redoc-v2/index.html#tag/Project/operation/ProjectUpdateV2">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Заменяет редактируемые свойства и значения атрибутов проекта.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">project:update</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>Передайте <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">name</code>, <code style="white-space:normal;overflow-wrap:anywhere">status</code>, <code style="white-space:normal;overflow-wrap:anywhere">timeZoneOffset</code> и полный <code style="white-space:normal;overflow-wrap:anywhere">attributeValues</code>. Добавьте все необязательные поля и значения атрибутов, которые нужно сохранить. Для каждого атрибута укажите <code style="white-space:normal;overflow-wrap:anywhere">attributeTypeId</code>, <code style="white-space:normal;overflow-wrap:anywhere">type</code> и значение для этого типа.<br><br><strong>Ответ</strong><br>При успехе тело ответа пустое.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>Передайте <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">name</code>, <code style="white-space:normal;overflow-wrap:anywhere">status</code>, <code style="white-space:normal;overflow-wrap:anywhere">timeZoneOffset</code> и полный <code style="white-space:normal;overflow-wrap:anywhere">attributeValues</code>. Добавьте все необязательные поля и значения атрибутов, которые нужно сохранить. Для каждого атрибута укажите <code style="white-space:normal;overflow-wrap:anywhere">attributeTypeId</code>, <code style="white-space:normal;overflow-wrap:anywhere">type</code> и значение для этого типа.<br> Для бюджета используйте <code style="white-space:normal;overflow-wrap:anywhere">cost</code> и <code style="white-space:normal;overflow-wrap:anywhere">currency</code>, например <code style="white-space:normal;overflow-wrap:anywhere">"currency": "Aud"</code>.<br><strong>Ответ</strong><br>При успехе тело ответа пустое.</div></details></td>
+</tr>
+<tr>
+<td style="overflow-wrap:anywhere"><span id="ref-v2-forms-summary"></span><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v2/projects/forms/find-summary</code><br><a href="https://api.sgnl.pro/openapi/redoc-v2/index.html#tag/ProjectForm/operation/ProjectFormFindSummaryV2">ReDoc</a></td>
+<td style="overflow-wrap:anywhere">Ищет сводные данные форм по одному или нескольким проектам.</td>
+<td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">forms:project_form:read</code></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В теле запроса укажите <code style="white-space:normal;overflow-wrap:anywhere">projectIds</code> (от 1 до 200 идентификаторов) и <code style="white-space:normal;overflow-wrap:anywhere">paging.take</code> (от 1 до 200). Фильтры необязательны. Для продолжения передайте <code style="white-space:normal;overflow-wrap:anywhere">paging.cursor.modified</code> и <code style="white-space:normal;overflow-wrap:anywhere">paging.cursor.id</code> последней формы.<br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — массив форм с номерами, идентификаторами типов, статусами, датами и последним прохождением <code style="white-space:normal;overflow-wrap:anywhere">progress</code>. Сведения об этапах находятся в <code style="white-space:normal;overflow-wrap:anywhere">progress.stages</code>.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">GET /public/v2/dummy/{someId}</code><br><a href="https://api.sgnl.pro/openapi/redoc-v2/index.html#tag/Dummy/operation/DummyGetV2">ReDoc</a></td>
@@ -1934,7 +2015,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v2/issues/events</code><br><a href="https://api.sgnl.pro/openapi/redoc-v2/index.html#tag/IssueEvents/operation/IssueEventsListV2">ReDoc</a></td>
 <td style="overflow-wrap:anywhere">Возвращает события замечаний по фильтру с пагинацией.</td>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">docs:issue:list</code></td>
-<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">itemId</code> и <code style="white-space:normal;overflow-wrap:anywhere">type</code>.</div></details></td>
+<td style="overflow-wrap:anywhere"><details style="box-sizing:border-box;max-width:100%"><summary>Контракт</summary><div><strong>Что передать</strong><br>В JSON-теле укажите <code style="white-space:normal;overflow-wrap:anywhere">projectId</code>.<br>Для пагинации в URL можно указать <code style="white-space:normal;overflow-wrap:anywhere">Take</code> и <code style="white-space:normal;overflow-wrap:anywhere">Skip</code>.<br><br><strong>Ответ</strong><br><code style="white-space:normal;overflow-wrap:anywhere">200</code> — JSON-массив записей. Поля записи включают <code style="white-space:normal;overflow-wrap:anywhere">id</code>, <code style="white-space:normal;overflow-wrap:anywhere">itemId</code> и <code style="white-space:normal;overflow-wrap:anywhere">type</code>. В событии создания замечания название связанного файла передаётся в <code style="white-space:normal;overflow-wrap:anywhere">itemName</code>. При смене файла используйте <code style="white-space:normal;overflow-wrap:anywhere">previousItemName</code> и <code style="white-space:normal;overflow-wrap:anywhere">newItemName</code>.</div></details></td>
 </tr>
 <tr>
 <td style="overflow-wrap:anywhere"><code style="white-space:normal;overflow-wrap:anywhere">POST /public/v2/issues/events/count</code><br><a href="https://api.sgnl.pro/openapi/redoc-v2/index.html#tag/IssueEvents/operation/IssueEventsListCountV2">ReDoc</a></td>

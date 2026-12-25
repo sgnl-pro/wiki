@@ -21,6 +21,11 @@ dateCreated: 2026-08-20T16:22:32.342Z
 :hammer_and_wrench: — исправление ошибок
 
 ----
+**[2026.23](/general/updates/2026-23)** ^24.12.2026^
+
+:sparkles: При [загрузке шаблона DOCX](/forms/generate#template-check) проверяются поля связанных форм. Корректные поля больше не вызывают лишних сообщений об ошибках.
+
+----
 **[2026.22](/general/updates/2026-22)** ^08.12.2026^
 
 :sparkles: В [шаблонах DOCX](/forms/generate#directory-data) доступны ГОСТ или ТУ материала через `MaterialStandard` и связанные нормативные документы вида работ через `WorkTypeNtd`.

@@ -1,6 +1,6 @@
 ---
 title: DOCS. Передача — История изменений
-description:
+description: История изменений реестра, пакетов и типов передачи в DOCS
 published: true
 date: 2026-09-22T00:00:00.000Z
 tags: docs
@@ -19,6 +19,11 @@ dateCreated: 2026-09-22T00:00:00.000Z
 :fire: — новые возможности
 :sparkles: — доработки функционала
 :hammer_and_wrench: — исправление ошибок
+
+----
+**[2026.23](/general/updates/2026-23)** ^24.12.2026^
+
+:sparkles: В [реестре передач](/docs/documentsTransfers#registry) можно выбрать несколько типов в быстром фильтре или на боковой панели.
 
 ----
 **[2026.14](/general/updates/2026-14)** ^03.08.2026^
