@@ -8,6 +8,8 @@ editor: markdown
 dateCreated: 2025-09-22T11:08:39.873Z
 ---
 
+В этом разделе можно найти инструкции по настройке и использованию инструментов SIGNAL для Revit.
+
 - [Настройки](/tools/revit/settings)
 - [Панель](/tools/revit/panel)
 - [Проверка](/tools/revit/checker)

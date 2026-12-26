@@ -8,14 +8,7 @@ editor: markdown
 dateCreated: 2025-09-25T13:55:16.192Z
 ---
 
-> [Последние видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/) · [Плейлист «Обновления ПО»](https://rutube.ru/plst/558794/)
->
-> Смотрите новости разработки в [Telegram](https://t.me/signal_docs), на [YouTube](https://youtube.com/playlist?list=PLtTaFDza_glCo_-5EBKg303YwiEXWG85K) и в [VK Видео](https://vkvideo.ru/playlist/-223002264_6).
->
-> В [Telegram-канале для пользователей SIGNAL](https://t.me/+3JUq6QQyHkUyYzMy) собраны сообщения об этих и более ранних обновлениях.
-{.is-info}
-
----
+Здесь можно посмотреть, какие функции появились и что изменилось в каждом релизе SIGNAL.
 
 ## 2026 {#sgw-2026}
 
@@ -93,3 +86,12 @@ dateCreated: 2025-09-25T13:55:16.192Z
 - [Релиз 2025.26 *11.09.2025*](/general/updates/2025-26)<span style="background: linear-gradient(45deg, #2D4E67, #112538); color: white; padding: 2px 6px; border-radius: 4px;">HUB</span> <span style="background: linear-gradient(45deg, #00D1FF, #0695D7); color: white; padding: 2px 6px; border-radius: 4px;">DOCS</span> <span style="background: linear-gradient(45deg, #A09EFF, #4B47FF); color: white; padding: 2px 6px; border-radius: 4px;">DASHBOARD</span>
 - [Релиз 2025.25 *04.09.2025*](/general/updates/2025-25)<span style="background: linear-gradient(45deg, #00D1FF, #0695D7); color: white; padding: 2px 6px; border-radius: 4px;">DOCS</span> <span style="background: linear-gradient(45deg, #A09EFF, #4B47FF); color: white; padding: 2px 6px; border-radius: 4px;">DASHBOARD</span>
 {.links-list}
+
+**См. также**
+
+- [Последние видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/)
+- [Плейлист «Обновления ПО»](https://rutube.ru/plst/558794/)
+- [Telegram](https://t.me/signal_docs)
+- [YouTube](https://youtube.com/playlist?list=PLtTaFDza_glCo_-5EBKg303YwiEXWG85K)
+- [VK Видео](https://vkvideo.ru/playlist/-223002264_6)
+- [Telegram-канал для пользователей SIGNAL](https://t.me/+3JUq6QQyHkUyYzMy)

@@ -1,12 +1,14 @@
 ---
 title: TOOLS. Вид
-description: 
+description: "Виды спереди и сбоку, поворот трёхмерного вида в Revit"
 published: true
 date: 2026-10-24T08:26:05.617Z
 tags: tools
 editor: markdown
 dateCreated: 2025-09-21T13:31:29.537Z
 ---
+
+В Revit можно выбрать вид модели спереди или сбоку и повернуть трёхмерный вид.
 
 ## Вид спереди {#sgw-вид-спереди}
 

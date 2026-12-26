@@ -1,6 +1,6 @@
 ---
 title: DASHBOARD. Карточки 60. DOCS — История изменений
-description:
+description: "История изменений карточек DASHBOARD по замечаниям, согласованиям и срокам в DOCS"
 published: true
 date: 2026-09-23T15:32:30.000Z
 tags: dash

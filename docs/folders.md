@@ -8,14 +8,7 @@ editor: markdown
 dateCreated: 2025-09-09T09:17:01.781Z
 ---
 
-> См. также:
-> • **[DOCS. Работа в файлах](/docs/viewers)**
-> • **[DOCS. Публикация файлов](/docs/sharedSettings)**
-{.is-info}
-
-  
-  
-----
+В разделе «Документы» можно загружать файлы, работать с версиями, управлять папками и настраивать права доступа.
 
 ## Добавление файлов {#addingFiles}
 <span id="h-1-добавление-файлов"></span>
@@ -336,3 +329,8 @@ dateCreated: 2025-09-09T09:17:01.781Z
 ![image-1711962151947.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcB1tIWMzu_j6fKQVrogfg9PGWuhoAJ_aodTC_Sn0Tvna8utkZgd-95HDNzQY8ntDuNXVwN9aTeDPntd0pfMtoiAKa_yyNeLs5SmT3YO8-Yd2Z2I3qZIx0pKdavk1mcqAlYVsZXcdKvORkHQimC?key=4G6B2ISZ0ztQv4QGxaT-0w =70%x)
 
 3\. Для выхода из корзины снова нажмите “КОРЗИНА”
+
+**См. также**
+
+- [Работа в файлах](/docs/viewers)
+- [Публикация файлов](/docs/sharedSettings)

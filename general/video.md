@@ -8,9 +8,7 @@ editor: markdown
 dateCreated: 2026-12-23T08:17:49.068Z
 ---
 
-Раскройте название урока, чтобы посмотреть видео в справке. Под плеером можно выбрать другую площадку.
-
-[Все видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/)
+Здесь можно посмотреть уроки по работе в DOCS и HUB. Под каждым видео есть ссылки на другие площадки.
 
 ## DOCS для пользователя {#docs-user}
 <span id="sgw-docs-для-пользователя"></span>
@@ -111,3 +109,7 @@ dateCreated: 2026-12-23T08:17:49.068Z
 [Открыть на RUTUBE](https://rutube.ru/video/7c98ac2ad6e19c6202e22ce343d85cfe/) · [Telegram](https://t.me/signal_docs/521)
 
 </details>
+
+**См. также**
+
+- [Все видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/)

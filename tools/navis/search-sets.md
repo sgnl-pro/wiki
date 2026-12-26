@@ -8,12 +8,11 @@ editor: markdown
 dateCreated: 2025-09-21T12:26:39.914Z
 ---
 
->Группа инструментов для работы с поисковыми наборами в Navisworks. Создавайте поисковые наборы в 1 клик, используя настройки плагина, excel таблицы или классификаторы компании.
-{.is-info}
-  
-![roamer_oahozdridz.png](/sgnl_tools_navis/search_sets/roamer_oahozdridz.png)  
+В Navisworks можно создавать поисковые наборы по правилам плагина, таблицам Excel, видам работ и классификатору компании.
 
 ## Стандартные {#standart}
+
+![roamer_oahozdridz.png](/sgnl_tools_navis/search_sets/roamer_oahozdridz.png)
 
 > Инструмент позволяет создавать поисковые наборы (ПН) по предварительно настроенным правилам, указанным в [_"настройках Стандартные ПН”_](https://wiki.sgnl.pro/ru/tools/navis/settings#standart_searchsets)
 {.is-info}

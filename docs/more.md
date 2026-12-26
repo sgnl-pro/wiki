@@ -10,6 +10,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 <span id="Android"></span>
 
+В DOCS можно настроить резервное копирование и интеграцию с Tangl. Для локальной установки здесь собраны инструкции по MinIO и AD FS.
+
 ## DOCS Backup {#backup}
 <span id="h-1-docs-backup"></span>
 

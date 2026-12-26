@@ -1,6 +1,6 @@
 ---
 title: TOOLS. Экспорт | Импорт
-description: 
+description: "Экспорт и импорт данных модели в Navisworks, фотографии 360°, бюджет и отчёты"
 published: true
 date: 2026-09-23T10:03:04.364Z
 tags: tools
@@ -8,13 +8,12 @@ editor: markdown
 dateCreated: 2025-09-21T11:51:01.935Z
 ---
 
->Инструменты, расположенные во вкладке Экспорт/Импорт, позволяют извлекать данные из информационные модели в самых разнообразных форматах, а также импортировать атрибутивную информацию из сторонних систем и/или других версий данной информационной модели. Инструменты заточены под реальные практики из жизненного цикла информационной модели
-{.is-info}
-  
-![export_import_main.png](/sgnl_tools_navis/export_import/export_import_main.png)  
+В Navisworks можно выгружать данные модели и загружать свойства из других систем и версий модели.
 
 ## Экспорт {#export_section}
 <span id="h-1-экспорт"></span>
+
+![export_import_main.png](/sgnl_tools_navis/export_import/export_import_main.png)
 
 ### Экспорт {#export}
 

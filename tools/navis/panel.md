@@ -1,6 +1,6 @@
 ---
-title: TOOLS. Панель
-description: 
+title: "TOOLS FOR NAVIS. Панель"
+description: "Панель SIGNAL в Navisworks, свойства элементов, виды работ и вложения"
 published: true
 date: 2026-05-15T14:23:59.472Z
 tags: tools
@@ -8,13 +8,12 @@ editor: markdown
 dateCreated: 2025-09-21T11:09:12.445Z
 ---
 
->Панель SIGNAL позволяет собрать в одном месте информацию об элементе или наборах элементов, содержит различный вспомогательный функционал для удобной работы со свойствами SIGNAL, прикрепления к элементам модели различных документов, взаимодействия с видами работ и быстрой настройки оптимального вида
-{.is-info}
-
-![image-1684403221122.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdV1bmw49Rk9Wn_iW-KBxRm9JV2lma4p8tBEp3_WoiWHhbMFjr55Mk6PWuaX2O61ariQz_ALzRC6zTGyWnna19s3Qlim_eFmCvNw2cyhLZH_FL6v0J0ALoNuwq7S3caHas0KdNFM9KXY_ZFAYgkUg?key=tRlsOkJXozCsU1RvreZA6g)
+На панели SIGNAL в Navisworks можно просматривать свойства элементов, работать с видами работ и прикреплять документы к модели.
 
 ## Свойства SIGNAL {#attributes}
 <span id="sgw-свойства-signal"></span>
+
+![image-1684403221122.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdV1bmw49Rk9Wn_iW-KBxRm9JV2lma4p8tBEp3_WoiWHhbMFjr55Mk6PWuaX2O61ariQz_ALzRC6zTGyWnna19s3Qlim_eFmCvNw2cyhLZH_FL6v0J0ALoNuwq7S3caHas0KdNFM9KXY_ZFAYgkUg?key=tRlsOkJXozCsU1RvreZA6g)
 
 На данной вкладке отображаются все свойства SIGNAL и их значения, а также [_количественные величины_](https://wiki.sgnl.pro/ru/tools/navis/calculation#common) (Объем/Площадь/Длина/Вес) выбранных элементов.
 

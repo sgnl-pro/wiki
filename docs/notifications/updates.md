@@ -1,6 +1,6 @@
 ---
 title: DOCS. Уведомления — История изменений
-description: 
+description: "Изменения настроек уведомлений и подписок на папки в DOCS"
 published: true
 date: 2026-12-26T10:31:30.907Z
 tags: docs

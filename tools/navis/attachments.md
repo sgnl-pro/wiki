@@ -1,6 +1,6 @@
 ---
-title: TOOLS. Утилиты
-description: 
+title: "TOOLS FOR NAVIS. Утилиты"
+description: "Утилиты SIGNAL для Navisworks, график работ, синхронизация с Power Project и вложения"
 published: true
 date: 2026-05-15T14:32:05.441Z
 tags: tools
@@ -8,12 +8,13 @@ editor: markdown
 dateCreated: 2025-09-21T12:32:52.422Z
 ---
 
->Дополнительные инструменты входящие в состав модуля SIGNAL TOOLS. Создавайте график работ и синхронизируйте его между TOOLS и Power Project, Добавляйте вложения сравнивайте модели и переносите изменения
-{.is-info}
-
-![roamer_cym60edzzo.png](/sgnl_tools_navis/utilities/roamer_cym60edzzo.png)  
+В Navisworks можно связать график работ с Power Project, прикрепить файлы к элементам и перенести изменения между моделями.
 
 ## График работ {#sgw-график-работ}
+
+График работ можно синхронизировать между SIGNAL TOOLS и Power Project.
+
+![roamer_cym60edzzo.png](/sgnl_tools_navis/utilities/roamer_cym60edzzo.png)
 
 > Комплексный инструмент, который позволяет создать график производства работ в виде диаграммы ганта при помощи удобного графического интерфейса, а также визуализировать построение модели по созданному графику
 {.is-info}

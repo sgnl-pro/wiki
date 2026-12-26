@@ -1,6 +1,6 @@
 ---
 title: DASHBOARD. Карточки 90. Другие — История изменений
-description:
+description: "Изменения в карточках DASHBOARD для внешних сервисов, файлов и видео"
 published: true
 date: 2026-10-24T07:40:58.044Z
 tags: dash

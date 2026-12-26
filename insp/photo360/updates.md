@@ -1,6 +1,6 @@
 ---
 title: INSPECTION. Фото360 — История изменений
-description: 
+description: "Изменения в работе с фотографиями 360°, планами и комментариями в INSPECTION"
 published: true
 date: 2026-11-10T11:05:44.136Z
 tags: insp

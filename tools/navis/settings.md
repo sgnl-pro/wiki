@@ -1,5 +1,5 @@
 ---
-title: TOOLS. Настройки
+title: "TOOLS FOR NAVIS. Настройки"
 description: "Настройки SIGNAL для Navisworks, выбор свойств модели, раскраска и правила поисковых наборов"
 published: true
 date: 2026-10-24T07:40:58.044Z
@@ -8,13 +8,15 @@ editor: markdown
 dateCreated: 2025-09-21T11:03:08.040Z
 ---
 
+В настройках SIGNAL TOOLS для Navisworks можно выбрать свойства модели, задать правила раскраски и настроить поисковые наборы.
+
+## Основные {#general}
+
 Настройки плагина SIGNAL TOOLS for Navisworks находятся на панели Настройки ➤ Настройки
 
 ![image-1683797920357.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf8UlPG6Lb0z7W1pfkQUxpq2UrJ1kcn6wbcABLWx6JX1aN1mDM3iVANWROUv5-0Vb3W2RyGNIH0PhXBIE_SFD_rdFW-qfMlSbcHWuNy8IDIiNNrSaeX1kMvQLYQRcvFMXX85WaQGum4E5uo-oVx8A?key=RyU3QcfxdhVsnxrCcipjXw)
 
-Проверка лицензии выполняется при начале использования функционала плагина. Модуль TOOLS делится на TOOLS Free и TOOLS PRO. 
-
-## Основные {#general}
+Проверка лицензии выполняется при начале использования функционала плагина. Модуль TOOLS делится на TOOLS Free и TOOLS PRO.
 
 Нажмите на панели Настройки ➤ Настройки ➤ Количественное свойство
 

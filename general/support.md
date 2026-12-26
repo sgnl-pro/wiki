@@ -8,6 +8,8 @@ editor: markdown
 dateCreated: 2025-09-09T14:46:59.376Z
 ---
 
+Здесь можно выбрать способ обращения в поддержку и найти официальные ресурсы SIGNAL.
+
 - [sgnl.pro *Официальный сайт*](https://sgnl.pro)
 - [Канал SIGNAL на RUTUBE *Видеоинструкции, обзоры и вебинары*](https://rutube.ru/channel/43554810/videos/)
 - [Канал SIGNAL на YouTube *Видеоролики и вебинары*](https://www.youtube.com/channel/UCys3KnaYRe417IwrMOj7rPQ)

@@ -8,12 +8,7 @@ editor: markdown
 dateCreated: 2025-06-24T17:30:45.102Z
 ---
 
-<details class="signal-video">
-<summary>Видео. Вход в проект и права доступа к папкам · 11:31</summary>
-
-[Открыть на RUTUBE](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) · [Telegram](https://t.me/signal_docs/255) · [YouTube](https://youtu.be/m3YP_LYgpcM) · [VK](https://vkvideo.ru/video-223002264_456239057)
-
-</details>
+В HUB можно зарегистрироваться, войти в учётную запись, изменить данные профиля и настроить уведомления.
 
 ## Регистрация и вход {#account}
 <span id="h-1-регистрация-и-вход"></span>
@@ -39,6 +34,13 @@ dateCreated: 2025-06-24T17:30:45.102Z
 ![browser_7odwix6epz.png](/hub/browser_7odwix6epz.png)
 
 Сгенерированный пароль можно изменить в **«Профиль» → «Безопасность»**.
+
+<details class="signal-video">
+<summary>Видео. Вход в проект и права доступа к папкам · 11:31</summary>
+
+[Открыть на RUTUBE](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) · [Telegram](https://t.me/signal_docs/255) · [YouTube](https://youtu.be/m3YP_LYgpcM) · [VK](https://vkvideo.ru/video-223002264_456239057)
+
+</details>
 
 ### Самостоятельная регистрация {#self_registration}
 

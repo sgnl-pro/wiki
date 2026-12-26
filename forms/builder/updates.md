@@ -1,6 +1,6 @@
 ---
 title: FORMS. Конструктор — История изменений
-description: "Изменения FORMS. Конструктор"
+description: "История изменений типов форм, полей и этапов согласования в FORMS"
 published: true
 date: 2026-11-05T14:46:22.072Z
 tags: 

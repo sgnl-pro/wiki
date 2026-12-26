@@ -1,6 +1,6 @@
 ---
-title: TOOLS. Настройки — История изменений
-description: История изменений раздела
+title: "TOOLS FOR REVIT. Настройки — История изменений"
+description: "Изменения настроек плагина SIGNAL TOOLS для Revit"
 published: true
 date: 2026-10-24T07:40:58.044Z
 tags:

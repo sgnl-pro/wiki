@@ -8,9 +8,10 @@ editor: markdown
 dateCreated: 2025-09-12T09:34:38.591Z
 ---
 
-> Если у вас возникли проблемы с доступами, обратитесь к вашему администратору. По всем вопросам и предложениям также обращайтесь в поддержку: **[support@sgnl.pro](mailto:support@sgnl.pro)** или **[Telegram-бот ](https://t.me/signal_helpdesk_bot)**
-{.is-info}
-  
+Здесь можно найти ответы на частые вопросы о начале работы в DOCS, документах, замечаниях и согласованиях.
+
+По вопросам доступа обратитесь к администратору. Поддержка — [support@sgnl.pro](mailto:support@sgnl.pro) · [Telegram-бот](https://t.me/signal_helpdesk_bot).
+
 ## С чего начать
 
 <details>

@@ -8,6 +8,8 @@ editor: markdown
 dateCreated: 2025-09-22T11:06:01.446Z
 ---
 
+В этом разделе можно найти инструкции по настройке и использованию инструментов SIGNAL для Navisworks.
+
 - [Настройки](/tools/navis/settings)
 - [Панель](/tools/navis/panel)
 - [Согласование](/tools/navis/approval)

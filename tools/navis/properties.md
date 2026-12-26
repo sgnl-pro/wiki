@@ -1,6 +1,6 @@
 ---
 title: TOOLS. Свойства
-description: 
+description: "Копирование и очистка свойств элементов Navisworks, обмен свойствами с Revit"
 published: true
 date: 2026-05-15T14:27:03.680Z
 tags: tools
@@ -8,12 +8,11 @@ editor: markdown
 dateCreated: 2025-09-21T11:57:03.438Z
 ---
 
->Набор инструментов для работы с атрибутивной информацией модели. Копируйте свойства во вкладку SIGNAL, очищайте значения и синхронизируйте их с Revit.
-{.is-info}
-
-![roamer_w0np5xunca.png](/sgnl_tools_navis/prop/roamer_w0np5xunca.png)  
+В Navisworks можно копировать свойства элементов на вкладку SIGNAL, очищать значения и синхронизировать их с Revit.
 
 ## Копировать {#copy}
+
+![roamer_w0np5xunca.png](/sgnl_tools_navis/prop/roamer_w0np5xunca.png)
 
 > Инструмент позволяет скопировать значения свойств из одной вкладки в другую
 {.is-info}

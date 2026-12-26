@@ -1,6 +1,6 @@
 ---
 title: TOOLS. Расчет
-description: 
+description: "Подсчёт объёма, площади, длины, количества и веса элементов модели в Navisworks"
 published: true
 date: 2026-05-15T14:13:40.329Z
 tags: tools
@@ -8,12 +8,13 @@ editor: markdown
 dateCreated: 2025-09-21T11:31:53.959Z
 ---
 
-> Используя команды из вкладки "Расчет" можно получить значения соответствующих параметров у элементов. Названия параметров, с которых требуется собирать значения, задаются в Настройках SIGNAL в разделе [_Количественное свойство_](https://wiki.sgnl.pro/e/ru/tools/navis/settings#calculation)
-{.is-info}
-
-![roamer_tv5wrkj2h3.png](/sgnl_tools_navis/calc/roamer_tv5wrkj2h3.png)    
+В Navisworks можно рассчитать объём, площадь, длину, количество и вес элементов по свойствам модели.
 
 ## Объем/Площадь/Длина/Кол-во/Вес {#common}
+
+Свойства для расчёта задаются в настройках SIGNAL в разделе [«Количественное свойство»](/ru/tools/navis/settings#calculation).
+
+![roamer_tv5wrkj2h3.png](/sgnl_tools_navis/calc/roamer_tv5wrkj2h3.png)
 
 1\. Выберите элемент/элементы и нажмите на вкладке SIGNAL на панели Расчеты ➤ Объем/Площадь/Длина/Кол-во/Вес
 

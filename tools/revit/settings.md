@@ -1,5 +1,5 @@
 ---
-title: TOOLS. Настройки
+title: "TOOLS FOR REVIT. Настройки"
 description: "Настройки SIGNAL для Revit, раскраска, количественные свойства, компании и копирование параметров"
 published: true
 date: 2026-10-24T07:40:58.044Z
@@ -8,13 +8,15 @@ editor: markdown
 dateCreated: 2025-09-21T13:04:35.671Z
 ---
 
+В настройках SIGNAL TOOLS для Revit можно задать правила раскраски, выбрать количественные свойства и параметры для копирования.
+
+## Основные {#general}
+
 Настройки плагина SIGNAL TOOLS for Revit находятся на панели Настройки ➤ Настройки
 
 ![image-1683718160995.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcNBmrRNSKKqTbGUs6wlHhT9uywpMU9IeUjH8vHb32vtBLl3RwrvJP5pkMx09daNzbwOihpITg-v4a3Ur1eH9CGb1ke3VdU4w4bADXhFnV_12wIkVKUqsfJ85HO0IXNgjNFslHO-T3lvZcoggJtgA?key=_8pwR1JvEne1qpW3eVJzug)
 > Проверка лицензии выполняется при начале использования функционала плагина. Модуль TOOLS делится на TOOLS Free и TOOLS PRO.
 {.is-info}
-
-## Основные {#general}
 
 1\. Нажмите на панели Настройки ➤ Настройки ➤ Основные
 
