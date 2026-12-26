@@ -2,7 +2,7 @@
 title: SIGNAL. Частые вопросы
 description: Ответы на частые вопросы о входе в SIGNAL, документах, замечаниях и согласованиях
 published: true
-date: 2026-02-04T13:32:12.394Z
+date: 2026-12-26T15:43:55.129Z
 tags: general
 editor: markdown
 dateCreated: 2025-09-12T09:34:38.591Z
@@ -14,11 +14,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 ## С чего начать
 
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">01</span>
-        <span style="flex-grow: 1;">Вход в систему</span>
-    </summary>
+### Вход в систему
   
 Когда вас добавят в систему, на почту придёт письмо с логином и временным паролем. Перейдите по ссылке из него:
 
@@ -37,13 +33,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Вход по приглашению](/hub/user#invitation_login).
 
-</details>
-
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">02</span>
-        <span style="flex-grow: 1;">Вход в проект</span>
-    </summary>
+### Вход в проект
   
 Когда вас добавят в проект, на почту придёт письмо. Перейдите по ссылке из него:
 
