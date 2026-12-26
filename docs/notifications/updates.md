@@ -2,7 +2,7 @@
 title: DOCS. Уведомления — История изменений
 description: 
 published: true
-date: 2026-09-23T08:00:00.891Z
+date: 2026-12-26T10:31:30.907Z
 tags: docs
 editor: markdown
 dateCreated: 2026-09-23T07:50:42.999Z
@@ -34,12 +34,6 @@ dateCreated: 2026-09-23T07:50:42.999Z
 **[2026.9](/general/updates/2026-9)** ^21.05.2026^
 
 :fire: Расширенные настройки событий, каналов и объединения уведомлений перенесли в [профиль HUB](/hub/user#notifications). В DOCS оставили включение уведомлений для текущего проекта и управление подписками на папки.
-
-![chrome_lakprgntqe.png](/chrome_lakprgntqe.png)
-
-![chrome_3jcfnw889i.png](/chrome_3jcfnw889i.png)
-
-![chrome_t8snhkzvur.png](/chrome_t8snhkzvur.png)
 
 ----
 **[2025.37](/general/updates/2025-37)** ^27.11.2025^
