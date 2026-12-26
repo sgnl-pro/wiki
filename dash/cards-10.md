@@ -1,6 +1,6 @@
 ---
 title: DASHBOARD. Карточки 10. Общие
-description: Общие карточки DASHBOARD: альбом, показатели проекта, риски, графики и таблица из DOCS
+description: "Общие карточки DASHBOARD: альбом, показатели проекта, риски, графики и таблица из DOCS"
 published: true
 date: 2026-11-19T06:25:29.559Z
 tags: dash
