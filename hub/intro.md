@@ -2,7 +2,7 @@
 title: HUB. Введение
 description: Устройство HUB, роли в компании, начало работы и создание компании
 published: true
-date: 2026-09-24T05:03:00.489Z
+date: 2026-12-26T11:35:21.679Z
 tags: hub
 editor: markdown
 dateCreated: 2025-06-24T16:50:10.735Z
@@ -61,5 +61,3 @@ dateCreated: 2025-06-24T16:50:10.735Z
 {.is-warning}
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfTY75oKWEB7SrkuuZXe8fSoFfF8QQReiZoqOGB7yLJa9e2tl1BSatRAjBI_t4sNBZcvVqwTUlGbBqyiQSvb941orzC2Ie-NDqY2NdJfmyESSS9kFc4CeyTTnMGv4_jhqea47vZwFJ_y1X4G3lFW6tS-5s?key=qA_rPwevXHo6Xnot-JrtBg)
-
-#
