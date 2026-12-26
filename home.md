@@ -2,14 +2,11 @@
 title: СПРАВКА ПО SIGNAL
 description: Текущая версия: 2026.23 от 24.12.2026
 published: true
-date: 2026-12-26T15:59:03.445Z
+date: 2026-12-26T16:27:38.832Z
 tags: 
 editor: markdown
 dateCreated: 2025-06-24T16:23:47.235Z
 ---
-
-> Вышел **[релиз 2026.23 от 24.12.2026](/general/updates/2026-23).** Посмотрите, что изменилось в продуктах SIGNAL.
-{.is-info}
 
 - [ОБЩИЕ СВЕДЕНИЯ](/general)
 - [SIGNAL <span style="background: linear-gradient(45deg, #2D4E67, #112538); color: white; padding: 2px 6px; border-radius: 4px;">HUB</span>](/hub)
@@ -19,3 +16,6 @@ dateCreated: 2025-06-24T16:23:47.235Z
 - [SIGNAL <span style="background: linear-gradient(45deg, #83E6C7, #00CD8D); color: white; padding: 2px 6px; border-radius: 4px;">INSPECTION</span>](/insp)
 - [SIGNAL <span style="background: linear-gradient(45deg, #7AA6CF, #7D96AD); color: white; padding: 2px 6px; border-radius: 4px;">TOOLS</span>](/tools)
 {.links-list}
+
+> Вышел **[релиз 2026.23 от 24.12.2026](/general/updates/2026-23).** Посмотрите, что изменилось в продуктах SIGNAL.
+{.is-info}
