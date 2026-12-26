@@ -10,10 +10,10 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 Раскройте название урока, чтобы посмотреть видео в справке. Под плеером можно выбрать другую площадку.
 
-# Вкладки {.tabset}
+[Все видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/)
 
-## DOCS для пользователя
-<span id="docs-user"></span>
+## DOCS для пользователя {#docs-user}
+<span id="sgw-docs-для-пользователя"></span>
 
 <details class="signal-video">
 <summary>Часть I. Вход в проект и права доступа к папкам · 11:31</summary>
@@ -57,8 +57,8 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 </details>
 
-## DOCS для администратора проекта
-<span id="docs-admin"></span>
+## DOCS для администратора проекта {#docs-admin}
+<span id="sgw-docs-для-администратора-проекта"></span>
 
 <details class="signal-video">
 <summary>Часть I. Создание проекта, добавление пользователей, права на папки и работа с файлами · 12:08</summary>
@@ -95,8 +95,8 @@ dateCreated: 2026-12-23T08:17:49.068Z
 
 </details>
 
-## DOCS Disk и DOCS Mobile
-<span id="docs-apps"></span>
+## DOCS Disk и DOCS Mobile {#docs-apps}
+<span id="sgw-docs-disk-и-docs-mobile"></span>
 
 <details class="signal-video">
 <summary>Работа с DOCS Disk в Проводнике Windows · 1:58</summary>
@@ -111,7 +111,3 @@ dateCreated: 2026-12-23T08:17:49.068Z
 [Открыть на RUTUBE](https://rutube.ru/video/7c98ac2ad6e19c6202e22ce343d85cfe/) · [Telegram](https://t.me/signal_docs/521)
 
 </details>
-
-#
-
-[Все видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/)

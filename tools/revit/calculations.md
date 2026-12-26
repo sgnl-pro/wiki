@@ -21,5 +21,3 @@ dateCreated: 2025-09-21T13:27:10.059Z
 2\. Получите соответствующее значение
 
 ![image-1683719103639.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdLIoHlaXgdTQTIpUSTTdncudVT0ma9CuV7Eh0hgj10VTnh-DIJ4Zo6IRwq72BmNKjFAXMjfrEmZA2tJxCD7xYxEOTkNm-2Akwob5cNPbzCUlHTgr2H1aXGhVkZ4vjBQNaipNXZ7oTB35-QZS5PQA?key=YXcjPbNSU0EtrPiT14ctdA)
-  
-#

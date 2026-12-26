@@ -12,13 +12,9 @@ dateCreated: 2025-09-21T12:21:15.211Z
 {.is-info}
   
 ![roamer_xspgc5f7ja.png](/sgnl_tools_navis/issues/roamer_xspgc5f7ja.png)  
-  
-# Вкладки{.tabset}
-  
-## Связь модели Navisworks с файлом DOCS
 
-<span id="model-docs"></span>
-
+## Связь модели Navisworks с файлом DOCS {#model-docs}
+<span id="sgw-связь-модели-navisworks-с-файлом-docs"></span>
 
 Свяжите открытую рабочую модель с файлом модели в DOCS, чтобы создавать и назначать замечания с привязкой к элементам этого файла. 
   
@@ -58,10 +54,9 @@ dateCreated: 2025-09-21T12:21:15.211Z
 
 
 Замечания также можно создавать из [результатов Checker](/ru/tools/navis/checker#создание-замечаний-docs-по-результатам-проверки).
-  
-## Комментарий
-### Комментарий {#comment}
-  
+
+## Комментарий {#comment}
+
 > Инструмент позволяет вносить комментарии в элемент
 {.is-info}
 
@@ -79,15 +74,8 @@ dateCreated: 2025-09-21T12:21:15.211Z
 -   Элемент окрасится в цвет указанный для комментариев в настройках [_“Раскраски”_](https://wiki.sgnl.pro/ru/tools/navis/settings#painting). По умолчанию оранжевый.
 -   Создаются поисковые наборы “Comments” с значением комментария и “IssueColor” с цветом замечания.
 
-  
-  
-  
+## Из DOCS {#from_docs_link}
 
-  
-  
-## Из DOCS
-### Из DOCS {#from_docs_link}
-  
 > *Инструмент для переноса и назначения замечаний из DOCS, на определенные элементы в модели, с ссылкой и комментариями полученными из веб-приложения.*
 {.is-info}
 
@@ -121,10 +109,8 @@ dateCreated: 2025-09-21T12:21:15.211Z
 
 После сохранения выберите замечание и продолжите привязку к элементам модели.
 
+## Импорт замечаний {#from_docs}
 
-## Импорт замечаний
-### Импорт замечаний {#from_docs}
-  
 > *Инструмент позволяет импортировать и закреплять замечания с привязкой по элементам, из модели SIGNAL DOCS в ту же модель Navisworks, по коду элементов.*
 {.is-info}
 
@@ -164,5 +150,3 @@ dateCreated: 2025-09-21T12:21:15.211Z
 Элементы перекрасятся в цвет замечания и будут иметь в свойствах категорию SIGNAL, в которой будет описано замечание.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc9vNcQiE-yzQfZ4lxzYhp1CGcgrdNpKuFZYaFnKBQ3Yf0inmw_5pjG5HTjjiP1KV30Mj_MfcaJq6y_2ENnAKTLp_CCiKfITFCTjJRZj9pbyoiORTz9brsKjFoxHTDyZMqj1pE0?key=IbnQ9QC0ZrgOH91pJKt7uA)
-
-#

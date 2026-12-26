@@ -12,10 +12,8 @@ dateCreated: 2025-09-21T12:32:52.422Z
 {.is-info}
 
 ![roamer_cym60edzzo.png](/sgnl_tools_navis/utilities/roamer_cym60edzzo.png)  
-  
-  
-# Вкладки{.tabset}
-## График работ
+
+## График работ {#sgw-график-работ}
 
 > Комплексный инструмент, который позволяет создать график производства работ в виде диаграммы ганта при помощи удобного графического интерфейса, а также визуализировать построение модели по созданному графику
 {.is-info}
@@ -254,13 +252,7 @@ _Способ 2. - Импорт укрупненных работ_
 
 ![image-1690894475789.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeiy2iNgTXxZ7TaSauRFM7KL51QLg5DCMKHXUqeJ32OvOJNo0io4R9_QABvqlcRHr4kl6j6rx3nR4adG8kcTR1HVKfdATXKu4SQQw95A1nxajHtY9VmewXPPzjrbn_5yw0jLLLmtNXZaPi2zrrH4Q?key=cARGhuBZ11N3r9azo6cjFA)
 
-
-
-
-  
-  
-  
-## Вложения
+## Вложения {#sgw-вложения}
 
 > Инструмент позволяет прикрепить документы к элементам по реестру в Excel.
 {.is-info}
@@ -273,7 +265,7 @@ _Способ 2. - Импорт укрупненных работ_
 
 ![image-1685696429261.jpg](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfvsxzH2OQDMygKA55-DTAJ9TpNjqU69lVhrIxWGh3Mzxjmu4mW0fDUnnugjrN3vApJtI-0v5rpRT0lebvxrY3N7OPNU94XrRYkEhN2XHo_ioKOrISf_flGXLmmPa5V37VZQPzdyBfp1oUTsNnDoA?key=WNZdJUhNIG01jsxJqayPXg)
 
-### **_Структура Excel файла_**
+### Структура Excel файла {#структура-excel-файла}
 
 ![image-1684853379671.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfBh0CJIx1p18JBPcfRe3RNyWCM-T6Rrd9kNNT4KEAFWMvDCxvhwxm-OSb3qOZ_UjtSOvY5UtW7VND5ubRdDr54lLjVfQ-A-u9D0uXDoMxrgablYKYLCq-M_vIbieo4QQG_19h0wiFbEkGMWX_3qw?key=WNZdJUhNIG01jsxJqayPXg)
 
@@ -290,5 +282,3 @@ _Способ 2. - Импорт укрупненных работ_
 ![image-1684853409359.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXexUWtplkg4rLv9El_Qyc7U6VJXQlcdv-ymNSLSU2dNS_34W5WauaVRg6DmjUKmE-xUpGcAkuqp65pzsP-GRvesRd5fuiR8KmHnn220_ARpzmNWXP-ayR9mRhAt8MHyXbDonecfzjGeSCsObp3GSA?key=WNZdJUhNIG01jsxJqayPXg)
 
 ![image-1684853414649.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeaVkNEnYn21614Tk5PW4Oj4PCz_S2ZzgONorWyZDhMzJb9uCwRPgnSzRELx6k-lehRNInymt3_tuUH1oZ98b0X3BFAnfXv8DhR_ZFny7Z2qg49owTRRYEsl-TKJM0k8DmFHAphPfevtJLP6_92?key=WNZdJUhNIG01jsxJqayPXg)
-  
-#

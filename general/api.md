@@ -11,57 +11,16 @@ dateCreated: 2025-11-06T14:53:09.140Z
 > Через API можно работать с файлами, замечаниями, согласованиями и другими данными SIGNAL из своей системы.
 {.is-info}
 
-<div class="signal-toc">
+## Начало работы {#doc}
+<span id="h-1-начало-работы"></span>
 
-#### [1. Начало работы](#doc) {#h-1-начало-работы}
-
-- [1.1 Адрес и документация](#api-docs)
-- [1.2 Подключение и авторизация в Swagger](#swagger)
-- [1.3 Запросы, ответы и ограничения](#api-rules)
-
-#### [2. Примеры](#examples) {#h-2-примеры}
-
-- [2.1 Подготовка](#example-setup)
-- [2.2 Авторизация](#example-auth)
-- [2.3 Загрузка файла](#example-upload)
-- [2.4 Скачивание файла](#example-download)
-- [2.5 Данные согласования](#example-review)
-- [2.6 Реестр замечаний](#example-issues)
-- [2.7 Видео и интеграции](#example-videos)
-
-#### [3. Справочник API](#reference) {#h-3-справочник-api}
-
-- [3.1 Файлы и версии](#reference-v1)
-- [3.2 Папки и доступ](#reference-folders)
-- [3.3 Замечания](#reference-issues)
-- [3.4 Согласования](#reference-reviews)
-- [3.5 Передачи](#reference-transfers)
-- [3.6 Формы](#reference-forms)
-- [3.7 Атрибуты](#reference-attributes)
-- [3.8 Компания и проекты](#reference-access)
-- [3.9 Модели и подписи](#reference-models)
-- [3.10 Другие модули](#reference-modules)
-- [3.11 Методы v2](#reference-v2)
-- [3.12 Коды ответов](#reference-errors)
-
-</div>
-
-# Вкладки {.tabset}
-## Начало работы
-###### 1. Начало работы {#doc}
-
-### Подразделы {.tabset}
-
-#### Документация
-###### 1.1. Адрес и документация {#api-docs}
+### Адрес и документация {#api-docs}
 
 -  Адрес API: `https://api.sgnl.pro`. 
 - Swagger: https://api.sgnl.pro/openapi/swagger/index.html
 - Схемы запросов и ответов в ReDoc для [API v1](https://api.sgnl.pro/openapi/redoc-v1/index.html) и [API v2](https://api.sgnl.pro/openapi/redoc-v2/index.html).
 
-
-#### Вход в Swagger
-###### 1.2. Подключение и авторизация в Swagger {#swagger}
+### Подключение и авторизация в Swagger {#swagger}
 
 1. Откройте [настройки компании в HUB](/hub/admin#settings) и добавьте интеграцию. Выберите разрешения (scopes) для нужных методов. При необходимости задайте срок действия интеграции. Нажмите **Сохранить**.
 
@@ -91,8 +50,7 @@ dateCreated: 2025-11-06T14:53:09.140Z
 
    ![Ввод токена в Swagger](/api/auth_swagger_7.png)
 
-#### Запросы
-###### 1.3. Запросы, ответы и ограничения {#api-rules}
+### Запросы, ответы и ограничения {#api-rules}
 
 В запросах к API передавайте токен в заголовке `Authorization: Bearer <token>`. Для тела в формате JSON используйте `Content-Type: application/json`.
 
@@ -100,13 +58,10 @@ dateCreated: 2025-11-06T14:53:09.140Z
 - Для передачи файлов используйте `signedUrl` из билета. Ссылка действует `ttlSec` секунд. Заголовок `Authorization` нужен в запросе к API за билетом. В хранилище передавайте только подписанную ссылку.
 - При `429` повторите запрос после паузы, указанной в `Retry-After`. Если сервер не ответил на запрос записи, проверьте результат перед повтором.
 
-## Примеры
-###### 2. Примеры {#examples}
+## Примеры {#examples}
+<span id="h-2-примеры"></span>
 
-### Подразделы {.tabset}
-
-#### Подготовка
-###### 2.1. Подготовка {#example-setup}
+### Подготовка {#example-setup}
 
 Для Python 3.10 и новее установите `requests` командой `python -m pip install requests`. На macOS используйте `python3`, если команды `python` нет. Примеры JavaScript запускаются в Node.js 22 и новее.
 
@@ -131,8 +86,7 @@ dateCreated: 2025-11-06T14:53:09.140Z
 
 Разрешения для этих запросов указаны в [справочнике](#reference). Файлы с результатами сохраняются в папке запуска, если Вы не указали другой путь. При совпадении имён скрипт перезапишет выходные файлы.
 
-#### Авторизация
-###### 2.2. Авторизация {#example-auth}
+### Авторизация {#example-auth}
 
 Запустите этот пример, чтобы проверить ключ интеграции и выбранные разрешения. Сохраните файл `signal_api.py` или `signal_api.mjs` рядом со скриптами, которые будут пользоваться API.
 
@@ -235,8 +189,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 }
 ```
 
-#### Загрузка
-###### 2.3. Загрузка файла {#example-upload}
+### Загрузка файла {#example-upload}
 
 Используйте пример, чтобы загрузить локальный файл в выбранную папку DOCS. В папке появится новый файл, а в терминале — идентификаторы объекта, версии и файла.
 
@@ -353,8 +306,7 @@ const item = await apiRequest(token, "PUT", "/public/v1/items/file", { body });
 console.log("itemId:", item.data);
 ```
 
-#### Скачивание
-###### 2.4. Скачивание файла {#example-download}
+### Скачивание файла {#example-download}
 
 Используйте пример, чтобы скачать файл из DOCS по ссылке на него. Укажите ссылку вида `https://docs.sgnl.pro/projects/…/folders/…/items/…` в `SIGNAL_DOCS_URL` или задайте ID файла в `SIGNAL_ITEM_ID`.
 
@@ -501,8 +453,7 @@ try {
 console.log("Файл сохранён:", destination);
 ```
 
-#### Согласования
-###### 2.5. Данные согласования {#example-review}
+### Данные согласования {#example-review}
 
 Используйте пример, чтобы собрать данные для своего отчёта по согласованию. Задайте `SIGNAL_PROJECT_ID` и `SIGNAL_REVIEW_ID`. Результат сохранится в `review.json`. Для другого имени задайте `SIGNAL_OUTPUT`.
 
@@ -573,8 +524,7 @@ await writeFile(destination, JSON.stringify({
 console.log("Данные согласования сохранены:", destination);
 ```
 
-#### Замечания
-###### 2.6. Реестр замечаний {#example-issues}
+### Реестр замечаний {#example-issues}
 
 Используйте пример, чтобы выгрузить неудалённые замечания проекта для работы в Excel или дальнейшей обработки. Укажите `SIGNAL_PROJECT_ID`. Скрипт создаст два файла.
 
@@ -704,8 +654,7 @@ await writeFile(stem + ".json", JSON.stringify(issues, null, 2), "utf8");
 console.log("Сохранено " + issues.length + " замечаний: " + stem + ".csv и " + stem + ".json");
 ```
 
-#### Видео
-###### 2.7. Видео и интеграции {#example-videos}
+### Видео и интеграции {#example-videos}
 
 Авторизация
 
@@ -725,14 +674,12 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 - [Сбор аналитики в SIGNAL DOCS](https://vkvideo.ru/video-230401166_456239023)
 - [Ежедневный отчет в Telegram по событиям в SIGNAL DOCS](https://vkvideo.ru/video-230401166_456239026)
 
-## Справочник
-###### 3. Справочник API {#reference}
+## Справочник API {#reference}
+<span id="h-3-справочник-api"></span>
 
 При запросе токена передайте разрешение из колонки **Scope** в массиве `scopes`. Раскройте **Контракт** в строке метода, чтобы посмотреть, что передать и какой ответ вернёт API. Параметры строки запроса указываются после знака `?`. В постраничной выдаче `Take` задаёт размер страницы, а `Skip` — сколько записей пропустить. Под каждым методом есть ссылка на ReDoc с описанием полей, запросов и ответов.
 
-### Разделы справочника {.tabset}
-#### Файлы
-###### 3.1. Файлы и версии {#reference-v1}
+### Файлы и версии {#reference-v1}
 
 **Номер версии и запись в истории.** В [списке версий](#ref-v1-version-list) поле `id` идентифицирует версию файла, а `itemVersionId` — конкретную запись в истории. Например, если после v2 снова сделать актуальной v1, запись получит порядковый номер `itemVersionNumber` 3 и новую дату `itemVersionAdded`. В интерфейсе останется номер 1 из поля `itemVirtualVersionNumber`.
 
@@ -889,8 +836,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Папки
-###### 3.2. Папки и доступ {#reference-folders}
+### Папки и доступ {#reference-folders}
 
 ##### Копирование папок DOCS {#copy-folders}
 
@@ -994,8 +940,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Замечания
-###### 3.3. Замечания {#reference-issues}
+### Замечания {#reference-issues}
 
 <div aria-label="Справочник API — Замечания" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
@@ -1102,8 +1047,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Согласования
-###### 3.4. Согласования {#reference-reviews}
+### Согласования {#reference-reviews}
 
 **Как изменить плановые даты.** Вызовите [PATCH /public/v1/reviews](#ref-v1-review-update). Чтобы изменить только начало, передайте `id` согласования и `planStartDate`. При проверке срока система учитывает и уже заданную дату завершения. Если новый старт позже неё, передайте обе даты в одном запросе.
 
@@ -1230,8 +1174,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Передачи
-###### 3.5. Передачи {#reference-transfers}
+### Передачи {#reference-transfers}
 
 **Как получить ссылку для получателя.** По [списку типов](#ref-v1-documentstransfertype) проверьте `settings.publicShared`. Значение `true` разрешает отправлять передачи этого типа по ссылке. Для конкретного пакета запросите [действующую ссылку](#ref-v1-transfer-share) по его `id`. Метод возвращает уже созданную ссылку.
 
@@ -1338,8 +1281,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Формы
-###### 3.6. Формы {#reference-forms}
+### Формы {#reference-forms}
 
 **Выбор метода.** Если известны идентификаторы форм, запросите [сводку по списку в v1](#ref-v1-projectform-summary). Для отбора по нескольким проектам, типам и статусам используйте [поиск в v2](#ref-v2-forms-summary). Оба метода требуют `forms:project_form:read`.
 
@@ -1458,8 +1400,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Атрибуты
-###### 3.7. Атрибуты {#reference-attributes}
+### Атрибуты {#reference-attributes}
 
 <div aria-label="Справочник API — Атрибуты" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
@@ -1542,8 +1483,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### HUB
-###### 3.8. Компания и проекты {#reference-access}
+### Компания и проекты {#reference-access}
 
 Чтобы создать проект, получите [типы его атрибутов](#ref-v1-settingsattributetype) с фильтром `destinationTypes: ["HubProject"]`. Используйте идентификаторы типов и подходящие значения из справочника. Если при создании нужно подключить модули, получите их идентификаторы через [список приложений](#ref-v1-applications).
 
@@ -1710,8 +1650,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Модели и ЭП
-###### 3.9. Модели и подписи {#reference-models}
+### Модели и подписи {#reference-models}
 
 **Конвертация в SIGNAL Viewer.** [Запустите конвертацию версии файла](#ref-v1-signal-viewer-convert), затем проверьте ход обработки по `itemVersionId`. Когда модель готова, запросите временные ссылки по `modelId` и `itemId`. В ответе будут ссылки на модель и свойства элементов, а при наличии — на BIM-данные.
 
@@ -1808,8 +1747,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Модули
-###### 3.10. Другие модули {#reference-modules}
+### Другие модули {#reference-modules}
 
 <div aria-label="Справочник API — Модули" role="region" tabindex="0" style="width:100%;max-width:100%;box-sizing:border-box;overflow-x:auto;border:1px solid rgba(128,128,128,.32);border-radius:6px">
 <table style="width:100%;min-width:48rem;table-layout:fixed;box-sizing:border-box;border:0;border-radius:0;margin:0">
@@ -1928,8 +1866,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### API v2
-###### 3.11. Методы v2 {#reference-v2}
+### Методы v2 {#reference-v2}
 
 **Как выгрузить сводку форм по нескольким проектам**
 
@@ -2014,8 +1951,7 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 </table>
 </div>
 
-#### Ответы
-###### 3.12. Коды ответов {#reference-errors}
+### Коды ответов {#reference-errors}
 
 | Код | Значение и следующий шаг |
 | --- | --- |
@@ -2029,7 +1965,3 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 | 450 | Достигнута квота ресурса. Для увеличения квоты обратитесь в поддержку. |
 | 500 | Ошибка сервера. Сохраните время, метод, путь и код ответа для обращения в поддержку, не передавая секреты. |
 | 550 | Сервис временно недоступен. Повторите чтение позднее. Перед повтором записи проверьте её результат. |
-
-
-
-#

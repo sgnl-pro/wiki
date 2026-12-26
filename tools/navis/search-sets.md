@@ -12,15 +12,9 @@ dateCreated: 2025-09-21T12:26:39.914Z
 {.is-info}
   
 ![roamer_oahozdridz.png](/sgnl_tools_navis/search_sets/roamer_oahozdridz.png)  
-  
-  
-# Вкладки{.tabset}
-  
-  
-  
-## Стандартные
-### Стандартные {#standart}
-  
+
+## Стандартные {#standart}
+
 > Инструмент позволяет создавать поисковые наборы (ПН) по предварительно настроенным правилам, указанным в [_"настройках Стандартные ПН”_](https://wiki.sgnl.pro/ru/tools/navis/settings#standart_searchsets)
 {.is-info}
 
@@ -35,14 +29,8 @@ dateCreated: 2025-09-21T12:26:39.914Z
 
 ![image-1683704585424.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNI4X8jFqbDjFPapHmsIvQtNIiFFguQ03dX_w0596R36X1F2g5oJzlL3eEvlJBppW1Cw5EY0aqAd17r3eGcRLsj2JJNIc1pVX6qn9PfhLb3UMvtFs1A4ooMKbVhMvR6vZNz3HsqCETp-2r7uNS3g?key=0FOvWB_zpHgdV8W7GcFEcw)
 
+## Наборы из Excel {#excel}
 
-  
-  
-  
-  
-## Наборы из Excel
-### Наборы из Excel {#excel}
-  
 > Инструмент позволяет создавать поисковые наборы (ПН) по определенным правилам, указанным в Excel файле.
 {.is-info}
 
@@ -56,8 +44,8 @@ dateCreated: 2025-09-21T12:26:39.914Z
 <details>  
 <summary> 3. Варианты создания поисковых наборов: </summary>
 
-### Вкладки{.tabset} 
-#### Вариант 1  
+### Вариант 1 {#sgw-вариант-1}
+
 Данный вариант используется для создания структуры по видам работ или реализации структуры классификатора элементов компании.
 
 Скачать файл шаблона можно [по ссылке](https://docs.sgnl.pro/s/f/01a20dc5-722a-751d-995e-e0e2da2320d0)
@@ -97,7 +85,7 @@ W2.1.1 - означает, что ПН должен быть создан вну
 
 ![image-1683710700448.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfrFcCSRb0eOydoiX1HGDVC3pmKt7PhmunLiimBisTD-8P8QL6ZnkZPhaJBg8F4UZo0c8XAwtCl-fhVEpubgZh_R6J5lPKbtZdCIzbCBLm1dNMvsnUVVqXN1_gVQaJnYgBtl_FbYWBFgaP9iyfZig?key=QmJxTI8etnagPturaVkHuw)
 
-#### **Вариант 2**
+### Вариант 2 {#sgw-вариант-2}
 
 Данный вариант отличается от первого варианта тем, что Код и Описание записаны в одном столбце через дефис.
 
@@ -113,7 +101,7 @@ W2.1.1 - означает, что ПН должен быть создан вну
 
 ![image-1683710792431.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf-1y2BuQVkJuA72Uy_xAWvzFccywZR6LKMxfQQYrEzwpzajEkNNfTbNsTGeebpc3bB3lDgJsGee_SyuT9sH8O3EGnRQiDZ2RWoRHc4Zs8nVSnv4V3D-QUCSHCd4c7ShMd3few9RnPQ6TZ5Egwo-Q?key=QmJxTI8etnagPturaVkHuw)
 
-#### **Вариант 3**
+### Вариант 3 {#sgw-вариант-3}
 
 Данный вариант используется для группировки известных имен типоразмеров в группы или для других группировок значений в один ПН.
 
@@ -179,14 +167,8 @@ W2.1.1 - означает, что ПН должен быть создан вну
 
 ![image-1701156432824.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfOSxy0pzO4XoTH7ePVdaO1sdLMXx0cu10JttsCaOlg8w1-tqXETTml8_xMxjJ59rnTMXjIik853eiVxeUzbPbhW2u-lBd4aqFNlrn203aVgl4M5HfFczDi5wFH_YEbqBB0jLE-fvGpibybUGe3Ww?key=QmJxTI8etnagPturaVkHuw)
 
-  
-  
-  
-  
-  
-## Работы
-### Работы {#jobs}
-  
+## Работы {#jobs}
+
 > Инструмент позволяет создавать поисковые наборы (ПН) по [_условиям видов работ_](https://wiki.sgnl.pro/ru/tools/navis/panel#jobs)
 {.is-info}
 
@@ -206,9 +188,8 @@ W2.1.1 - означает, что ПН должен быть создан вну
 
 Для поискового набора выполненных работ, создаваемого командой **«Закрыть»**, можно настроить группировку элементов по свойству модели. Укажите нужное свойство в настройках набора: например, чтобы отдельно собирать выполненные работы по этажам. Название свойства должно соответствовать данным элементов модели.
 
-## TimeLiner
-### TimeLiner {#timeliner}
-  
+## TimeLiner {#timeliner}
+
 > Инструмент по данным из стандартного TimeLiner Navisworks разбивает модель на элементы до и после выбранной даты, создавая поисковые наборы Before, After и Null. Благодаря этому можно посмотреть, какие элементы должны быть уже выполнены по плану на выбранную дату, и какие элементы по плану предстоит выполнить. Также инструмент создает поисковые наборы Planned по данным вкладки “Планируемое завершение” из стандартного TimeLiner Navisworks, благодаря чему данную модель можно подгрузить в карточки “План-Факт” модуля DASHBOARD как модель с плановыми работами.
 {.is-info}
 
@@ -226,14 +207,8 @@ W2.1.1 - означает, что ПН должен быть создан вну
 
 Также в элементах во вкладке “SIGNAL” будет создано свойство Planned. По этому свойству в панели “Наборы” будут созданы соответствующие поисковые наборы с плановыми датами. Данную модель можно будет использовать как плановую модель для карточек [_“План-Факт”_](https://wiki.sgnl.pro/ru/dash/cards-50) модуля DASHBOARD.
 
-  
-  
-  
-  
-  
-## Классификатор
-### Классификатор {#clasification}
-  
+## Классификатор {#clasification}
+
 > Инструмент позволяет создавать поисковые наборы (ПН) по классификатору.
 {.is-info}
 
@@ -259,7 +234,3 @@ W2.1.1 - означает, что ПН должен быть создан вну
 3\. В панели “Наборы” будут созданы поисковые наборы с разбивкой по коду классификатора
 
 ![image-1683727106307.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXexlhjZCAAXshcWzAYPM5lCtoYondstmlNW_5F1Yvne4Xcnj5faMQ6mB1RhVS8DI6byYXBelIRpD5XxExI3dndk6m1h3LHvNG-hb0EoQ6Gzf--XgW_DTGIfrGVFEqTxE43dPASfs_opYreRz75x?key=2j5kwhMc0yyoVWDffyq5cA)
-
-  
-  
-#

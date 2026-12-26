@@ -12,13 +12,9 @@ dateCreated: 2025-09-21T11:09:12.445Z
 {.is-info}
 
 ![image-1684403221122.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdV1bmw49Rk9Wn_iW-KBxRm9JV2lma4p8tBEp3_WoiWHhbMFjr55Mk6PWuaX2O61ariQz_ALzRC6zTGyWnna19s3Qlim_eFmCvNw2cyhLZH_FL6v0J0ALoNuwq7S3caHas0KdNFM9KXY_ZFAYgkUg?key=tRlsOkJXozCsU1RvreZA6g)
-  
-  
-# Вкладки{.tabset}
 
-  
 ## Свойства SIGNAL {#attributes}
-### Свойства SIGNAL {#attributes}
+<span id="sgw-свойства-signal"></span>
 
 На данной вкладке отображаются все свойства SIGNAL и их значения, а также [_количественные величины_](https://wiki.sgnl.pro/ru/tools/navis/calculation#common) (Объем/Площадь/Длина/Вес) выбранных элементов.
 
@@ -27,12 +23,8 @@ dateCreated: 2025-09-21T11:09:12.445Z
 -   ***Кнопка “ПРИМЕНИТЬ СТАНДАРТНЫЙ ВИД”*** изменяет настройки видового экрана для более комфортной работы с моделью.
 -   ***Кнопка “Редактировать”***  позволяет отредактировать значение свойства у элемента/элементов.
 
-  
-  
-
 ## Работы {#jobs}
-### Работы {#jobs}
-  
+
 На данной вкладке отображается настройка видов работ и избранных свойств.
 
 ### Виды работ
@@ -58,8 +50,7 @@ dateCreated: 2025-09-21T11:09:12.445Z
 
 С помощью инструмента [_“Работы”_](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs) можно создать поисковые наборы видов работ
 
-<details>  
-<summary> Импорт из Excel </summary>
+#### Импорт из Excel
 
 ![image-1683286603846.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeU6jReyLVlI7mQMfIoxv0_viQJ2sgFg1PY7SNiKUH0VGVAmJidmnBOe7mV1TZUUqruVy_NMFkjNBqv0_h8hgjAr3f3R0eM1SgZvIjlmOj6WUmvHpO81xUSCopVMVnPeBFEqyk0z1nKYjaG6OBpxw?key=jUT98gLp1Q8zkf4jZozAlA)
 
@@ -94,15 +85,8 @@ W2.1.1 - означает, что вид работ должен быть соз
 
 ![image-1683286673654.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe2pJKpSlK9M35q5AUavk1ICLo3oX7824fkQ7pMTpWrq4Q3Xg_03sQ56sCqWxBj8-4XTz37fhXg2V431AZ2FaFq-o-4E33-HCN3BD5WtrmRejfeI7mAJCShiRXvT4FWHPxQAVuujbOKD7R907JEOg?key=jUT98gLp1Q8zkf4jZozAlA)
 
-</details>
-
-  
-  
-  
-  
 ## Избранные свойства {#fav_attributes}
-### Избранные свойства {#fav_attributes}
-  
+
 Данная настройка собирает в одном месте избранные свойства, которые помогают в создании условий для видов работ и могут быть выгружены в [BIM-Link]() для упрощения поиска только необходимых свойств.
 
 ![image-1684403381860.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeG5XgAlqrvemXV7wOhoSTkE2KRezYBv-7AyajHhAtNIFBHhlPhT2x9PzN_fciGgbZTiJSfEgfIcNwGAFH0fpqRoA1BrWh9xT3J9YLNH--Pb7m0QzbkN_CB2UFgnsf6YJ-hO8zzWkzJRxadJyh6?key=TD6yNyO8q0mQqb8xM9spyA)
@@ -119,11 +103,7 @@ W2.1.1 - означает, что вид работ должен быть соз
 
 3\. Выбранные свойства добавятся в список избранных свойств. При выборе какого-либо элемента в столбце “Значение” будет появляться значение свойства выбранного элемента. С помощью избранных свойств можно создать условия для видов работ (См. [_Создание условий)_](https://wiki.sgnl.pro/ru/tools/navis/settings#standart_searchsets)
 
-  
-  
-  
 ## Вложения {#attachments}
-### Вложения {#attachments}
 
 На данной вкладке отображаются прикрепленные папки и файлы к элементам.
 
@@ -159,9 +139,7 @@ W2.1.1 - означает, что вид работ должен быть соз
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd-kFM7TTYVFVTd8KpD9BeC9YEHbpKI7-Tp2whsZGc6m1lq1GPP4CFDHYDstUzDaZH5gAS13Uqcwd-ILci15mRojJgUMPkgWisFKYY5XwVbyBD8ZLugGHcO3o_qIXfUAuHJs1YWHzvCd84ts29nIQ?key=aqcxwRFcmRWJMTA192jxog)
 
-
-
-## Пользовательские свойства
+## Пользовательские свойства {#sgw-пользовательские-свойства}
 
 На данной вкладке отображаются пользовательские свойства и их значения. Всего есть 4 вида пользовательских свойства: Вычисляемое, Редактируемое, Количество с коэффициентом и Мульти-Вычисляемое.
 
@@ -210,5 +188,3 @@ W2.1.1 - означает, что вид работ должен быть соз
 ![image-1684403994632.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXecBce2ydMtkD-4SeV4OKxgwDaKyQkdfyGok79IDKtzq81Y1TRFmJ2rWmgrOOSQ9DumaIEJkX1a-BOm9pgIfYjdhcOd3fJTIMPO5GIyF9a-GObSeGhAq_Z-XYL-1nSGDBQJdUUSHVhYq5schNTILw?key=dtY1kvnFechnFCTGfw8Gnw)
 
 -   ***В строке “Разделитель”*** укажите значение для разделителя между свойствами, например, дефис “-”
-
-#

@@ -13,13 +13,8 @@ dateCreated: 2025-09-21T13:04:35.671Z
 ![image-1683718160995.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcNBmrRNSKKqTbGUs6wlHhT9uywpMU9IeUjH8vHb32vtBLl3RwrvJP5pkMx09daNzbwOihpITg-v4a3Ur1eH9CGb1ke3VdU4w4bADXhFnV_12wIkVKUqsfJ85HO0IXNgjNFslHO-T3lvZcoggJtgA?key=_8pwR1JvEne1qpW3eVJzug)
 > Проверка лицензии выполняется при начале использования функционала плагина. Модуль TOOLS делится на TOOLS Free и TOOLS PRO.
 {.is-info}
-  
-  
-# Вкладки{.tabset}
-  
-  
-## Основные
-### Основные {#general}
+
+## Основные {#general}
 
 1\. Нажмите на панели Настройки ➤ Настройки ➤ Основные
 
@@ -33,13 +28,8 @@ dateCreated: 2025-09-21T13:04:35.671Z
 
 ![image-1683718201436.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeeMEkolmyD_jqK7qwKm1FA1-7ec8oZia0Qq2_7tzntL9N8t0H8YQVKPx3RONQ_6TiJeYsAMEN_Z1moBCMpYGpe5uOX9URsBCXgyUef241nVWPGuaVc2RuVng_6KmnV9b-owDcbZfAi3X6jKm8N5Q?key=_8pwR1JvEne1qpW3eVJzug)
 
-  
-  
-  
-  
-## Раскраска
-### Раскраска {#painting}
-  
+## Раскраска {#painting}
+
 > Настройка позволяет указать цвета для раскраски элементов при помощи создания фильтров для видов. С помощью галочки Вы можете активировать автоматическое раскрашивание при использование команды, а также назначить цвет автоматического присваивания
 {.is-info}
 
@@ -49,12 +39,7 @@ dateCreated: 2025-09-21T13:04:35.671Z
 
 -   При использовании команд [_Завершить/Принять/Запланировать_](https://wiki.sgnl.pro/app/page/1F_NQGrCyKvBs3TK006Kjjpemo_sPDwrdym1S8PKnCbc) записывает значение в параметр “S Color”
 
-  
-  
-  
-  
-## Количественное свойство
-### Количественное свойство {#calculation}  
+## Количественное свойство {#calculation}
 
 > В текущем списке задаются имена параметров, используемых для сбора суммарных числовых характеристик элементов (Объем/Площадь/Длина) при работе с разделом [_Расчеты_](/ru/tools/revit/calculations). Если у элемента имеется хотя бы один параметр из списка, то из этого параметра берется значение для подсчета. Порядок параметров в списке соответствует порядку поиска параметров у элемента
 {.is-info}
@@ -65,13 +50,8 @@ dateCreated: 2025-09-21T13:04:35.671Z
 
 -   Для добавления нового параметра нажмите “+”. После этого впишите параметр вручную или выберите из списка.
 
-  
-  
-  
-  
-## Компании
-### Компании {#companies}
-  
+## Компании {#companies}
+
 > Настройка позволяет добавить Компании, осуществляющие отдельные виды работ на объекте, и указать их при использовании инструментов [_Завершить/Принять/Запланировать._](/ru/tools/revit/acceptance)
 {.is-info}
 
@@ -85,16 +65,13 @@ dateCreated: 2025-09-21T13:04:35.671Z
 
 ![image-1683718369795.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdJY3yGlKht_S8atLDweCPbBzm16UPYE2GcJ8bf3owGpRRSZUWGKJ9zzaE8ivl0QcmVoNjrcGKHpXyqoeD26xQy3-5l7lu6wInfGg0KoMzXhOTat8Yo4rbDeVp1FkbgmavVD2LjRLIX6ISGlmVXVQ?key=jqd6IlUkmDJD9M40khVxJQ)
 
-  
-  
-  
 ## Пользовательские свойства {#custom-properties}
+<span id="sgw-пользовательские-свойства"></span>
 
 При настройке добавляемых пользовательских свойств в Revit можно использовать до **50 свойств**.
 
-## Параметры для копирования
-### Параметры для копирования {#copying}
-  
+## Параметры для копирования {#copying}
+
 > В текущем списке задаются имена параметров, которые должны копироваться из связанного файла при использовании инструментов [_Фиксации элементов_](https://wiki.sgnl.pro/ru/tools/revit/copying)
 {.is-info}
 
@@ -103,5 +80,3 @@ dateCreated: 2025-09-21T13:04:35.671Z
 ![image-1683718389228.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXerOLdE-mEwbZ0hYojtR287nY2VnHmGzaVUwdWcFTmX6No9QPB8JnKNU3Kt9yFqwA1648nE9n5rohMY_cYY17QCHwHYZ9BTbrhqMxuLIvD1-trE4cxm-aClRzsXV1tvZ05nqGH2WMmtP2ZrjytdBQ?key=_X-eBJLVj_c1ZiwgXRb_TA)
 
 -   Добавьте названия параметров, которые должны копироваться при фиксации элементов
-  
-#

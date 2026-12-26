@@ -87,8 +87,7 @@ dateCreated: 2025-06-26T21:27:10.041Z
 
 ![image-1718788637344.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXee8YnZmefXHpflGs6K3iAJLVebPJbaJi1DkT2erzJevdSuMw5vJOB6oS9gyCOvlwZ2I7q1H2_env9qdynFVMZhylrQCKdAUCzbjCEZj_k8j1882e2COGuoID1o2ibQeCpi_2Dx5az6eGHXyjnb?key=oBVR7RC984DQbpSI4d7ShA)
 
-###   
-**Установка плагина, если переустанавливали Navisworks**
+### Установка плагина, если переустанавливали Navisworks
 
 Перед переустановкой Navisworks выполните следующие действия:
 
@@ -103,5 +102,3 @@ dateCreated: 2025-06-26T21:27:10.041Z
 ![image-1720435570216.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcYXBQiV-t43rqonL7vmsMEa_sUjrPf67aebig1rDHTCiVLZjy8PPZFriOAzi3vN_9V-eoA7BwlFmh4HJkcJkt1t80Ruw6aruNN1E9KnTEBImoMHKeDgmZ3ROT0JF4StQ?key=oBVR7RC984DQbpSI4d7ShA)
 
  После переустановки, установите плагин (скачать можно на [странице плагинов](https://tools.sgnl.pro/plugins)) и положите скопированные папки по тем же указанным путям из п.1 и п.2, а также импортируйте настройки (как на скрине, но кнопка "Импорт")
-  
-#

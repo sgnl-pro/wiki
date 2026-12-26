@@ -10,60 +10,9 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 <span id="Android"></span>
 
-<div class="signal-toc">
+## DOCS Backup {#backup}
+<span id="h-1-docs-backup"></span>
 
-#### [1. DOCS Backup](#backup) {#h-1-docs-backup}
-
-- [1.1 Установка клиента бэкапа](#backup)
-- [1.2 Конфигурация appsettings.json](#backup)
-
-#### [2. Интеграция с Tangl](#Tangl) {#h-2-интеграция-с-tangl}
-
-- [2.1 Настройка вьювера](#settings_tangl_viewer)
-- [2.2 Работа с IFC](#IFC_about)
-- [2.3 Работа с RVT](#Revit_about)
-- [2.4 Серверная публикация](#publish_only_tangl)
-
-#### [3. MinIO на Linux](#MinIOLinux) {#h-3-minio-на-linux}
-
-- [3.1 Загрузка и установка](#MinIO_download)
-- [3.2 Создание службы и запуск](#start_create_minIO)
-- [3.3 SSL сертификат](#SSL)
-- [3.4 Настройка ключей и бакетов](#settings_MinIO)
-- [3.5 Подключение к DOCS](#connection_storage)
-
-#### [4. MinIO на Windows](#MinIOWindows) {#h-4-minio-на-windows}
-
-- [4.1 Скачивание minio.exe](#minIO_download)
-- [4.2 Запуск и папка данных](#start_minIO)
-- [4.3 SSL сертификат](#connect_SSL)
-- [4.4 Настройка ключей и бакетов](#tuning_minIO)
-- [4.5 Подключение к DOCS](#storage_connection)
-
-#### [5. Настройки AD FS](#Settings_AD_FS) {#h-5-настройки-ad-fs}
-
-- [5.1 Настройка группы в ADFS](#Settings_AD_FS)
-- [5.2 Настройка Hub в SIGNAL](#Settings_AD_FS)
-
-#### [6. DOCS Disk — прежняя версия](#legacy-disk) {#h-6-docs-disk-прежняя-версия}
-
-- [6.1 Установка и вход](#legacy-started)
-- [6.2 Настройка папки хранения](#legacy-settings)
-- [6.3 Интерфейс](#legacy-interface)
-- [6.4 Синхронизация](#legacy-sync)
-- [6.5 Параметры приложения](#legacy-userSettings)
-
-#### [7. Отображение пользователей в on-premise](#onprem-user-emails) {#h-7-отображение-пользователей-в-on-premise}
-
-- [Скрытие email при заполненном ФИО](#onprem-user-emails)
-
-</div>
-
-  
-# Вкладки {.tabset}
-## 1. DOCS Backup
-###### 1. DOCS Backup {#backup}
-  
 В SIGNAL DOCS возможно настроить резервное копирование файлов проекта на сервер компании. Для этого необходимо скачать [_клиент резервного копирования_](https://docs.sgnl.pro/s/i/e2f95796-0278-462c-930d-614f2d472c2f) и заполнить файл настроек.
 
 1.  Скачать [_клиент резервного копирования_](https://docs.sgnl.pro/s/i/e2f95796-0278-462c-930d-614f2d472c2f) и распаковать его в папку резервной копии.
@@ -117,22 +66,21 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 В сборках клиента с параметром **`ApiRequestsPerSecond`** можно ограничить число запросов к API DOCS в секунду. Если при выгрузке в журнале появляется ошибка **429**, уменьшите значение этого параметра в разделе **`Requests`** файла `appsettings.json` и запустите клиент заново. Квота общая для пользователей и интеграций компании.
 
-## 2. Интеграция с Tangl
-###### 2. Интеграция с Tangl {#Tangl}
-  
+## Интеграция с Tangl {#Tangl}
+<span id="h-2-интеграция-с-tangl"></span>
+
 В DOCS модели IFC и RVT можно просматривать через Tangl Viewer. Для IFC доступна обработка загруженного файла в DOCS. Для публикации RVT используйте серверную обработку в SIGNAL TOOLS с Revit. Если у проекта подключён собственный клиент Tangl API и есть необходимые лицензии, из DOCS также можно открыть Tangl Value и Tangl Control. Другие доступные просмотрщики и форматы описаны в статье [«Работа в файлах»](/docs/viewers#bim).
 
-### Вкладки {.tabset}
-#### 2.1. Настройка Tangl вьювера в DOCS
-###### 2.1. Настройка Tangl вьювера в DOCS {#settings_tangl_viewer}
+### Настройка Tangl вьювера в DOCS {#settings_tangl_viewer}
+
 На каждом проекте отдельно администратор может включать или выключать вьюверы для просмотра BIM-моделей. Это делается в Настройках на вкладке Сервисы > BIM-вьювер
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXctVAQIVYbXdeC_C7ucKZ2EZC2hMFkF2oDV9OK5zRU6IKBbrsDZUA4xkudvucgkHnLKEfIL0fBNUdGfAl1Nce19kVc1G0GPoC9zL4Tq0p-c3rdXqiunii5PyRN0LgamHZg?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
 
 Там же раскрыв Клиенты Tangl API можно добавить свой клиент Tangl, чтобы сконвертированные модели в Tangl хранились не на аккаунте SIGNAL, а на своем. Это также позволит пользоваться интеграцией SIGNAL DOCS с Tangl Value и Tangl Control.
 
-#### 2.2. Работа с IFC
-###### 2.2. Работа с IFC {#IFC_about}
+### Работа с IFC {#IFC_about}
+
 Если вы загрузили файл с расширением ifc в DOCS, то по умолчанию перед файлом иконка серого кубика. Вы можете нажать ПКМ по имени файла и нажать Обработать в Tangl
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdrTwd-SteW80KUxtn3j47AuT__dwtWSqD4P1kGBpsW_jakFieVe69fC2f04Vd35BwoNM70U5P6qHVn3nq1IHvc2Rpp-ciNQRaaa9Xp_T6kk0rkSo4UATLGia8XFTtLmQ0?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
@@ -163,8 +111,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 Если выбрать один из модулей, то откроется встроенный в DOCS интерфейс Tangl где потребуется ввести учетные данные от данного сервиса для проверки наличия лицензии и если она есть, то будет доступен интерфейс Tangl для работы с моделями напрямую из SIGNAL DOCS.
 
-#### 2.3. Работа с RVT
-###### 2.3. Работа с RVT {#Revit_about}
+### Работа с RVT {#Revit_about}
+
 Для открытия модели в RVT формате из SIGNAL DOCS, надо её загружать из Revit с автоматической конвертацией с помощью серверной обработки в SIGNAL TOOLS.
 
 Для этого запустите на сервере компании Revit с установленным плагином Signal For Revit из модуля TOOLS. На вкладке SIGNAL PRO выберите команду Настройки и Войдите в учетную запись с лицензией TOOLS.
@@ -193,8 +141,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 После публикации откройте модель в DOCS и выберите Tangl Viewer.
 
-#### 2.4. Публикация только в Tangl через серверную обработку
-###### 2.4. Публикация только в Tangl через серверную обработку {#publish_only_tangl}
+### Публикация только в Tangl через серверную обработку {#publish_only_tangl}
+
 При публикации только в Tangl требуется заполнить поля доступов для Tangl клиента. Их можно взять со страницы [_https://auth.tangl.cloud/client\_api_](https://auth.tangl.cloud/client_api) или перейдя в шестеренке вверху в API.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfb4Lgf7EicLemR-tyXyjPWDc9wPCG2G6FMxSmc9bspVrsp4HQdTCK39eA172Y75t_L6o22-tUofyDowevnUKNWvsTJdhnK0PYZWSNU3XP5hZ2saVMk5qjHQLml_Qd0ng?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
@@ -221,20 +169,19 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfqTrgWU55qcOncI-81hS7RSs0tCtMKsysWjgEY0lkt7tr77IuTJgzYj4d7xji2zb8yAhNluTCSuD1aXWqqQ7lpY7I7KBbpGJDfctlOxJ93yxMpNu4x960MJg_KFp4-zqA?key=XUWJ4SKiaeLKMYM5NHZ2KA =40%x)
 
-## 3. Установка MinIO на Linux
-###### 3. Установка MinIO на Linux {#MinIOLinux}
-  
-### Вкладки {.tabset}
-#### 3.1. Загрузка и установка Minio
-###### 3.1. Загрузка и установка Minio {#MinIO_download}
+## Установка MinIO на Linux {#MinIOLinux}
+<span id="h-3-minio-на-linux"></span>
+
+### Загрузка и установка Minio {#MinIO_download}
+
 Первым шагом является загрузка Minio. Мы будем использовать Ubuntu Server 22.04.
 
 1.1. Скачайте и установите пакет MinIO с сайта **https://min.io/docs/minio/linux/index.html**
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdUeVOm7e1YJItqH3Q3KiAYMYU0DflJ7fclJMyHwqwqT9GIbuDKPflfO2xJq_WN0PHr-ODS-0qr65zMeVcZ_Oc6DnPeRD4tNpqtfaKBB9iUF_lwfpLBtzxqQgbZJ0Z6HlgRGUdrJm6JLRp3f2Dkmg?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-#### 3.2. Создание службы и запуск MinIO
-###### 3.2. Создание службы и запуск MinIO {#start_create_minIO}
+### Создание службы и запуск MinIO {#start_create_minIO}
+
 2.1. Создадим пользователя, от имени которого будет запускать службу приложения:
 
 **sudo groupadd -r minio-user**
@@ -315,8 +262,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 2.12. Приложение запущено, можно переходить к настройке MinIO
 
-#### 3.3. Подключение SSL сертификата
-###### 3.3. Подключение SSL сертификата {#SSL}
+### Подключение SSL сертификата {#SSL}
+
 Вам необходимо заранее приобрести в специализированных центрах (например, [_https://www.reg.ru/_](https://www.reg.ru/))  коммерческий сертификат для доменного имени Вашего хранилища. Например, если адрес хранилища будет s3.YOURDOMAIN.RU, тогда сертификат необходим или непосредственно для адреса s3.YOURDOMAIN.RU, или сертификат домена типа WIldcard (\*.YOURDOMAIN.RU).
 
 Сохраните сертификат и закрытый ключ в двух файлах:
@@ -326,8 +273,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 Оба файла необходимо поместить в папку certs в профиле пользователя на сервере, где будет работать приложение MinIO. Например, /home/administrator/.minio/certs/
 
-#### 3.4. Настройка MinIO
-###### 3.4. Настройка MinIO {#settings_MinIO}
+### Настройка MinIO {#settings_MinIO}
+
 После запуска Minio вы можете перейти в веб-интерфейс хранилища. Для этого откройте браузер и перейдите по адресу: [_https://localhost:9090_](https://localhost:9090/)
 
 Введите имя и пароль суперпользователя, которые указали при настройке MinIO.
@@ -366,8 +313,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNx_Fgjcjwu6OvMvbrDq1dOLFcS1Cb1q3p3EVtQVPsNmHkSojBKlqhBStTbGhPUmfHqBnpBv4Qe63CXlAscsF5GUIcQPMgDTGQKQei5vLBw2v8UWOettDFe1_zqHBkfshAtzwdt5JkD5NTDJfdqA?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-#### 3.5. Подключение хранилища к сервису DOCS
-###### 3.5. Подключение хранилища к сервису DOCS {#connection_storage}
+### Подключение хранилища к сервису DOCS {#connection_storage}
 
 Для подключения к DOCS опубликуйте S3 API MinIO по HTTPS и создайте DNS-запись для домена хранилища. В этой конфигурации S3 API работает на порту `9000`, а консоль администратора — на `9090`. В `Endpoint` укажите адрес **S3 API**, например `https://s3.YOURDOMAIN.RU:9000`; адрес консоли `:9090` для этого поля не подходит. Доступ к консоли из Интернета для работы DOCS не требуется.
 
@@ -381,8 +327,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdmxIcwFtAUNB1ifVXsjiT3G5VUXRqg9E3N8cS-m58qVA4zMgA_TckRWpIyW5WXkHVSxLzUhubZKkaFXJZNUyMOh2zWT8YvFM5yegB3TWI54LJ89E0z1bPvYro7SMucDTVn-Ae8SkP2hymkOQR0?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNx_Fgjcjwu6OvMvbrDq1dOLFcS1Cb1q3p3EVtQVPsNmHkSojBKlqhBStTbGhPUmfHqBnpBv4Qe63CXlAscsF5GUIcQPMgDTGQKQei5vLBw2v8UWOettDFe1_zqHBkfshAtzwdt5JkD5NTDJfdqA?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-## 4. Установка MinIO на Windows
-###### 4. Установка MinIO на Windows {#MinIOWindows}
+## Установка MinIO на Windows {#MinIOWindows}
+<span id="h-4-minio-на-windows"></span>
 
 Для разворачивания своего S3 хранилища можно использовать разные сервера. Мы рекомендуем MinIO - это открытое программное обеспечение, которое позволяет создавать собственное S3 хранилище на своем сервере или в облаке. С MinIO вы получите безопасное и надежное решение, а также быструю установку и простоту использования.
 
@@ -390,9 +336,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 В этой инструкции мы рассмотрим, как установить MinIO на Windows и Linux, и подключить его к сервису DOCS
 
-### Вкладки {.tabset}
-#### 4.1. Скачивание Minio
-###### 4.1. Скачивание Minio {#minIO_download}
+### Скачивание Minio {#minIO_download}
+
 Создайте пользователя Windows (или Active Directory) от имени которого будете запускать приложение MinIO. Например, CONTOSO\\minio.
 
 Добавьте созданную учетную запись (пользователя) в локальную группу “Администраторы” на сервере, где будет работать приложение MinIO.
@@ -405,8 +350,8 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 Рекомендуется поместить файл minio.exe на диск C:. Поэтому создайте на диске C:\\ папку MinIO.
 
-#### 4.2. Запуск MinIO
-###### 4.2. Запуск MinIO {#start_minIO}
+### Запуск MinIO {#start_minIO}
+
 2.1. Запустите командную строку Windows (cmd).
 
 Чтобы перейти в директорию, где находится файл minio.exe, введите команду cd ПРОБЕЛ ПУТЬ К ПАПКЕ. Например, cd C:\\MinIO  
@@ -439,8 +384,8 @@ minio.exe server C:\\MinIO\\data --console-address :9090
 
 2.6. Приложение запущено, можно приступить к его настройке.
 
-#### 4.3. Подключение SSL сертификата
-###### 4.3. Подключение SSL сертификата {#connect_SSL}
+### Подключение SSL сертификата {#connect_SSL}
+
 Вам необходимо заранее приобрести в специализированных центрах (например, [_https://www.reg.ru/_](https://www.reg.ru/))  коммерческий сертификат для доменного имени Вашего хранилища. Например, если адрес хранилища будет s3.YOURDOMAIN.RU, тогда сертификат необходим или непосредственно для адреса s3.YOURDOMAIN.RU, или сертификат домена типа WIldcard (\*.YOURDOMAIN.RU).
 
 Сохраните сертификат и закрытый ключ в двух файлах:
@@ -461,8 +406,8 @@ mkdir C:\\Users\\minio\\.minio\\certs
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd3zelKnRp6F8pS7GviosM20bwsNw-SdIVgZaSGXEBQYhTztqdFFBZtzXaZa70o_Yp9naXMYQTak1K1215ToHST7cpvb7EP9Zmcjh7SBtiPu4W1b43FNsA9PyXCc4bkTLPcgZO9TKoh3RZQ3eofMw?key=EY_Ajf-Vc1Arr0LG5cmV9g =40%x)
 
-#### 4.4. Настройка MinIO
-###### 4.4. Настройка MinIO {#tuning_minIO}
+### Настройка MinIO {#tuning_minIO}
+
 После запуска Minio вы можете перейти в веб-интерфейс хранилища. Для этого откройте браузер и перейдите по адресу: [_https://localhost:9090_](https://localhost:9090/)
 
 Введите имя и пароль суперпользователя, которые указали при настройке MinIO.
@@ -501,8 +446,7 @@ mkdir C:\\Users\\minio\\.minio\\certs
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfmmOikuCdVx_3xMafj2SYwoyNxpNAVznDzwDcNobGDmb0vlNKuDrsKdkpSDmTho-6Ih_-CK5XF1vWZf6brqHXYh_aTAVgvttGdqpXOXoMzu_FMJyVi0Iy6EuCWgJbkV-kWcICTSkQzirC4yoJZQw?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
-#### 4.5. Подключение хранилища к сервису DOCS
-###### 4.5. Подключение хранилища к сервису DOCS {#storage_connection}
+### Подключение хранилища к сервису DOCS {#storage_connection}
 
 Для подключения к DOCS опубликуйте S3 API MinIO по HTTPS и создайте DNS-запись для домена хранилища. В этой конфигурации S3 API работает на порту `9000`, а консоль администратора — на `9090`. В `Endpoint` укажите адрес **S3 API**, например `https://s3.YOURDOMAIN.RU:9000`; адрес консоли `:9090` для этого поля не подходит. Доступ к консоли из Интернета для работы DOCS не требуется.
 
@@ -516,8 +460,9 @@ mkdir C:\\Users\\minio\\.minio\\certs
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcr4qfJrRg7exERBYKQqa7pSgOAn_zZoIxD99fQ3jLtjGkUOch3rVuEgOjwP5eVY7iaBLgSeKZLvlUrMADwj_fgqqHK3kYosMT4_R83DoWeMY6v1CKsNzjXb3fT-9XlAq2-YEJbDJp0VdKQK7qhGw?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfmmOikuCdVx_3xMafj2SYwoyNxpNAVznDzwDcNobGDmb0vlNKuDrsKdkpSDmTho-6Ih_-CK5XF1vWZf6brqHXYh_aTAVgvttGdqpXOXoMzu_FMJyVi0Iy6EuCWgJbkV-kWcICTSkQzirC4yoJZQw?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
-## 5. Настройка AD FS
-###### 5. Настройка AD FS {#Settings_AD_FS}
+## Настройка AD FS {#Settings_AD_FS}
+<span id="h-5-настройки-ad-fs"></span>
+
 > *Подключение Active Directory к SIGNAL HUB позволяет связать корпоративную структуру учетных записей с сервисом и обеспечить управляемый доступ пользователей к функциональности HUB. Это дает несколько практических преимуществ. Например пользователи могут входить в SIGNAL HUB под корпоративными учетными данными, без создания отдельных логинов и паролей.*
   
   1. Создайте группу (Application Group → Add Application Group).
@@ -576,8 +521,8 @@ mkdir C:\\Users\\minio\\.minio\\certs
 > Если для подключения нужен домен, добавьте его в настройках подключения. При вопросах обратитесь в [поддержку SIGNAL](/general/support).
 {.is-warning}
 
-## 6. DOCS Disk — прежняя версия
-###### 6. DOCS Disk — прежняя версия {#legacy-disk}
+## DOCS Disk — прежняя версия {#legacy-disk}
+<span id="h-6-docs-disk-прежняя-версия"></span>
 
 Прежний DOCS Disk остаётся доступен. Ниже сохранена его инструкция с ручными командами «Получить» и «Отправить».
 
@@ -591,9 +536,7 @@ mkdir C:\\Users\\minio\\.minio\\certs
 > DOCS Disk синхронизирует только выбранные файлы и папки. Включение синхронизации само по себе не скачивает файлы: после него нажмите **«Получить»**.
 {.is-info}
 
-### Вкладки {.tabset}
-#### 6.1. Установка и вход
-###### 6.1. Установка и вход {#legacy-started}
+### Установка и вход {#legacy-started}
 
 1. Откройте [hub.sgnl.pro](https://hub.sgnl.pro/), перейдите в раздел **«Модули»** и скачайте DOCS Disk.
 2. Запустите установочный файл `.exe` и установите приложение.
@@ -606,8 +549,7 @@ mkdir C:\\Users\\minio\\.minio\\certs
 
 4. Авторизуйтесь с учётной записью SIGNAL. После входа выберите компанию и проект.
 
-#### 6.2. Настройка папки хранения
-###### 6.2. Настройка папки хранения {#legacy-settings}
+### Настройка папки хранения {#legacy-settings}
 
 Перед первой синхронизацией укажите папку, в которой DOCS Disk будет хранить локальные копии файлов:
 
@@ -621,8 +563,7 @@ mkdir C:\\Users\\minio\\.minio\\certs
 
 В выбранной директории приложение создаёт папки компании и проекта, а внутри воспроизводит синхронизированную структуру DOCS.
 
-#### 6.3. Интерфейс
-###### 6.3. Интерфейс {#legacy-interface}
+### Интерфейс {#legacy-interface}
 
 DOCS Disk показывает раздел документов выбранного проекта. Доступные действия зависят от ваших прав в папках.
 
@@ -637,8 +578,7 @@ DOCS Disk показывает раздел документов выбранн�
 
 Кнопка **«+»** позволяет загрузить в открытую папку файл, папку или ссылку. Папки также можно создавать, переименовывать, перемещать и удалять — если у вас есть соответствующие права.
 
-#### 6.4. Синхронизация
-###### 6.4. Синхронизация {#legacy-sync}
+### Синхронизация {#legacy-sync}
 
 ##### Включение и отключение синхронизации
 
@@ -686,8 +626,7 @@ DOCS Disk отметит изменённый файл. Нажмите **«От�
 
 Действие удаляет локальные копии, но не удаляет файлы из DOCS и не отправляет локальные изменения. Перед его выполнением нажмите **«Отправить»** и дождитесь завершения операций, иначе несохранённые в DOCS изменения будут потеряны.
 
-#### 6.5. Параметры приложения
-###### 6.5. Параметры приложения {#legacy-userSettings}
+### Параметры приложения {#legacy-userSettings}
 
 В меню учётной записи выберите **«Настройки»** и откройте вкладку **«Параметры приложения»**.
 
@@ -701,9 +640,8 @@ DOCS Disk отметит изменённый файл. Нажмите **«От�
 > Названия этих двух параметров в текущей версии приложения не соответствуют выполняемым действиям. В списке выше указано их фактическое поведение.
 {.is-warning}
 
-
-## 7. Отображение пользователей в on-premise
-###### 7. Отображение пользователей в on-premise {#onprem-user-emails}
+## Отображение пользователей в on-premise {#onprem-user-emails}
+<span id="h-7-отображение-пользователей-в-on-premise"></span>
 
 В on-premise-развёртывании администратор сервера может включить отображение участников DOCS без email, если у них заполнено ФИО. Опция задаётся на уровне окружения; пользовательского переключателя в интерфейсе нет.
 
@@ -717,6 +655,3 @@ DOCS Disk отметит изменённый файл. Нажмите **«От�
 - для поиска участника с ФИО используйте его имя: скрытый email не участвует в поиске по списку пользователей.
 
 Опция меняет отображение участников, а не их учётные записи или способ входа. Администраторы компании продолжают видеть email пользователей в HUB.
-
-
-#

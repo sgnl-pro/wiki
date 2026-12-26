@@ -8,9 +8,7 @@ editor: markdown
 dateCreated: 2025-09-18T13:42:30.202Z
 ---
 
-# Вкладки{.tabset}
-## 90_Интеграция
-###### 90_Интеграция {#caed-90}
+## 90_Интеграция {#caed-90}
 
 <span id="card-90"></span>
 
@@ -24,8 +22,7 @@ dateCreated: 2025-09-18T13:42:30.202Z
 
 ![image-1719554083018.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcrpOUzn9Hq0aneP8zqIai7LM8LC8wYnqWU4MfFxA-O6IvKaTzWawdHlHryUy1x4r0RAIXehNsLABIff7WMQI5DYesEVMRHV6phX1clqaz5Nnm_k6zGLf9YG_jlqPNl40RUlIBXSt56VHGvu3LVZw?key=8c0YXLpx6avetSwh7IusKA)
 
-## 91_Ссылка
-###### 91_Ссылка {#card-91}
+## 91_Ссылка {#card-91}
 
 Карточка открывает указанный адрес при нажатии. Для её превью можно добавить изображение.
 
@@ -39,8 +36,7 @@ dateCreated: 2025-09-18T13:42:30.202Z
 
 ![image-1677491318712.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdMahylhzGFw_iLCw5HVsIxJMmEqsVn07WIZ2lB80TGgLnZTqQP4lcLEwMALdsxwr6KSU_io7DzkFuu1-bcVXwfnb28164vAIiUMa-8CTuxUnt9may6BoiwEDPKyXCSlU7Azuq6oYsew9eS_xxx2w?key=XUt61_RjhC5-hTr3F0VvrA)
 
-## 92_Ссылка YouTube
-###### 92_Ссылка YouTube {#card-92}
+## 92_Ссылка YouTube {#card-92}
 
 Карточка показывает превью ролика. При нажатии видео открывается во встроенном проигрывателе YouTube.
 
@@ -56,8 +52,7 @@ dateCreated: 2025-09-18T13:42:30.202Z
 
 ![image-1676897607383.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf27gX0RDQd1FKwXev6lQPfzkUNedbg1PGnSi9gLh5t6uUivpCf_6BaY4V1KYudHBew3jP7VxeFUpOOGw4bwcd6zg8dl2sfonOxdnlhR8D6Vx_IvbUSp86Wz9_n8s5dtSSMJvvUm7VAsnRaQotbeg?key=iC3W1voxO311Wzy3rWDR3Q)
 
-## 93_Интеграция с Техзор
-###### 93_Интеграция с Техзор {#cards-93}
+## 93_Интеграция с Техзор {#cards-93}
 
 <span id="card-93"></span>
 
@@ -74,5 +69,3 @@ dateCreated: 2025-09-18T13:42:30.202Z
 ![Настройка карточки Техзора](/release_notes/2026.14_-_интеграция_с_техзор_2.png.png =1200x)
 
 Если данные файла не загрузились, карточка показывает сообщение об ошибке. Проверьте выбранный JSON-файл в DOCS.
-
-#

@@ -12,16 +12,8 @@ dateCreated: 2025-09-21T11:31:53.959Z
 {.is-info}
 
 ![roamer_tv5wrkj2h3.png](/sgnl_tools_navis/calc/roamer_tv5wrkj2h3.png)    
-  
-  
-# Вкладки{.tabset}
-  
-  
-  
-  
+
 ## Объем/Площадь/Длина/Кол-во/Вес {#common}
-### Объем/Площадь/Длина/Кол-во/Вес {#common} 
-  
 
 1\. Выберите элемент/элементы и нажмите на вкладке SIGNAL на панели Расчеты ➤ Объем/Площадь/Длина/Кол-во/Вес
 
@@ -30,13 +22,8 @@ dateCreated: 2025-09-21T11:31:53.959Z
 
 ![image-1683295435662.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcvKee2EnSBbC3KT18rEEVAJJCl-PtbuGaGnE-1dwSkOz3RWkZZYMDMNHIVL3JjfknNaoJ5dMf4nDYgTjnTta63rMsar7YXHkOAz9_3DXU-oAozs7E5ysooSSe-KUVGCRDFdp7fYzKNm2LnEAZsgA?key=V-vloVcvu-n1OxyRBn_LVg)
 
-  
-  
-  
-  
 ## Польз. {#custom}
-### Польз. {#custom}
-  
+
 > Данный инструмент позволяет получить значения параметров у элементов, указанных в дополнительных количественных свойствах. Например, можно получить длину опалубки в км, указав коэффициент для перевода из метров в километры. Названия параметров, с которых требуется собирать значения, задаются в Настройках SIGNAL в разделе [_Количественное свойство_](https://wiki.sgnl.pro/ru/tools/navis/settings#calculation)
 {.is-info}
 
@@ -45,6 +32,3 @@ dateCreated: 2025-09-21T11:31:53.959Z
 2\. Из выпадающего списка выберите созданное количественное свойство и получите соответствующее значение.
 
 ![image-1683703193442.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfJQZ4n61g5Ullbo_ADZKg5AHrdVik-LKcfgXqB56eunhhnqTD1Wgx5uNAnFvaXHeVzg4NHasgySgHFNHhcd_LpjciLiLmhS5ILi96B2vslDFNmYka0SLfVmPMB21ja_KGdj7EYWtEW7cqv3eucHg?key=7TFGbgSUMH6N7AenQ2dcfA)
-
-  
-#

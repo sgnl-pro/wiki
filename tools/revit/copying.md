@@ -8,8 +8,7 @@ editor: markdown
 dateCreated: 2025-09-21T13:13:39.334Z
 ---
 
-# Вкладки{.tabset}
-## Зафиксировать элементы
+## Зафиксировать элементы {#sgw-зафиксировать-элементы}
 
 > Инструмент Зафиксировать элементы предназначен для копирования элементов из связанного файла. При копировании, на месте элемента создается НЕ редактируемая геометрия с параметрами. Перед фиксированием элементов рекомендуется указать [_дополнительные параметры_](https://wiki.sgnl.pro/ru/tools/tools-for-revit/copying-params), которые следует скопировать вместе с геометрией. Копирование осуществляется на виде “1. Копирование элементов”. Рекомендуется использовать [_шаблон Строительной модели_](https://docs.sgnl.pro/s/f/4d8f615a-27fd-4b1a-a631-c7529eb99f03) 
 {.is-info}
@@ -36,7 +35,7 @@ dateCreated: 2025-09-21T13:13:39.334Z
 
 ![image-1684157839451.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfGpfvLdmDTqRbyjpxSIWmr3TQfcUe1vPbdb1ckkkKULdKOxrZepJFSNQ5cSzMILxmM-nqr57vdvlUFe2T_XFLgoxkMGuCgSH9IncJFrdjzJaL7f4mgbMDGbI5hUihusOQnXpfur5QbqglIgfR5yw?key=EO6iZbWODBk6VEvepWY-rw)
 
-## Зафиксировать по параметру
+## Зафиксировать по параметру {#sgw-зафиксировать-по-параметру}
 
 > Инструмент Зафиксировать по параметру предназначен для копирования элементов из связанного файла по определенным параметрам. При копировании, на месте элемента создается НЕ редактируемая геометрия с параметрами. Перед фиксированием элементов рекомендуется указать [_дополнительные параметры_](https://wiki.sgnl.pro/ru/tools/tools-for-revit/copying-params), которые следует скопировать вместе с геометрией. Копирование осуществляется на виде “1. Копирование элементов”. Рекомендуется использовать [_шаблон Строительной модели_](https://youneedawiki.com/app/page/16fpBthMAybTK7EM6Wu0mii9n9UsAk970?p=1q45phxXDh7rGLAjXkfEXgBABHArTZ7gs)
 {.is-info}
@@ -58,7 +57,7 @@ dateCreated: 2025-09-21T13:13:39.334Z
 
 ![image-1684235964784.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeJQ5cPN60FslGfIYW66Psjfys1rS9ERiABxlRPM9iuG77PLksAsDZwvdhsEIeKRamzzVr1iVAygTjnULdJCNCJDPEsjM953vh7ttAg8Jmv4N7Lbd-JxkXELcVE4xZ9Hs2nVY6JiUrqWCZ7XE9a?key=2NTBJ-shrKVVjiepMz0O6g)
 
-## Копировать параметры
+## Копировать параметры {#sgw-копировать-параметры}
 
 Используя команду Копировать параметры можно скопировать недостающие параметры для уже зафиксированных элементов
 
@@ -77,7 +76,7 @@ dateCreated: 2025-09-21T13:13:39.334Z
 
 ![image-1683718912303.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdgIjkMA-TLFTz9VIspgHElxg7ze_voYTmXIH_cHeDEOK4QDDJ9xEKc2WfSt670U-Tq_sg4ej-czwAd1fcfB-BkxYGHQkeION2o8eRCKbvOaRjaj0kVbCUtlGe8HsqaPAX23EEjcxbeCNCjnCmPSw?key=HWsJPc92qPG9kQy2fqoRrg)
 
-## Скопировать оси, уровни
+## Скопировать оси, уровни {#sgw-скопировать-оси-уровни}
 
 > Инструмент позволяет скопировать в строительную модель оси и уровни из связанного файла. Необходимо для создания планов по уровням проектной модели или нарезки элементов на части по осям
 {.is-info}
@@ -94,7 +93,7 @@ dateCreated: 2025-09-21T13:13:39.334Z
 -   ***Переключатель “Копировать оси”*** отвечает за копирование осей
 -   ***Переключатель “Копировать уровни”*** отвечает за копирование уровней
 
-## Обновить S параметры
+## Обновить S параметры {#sgw-обновить-s-параметры}
 
 > Инструмент обновляет у элементов категории Части геометрические параметры (S Объем, S Площадь, S Длина) и S id history. Требуется при изменении геометрии элемента
 {.is-info}
@@ -107,7 +106,7 @@ dateCreated: 2025-09-21T13:13:39.334Z
 
 ![image-1683718993910.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe-w_BqxDFs6HWAzKkOXsZpZxltvf5-px-oeXQPnyra5nj9ptgcAvMW4rx0NXZXofVnA563O4cd2yyZHZFVh_CFUILzTsd5oZDWzUXUR8524EX4z_moVuV7J0E4mWlRAKzq3jCaOxYsqS73BmXr?key=HHs1-hoSpNAz5Rsa9ZMdgg)
 
-## Создание поверхностей
+## Создание поверхностей {#sgw-создание-поверхностей}
 
 > Инструмент позволяет создавать поверхности по выбранным граням. С его помощью можно вести накопительную строительную модель по фасадам или внутренней отделке, когда те выполнены однослойной стеной или не смоделированы
 {.is-info}
@@ -133,5 +132,3 @@ dateCreated: 2025-09-21T13:13:39.334Z
 2\. Выберите одну или несколько граней и нажмите Готово
 
 ![image-1683719072606.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXepzXL7SkYIptlnJKhBhkX_iVoSXl4Q61H7i0eae8wlN4Wz8ybPfwwK2NPEF2B-ZAoi6_5iG2gcikXDggi7TucSBnyzWQnh-nT4HKHnFIvjpD8sBWEDXaAGqagUGMYCD3CSobzgZ5UWC_kZzmJALA?key=q-zPPVedAJFkbB7Ww6M5Jg)
-  
-#

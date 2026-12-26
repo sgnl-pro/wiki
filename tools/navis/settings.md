@@ -13,14 +13,9 @@ dateCreated: 2025-09-21T11:03:08.040Z
 ![image-1683797920357.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf8UlPG6Lb0z7W1pfkQUxpq2UrJ1kcn6wbcABLWx6JX1aN1mDM3iVANWROUv5-0Vb3W2RyGNIH0PhXBIE_SFD_rdFW-qfMlSbcHWuNy8IDIiNNrSaeX1kMvQLYQRcvFMXX85WaQGum4E5uo-oVx8A?key=RyU3QcfxdhVsnxrCcipjXw)
 
 Проверка лицензии выполняется при начале использования функционала плагина. Модуль TOOLS делится на TOOLS Free и TOOLS PRO. 
-  
-# Вкладки{.tabset}
 
-  
+## Основные {#general}
 
-## Основные
-### Основные {#general}
-  
 Нажмите на панели Настройки ➤ Настройки ➤ Количественное свойство
 
 ![image-1683295534994.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfguj6hjaZrnye_htTmbw5lWMzbS_9Sx_oJ9HTJhN4KgyuZ-PBum_6Wko89Zt7RO92-wspLEDd-RMsX9VCdJNEjd1WGJ41I_uUh94EgEWqkdNO483n91mLl2v3Ih6okChNOBiYw7SVB4AxgZL4Ufw?key=RyU3QcfxdhVsnxrCcipjXw)
@@ -35,9 +30,8 @@ dateCreated: 2025-09-21T11:03:08.040Z
   
 В настройках, использующих категории и свойства элементов, значения можно выбрать из выпадающих списков по данным открытой модели. Если нужного значения нет в списке, сохранена возможность ввести название вручную. Проверьте категорию и свойство в модели, чтобы правило обращалось к существующим данным.
 
-## Раскраска
-### Раскраска {#painting}
-  
+## Раскраска {#painting}
+
 Настройка позволяет указать цвета для раскраски элементов при использовании определенных команд.
 
 Нажмите на панели Настройки ➤ Настройки ➤ Раскраски
@@ -55,13 +49,8 @@ dateCreated: 2025-09-21T11:03:08.040Z
 > ***Примечание:*** Если какой-то статус не требует раскраски, просто удалите его из всех списков
 {.is-info}
 
-  
-  
-  
-  
-## Документы
-### Документы {#documents}
-  
+## Документы {#documents}
+
 В данной настройке указывается корневая папка c локальными документами. Из корневой папки можно привязывать папки и файлы к элементам модели через вкладку "Документы" в "Панели SIGNAL". При привязке документа путь будет скрыт и указан только путь после корневой папки.
 
 Нажмите на панели Настройки ➤ Настройки ➤ Документы
@@ -74,14 +63,8 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 После привязки к элементам всей необходимой документации, Вы можете отправить архив с документами и моделью в формате NWD другому Пользователю. Пользователь сохраняет архив на локальном компьютере или сервере, затем разархивирует его и указывает в модели новый путь к корневой папке. Таким образом, все документы подтянуться в модель.
 
-  
- 
-  
-  
-  
-## Количественное свойство
-### Количественное свойство {#calculation}
-  
+## Количественное свойство {#calculation}
+
 В текущем списке задаются пары “Категория-Свойство”, являющиеся критериями для сбора суммарных числовых характеристик элементов (Объем/Площадь/Длина/Вес) при работе с разделом [_"Расчеты"_](https://wiki.sgnl.pro/ru/tools/navis/calculation#common). Если у элемента имеется хотя бы одно свойство в указанной категории, то из этого свойства берется значение для подсчета. Порядок параметров в списке соответствует порядку поиска параметров у элемента.
 
 1\. Нажмите на панели Настройки ➤ Настройки ➤ Количественное свойство
@@ -113,13 +96,8 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 ![image-1683295832387.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcr4hxgYfej1BD1U88UBEvBJcOvbMmV1eD_Wwbs0hTZhE0Y4A8QHmHoncGNCrWg4hcX94_vtuxUxR2G08oWLTHd8g6QE_3fSZXWHNHKo40T8IL_Y-wj3x0qNDQ_zl2pyPR8HVaCiMbUAf10tQ5lcw?key=k6iRdsF6jiaLjR-r1Qvtng)
 
-  
-  
-  
-  
-## Стандартные ПН
-### Стандартные ПН {#standart_searchsets}
-  
+## Стандартные ПН {#standart_searchsets}
+
 В настройке "Стандартные ПН" указываются определенные правила для создания поисковых наборов. Например, по созданным правилам Вы можете разбить информационную модель с помощью инструмента [_“Стандартные”_](https://wiki.sgnl.pro/ru/tools/navis/search-sets) по любым сценариям: типы систем, виды оборудования, диаметры труб, материалы и т.д.
 
  1. Нажмите на панели Настройки ➤ Стандартные ПН
@@ -132,10 +110,7 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 ![image-1683296198382.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcuoa7Zlp6452EtxS6DmuWdszT-MOy3pOkvheSCN1il1F3n40XohFqC-K20CjWLy-sSjIOxG65F2pnWKHD0TXdInrIeyWYUFd2CJHNadrSOJAErzZXDjLRaHz9oqfbGoO84beyZqXezBhuprZ9Z?key=3YqF-xp4RZHSwh8tV_v6MQ)
 
-### Вкладки {.tabset}  
-  
-  
-#### 2.1. Простое правило
+### Простое правило {#sgw-простое-правило}
 
 Данное правило  позволяет разбить модель по какому-нибудь одному из свойств, например, по категории, коду классификатора, этажу, корпусу и т.д.
 
@@ -157,9 +132,7 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 ![image-1683296355014.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdl_VT4q59xmuPegqTT6Njy50OvxZL9bYzGgjQ_ucSCWge-rqs7Fcg0qrCLprWgY2SWfsm46hONO8SMcrZwQnVJWairxuIjXEQ6VFkAfuV3qdAUGn1G1X431SW0XtPjRVGfuOwfvS0SUjjIlx9k8g?key=3YqF-xp4RZHSwh8tV_v6MQ)
 
-  
-  
-#### 2.2. Комплексное правило с условиями
+### Комплексное правило с условиями {#sgw-комплексное-правило-с-условиями}
 
 Данное правило позволяет разбить элементы с определенным значением по различным свойствам. Например, элементы с значением категории “Стена” можно разбить по “Типу” или “Этажу”.
 
@@ -183,9 +156,7 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 ![image-1683296436007.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeoa3RDk2En2951-2vaSq4SmMpkPi3PFIO5qbaLHaco54HspkFWEWPg-y2houmye4fGzlps0UyIY9x7ou7aA5_I-zaAWGj8nELd3eVuPZ-Dor1cmr9aWIB-B4jKxOsB6rOdRTlq2sBOqQHmGKW8?key=3YqF-xp4RZHSwh8tV_v6MQ)
 
-  
-  
-#### 2.3. Правило с условным свойством
+### Правило с условным свойством {#sgw-правило-с-условным-свойством}
 
 Данное правило позволяет разбить модель по [_“Условному свойству”_](https://wiki.sgnl.pro/ru/tools/navis/settings#conditional).
 
@@ -203,7 +174,7 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 ![image-1683296489395.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfZvTCEq2xBWPBWnJGtgaMUwqBuorZm36drxPmby0DeePdfF9pHb-8Kv6P6O-GyzLI37qesX9TbNpNhcIjijgp0fvsoSufdoZFHJBsPeumd9okUQBRFL3yG5ut4BRqDB95QvrTOtJiATmV928cr?key=3YqF-xp4RZHSwh8tV_v6MQ)
 
-#### 2.4. Правило древовидного построения
+### Правило древовидного построения {#sgw-правило-древовидного-построения}
 
 Данное правило включает в себя три предыдущих правила, и позволяет разбить всю модель по иерархической структуре.
 
@@ -219,14 +190,8 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 ![image-1683296544043.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcvWhMk6YE4PUsp-yxx-F_PnbiOvsGmlBmSuMxWgcVPpVebIThFKRzFGbphVXZ-C0wVSuLEq1LbFAFCuiJOyJusB_EZ3Nz_6MDHeH_3pu_VcpM3czg0NtqnCWAyldoJjnzDvhhdsfE4rWmYKzCa?key=3YqF-xp4RZHSwh8tV_v6MQ)
 
+## Условные свойства {#conditional}
 
-  
-  
-  
-   
-## Условные свойства
-### Условные свойства {#conditional}
-  
 Это набор свойств элементов, которые в разных моделях или в разных элементах обозначают одно и тоже условное свойство. Например, свойство “Уровень” в разных элементах может быть в “Объект-Базовый уровень” или в “Объект-Уровень”. Данная настройка используется в [_“Стандартные ПН”_](https://wiki.sgnl.pro/ru/tools/navis/search-sets#standart) при создании поисковых наборов, а также при [_экспорте_](https://wiki.sgnl.pro/ru/tools/navis/export-import) свойств.
 
 Нажмите на панели Настройки ➤ Настройки ➤ Условные свойства
@@ -241,14 +206,8 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 ![image-1683702433188.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeB4sl41m5Q24VcjjFAdIQabSIi4v2GFD7e389zXS0785FALRhtNSqBEImpZgmh87CtfZNmmgf9LmBwKVPti83klrcqkLpofFwCxdMhWQlgWTMW0da_AuU4tA_XyLzSkzbHrFVjwwgWH_yhNY_AJQ?key=neeEN69Vv4oopi_lMvU1TQ)
 
-  
-  
-  
-  
-  
-## Группы наборов
-### Группы наборов {#serchsets_group}
-  
+## Группы наборов {#serchsets_group}
+
 Настройка позволяет добавить группы наборов с элементами, которые требуется проверить на пересечения с помощью команды [_Checker_](https://wiki.sgnl.pro/ru/tools/navis/checker).
 
 Нажмите на панели Настройки ➤ Настройки ➤ Группы наборов
@@ -261,13 +220,9 @@ C помощью команды [_“Стандартные”_](https://wiki.sg
 
 
 ![image-1684131786740.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc-1ZVBXaD6EG7075WbkSLTRGCIhf94DTDuK1go3TdopyG2otGanq1YbFAKQ5T5gAhGOQL7cPem4NHMFbsd3_o3IQrX_HB7Fi4Xybyn_2Ax0AWaQGk7HDU5KynsBlVt_d5BxESHhPXfhFakRJt0?key=jOUloeX4PaB4ZiVYildZ8Q)
-  
-  
-  
-  
-## Компании
-### Компании {#companies}
-  
+
+## Компании {#companies}
+
 Настройка позволяет добавить Компании, осуществляющие отдельные виды работ на объекте, и указать их при использовании инструментов [_Завершить/Принять/Запланировать_](https://wiki.sgnl.pro/ru/tools/navis/approval#statuses).
 
 1\. Нажмите на панели Настройки ➤ Настройки ➤ Компании
@@ -280,9 +235,8 @@ C помощью команды [_“Стандартные”_](https://wiki.sg
 
 ![image-1684131676778.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXes8SEG-cB9f800MhM0X1S8gmSQxBxZYEDQIMKcD-AB3rZyVz4zNKtfneZXbjjRuA4D_gy6LEmk7A-QWPKmpDkuVd7Bj7I3U09kNa-lczzOjoHfjxEIOXwN-kKhsDUekhoxmEhQSu05MMfG9YGS?key=umRQDo5b3Kb2-QphTMtzbQ)
 
-  
-## Проекты
-### Проекты {#projects}    
+## Проекты {#projects}
+
 > Инструмент позволяет создать проект и внести всю необходимую информацию по данному проекту. Используется для выгрузки [_КС-2_](https://wiki.sgnl.pro/ru/tools/navis/export-import#ks2).
 {.is-info}
 
@@ -293,5 +247,3 @@ C помощью команды [_“Стандартные”_](https://wiki.sg
 2\. Откроется окно настройки проектов. Заполните необходимую информацию по проекту, техническому заказчику, генподрядчику и т.д. Данные проекта можно выгружать в форме КС-2.
 
 ![image-1683790122205.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfm_1xoDgdE3oxUikvW6VZdpuzpSDMsyFK0pQQujOZnBVsqaeONbOZMQq3VVuPS7JO8NbSw9zsUlzCInqvDrZgZWPI2coVf8tVFjGj7OwtDofUFrNL6WbxBaUySPPn-5dTfADFUS2KFmeGpACyA8g?key=ZswrB95vAK-WTdbpiZVA9g)  
-
-#

@@ -1,6 +1,6 @@
 ---
 title: SIGNAL INSPECTION
-description: Раздел справки по INSPECTION: роли и устройство проекта, работа администратора и пользователя, приложение Photomaker
+description: "Раздел справки по INSPECTION: роли и устройство проекта, работа администратора и пользователя, приложение Photomaker"
 published: true
 date: 2026-11-10T10:57:33.469Z
 tags: 

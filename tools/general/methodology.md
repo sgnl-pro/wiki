@@ -8,11 +8,9 @@ editor: markdown
 dateCreated: 2025-09-22T09:48:13.808Z
 ---
 
-# Вкладки{.tabset}
+## Работа со строительной моделью {#sgw-работа-со-строительной-моделью}
 
-## Работа со строительной моделью
-### Вкладки{.tabset}
-#### 1\. Подготовка файла строительной модели
+### Подготовка файла строительной модели {#sgw-подготовка-файла-строительной-модели}
 
 Перед началом работы с строительной моделью требуется создать файл Revit по шаблону, подгрузить в него проекты, по которым необходимо вести строительную модель, настроить виды для дальнейшей работы.
 
@@ -88,7 +86,7 @@ dateCreated: 2025-09-22T09:48:13.808Z
 
 ![image-1691394730401.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdSnLrj90Bew2rpZ5SMNpty9X5RfL9PQfeT8bASFsA9sF8QBwLddCvxg92wJO6KKKztfT-93wj4mIIsK-R1nOqefZXlAqLf_RUckx9GMqBGjCrjIM292Z0mnGdUAGW4dlPwP7_zKuEbcB1GMod17w?key=C1Q208mvu67IIZhzUVfjzQ)
 
-#### 2\. Перенос элементов из связанного файла
+### Перенос элементов из связанного файла {#sgw-перенос-элементов-из-связанного-файла}
 
 После подготовки проекта необходимо перенести элементы из связанного файла в строительную модель. Копирование элементов с созданием НЕ редактируемой геометрии осуществляется командами [_“Зафиксировать элементы”_](https://wiki.sgnl.pro/app/page/1LMMgq5eSluhD6v71p6J_XSZb1EgCrDTMEF6oV9gmBQw) или [_“Зафиксировать по параметру”_](https://wiki.sgnl.pro/app/page/1TozqI0mk9eJwvgVq5rnqGyIqBzFfKthhbrH9edjlq9g) на виде “1. Копирование элементов”.
 
@@ -106,7 +104,7 @@ dateCreated: 2025-09-22T09:48:13.808Z
 
 ![image-1691400058503.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXff5d-W610GbvNZdGsss5O9w0ASbWz-RaOJH9_UZs3yVsPgonCEyZnoK5IJvJFZmPvc06HN9e1Nj4waftX5-NqzJr9TL1q-hf-BC9fzdBfcQapXGKwq_mX9QesBPcuLZdmcqnvx5FdOdSppObQtwQ?key=C1Q208mvu67IIZhzUVfjzQ)
 
-#### 3\. Создание захваток
+### Создание захваток {#sgw-создание-захваток}
 
 **1\. Создание элементов редактируемой геометрии**
 
@@ -138,7 +136,7 @@ dateCreated: 2025-09-22T09:48:13.808Z
 
 1.  После внесения всех изменений в модель, открыть вид 3. Строительная модель.
 
-#### 4\. Присвоение статусов элементам модели
+### Присвоение статусов элементам модели {#sgw-присвоение-статусов-элементам-модели}
 
 Следующим этапом, после переноса элементов в строительную модель и нарезки их на захватки, является присвоение соответствующего статуса (Завершить / Принять / Запланировать) элементам строительной модели, фактически выполненных на строительной площадке.
 
@@ -195,7 +193,8 @@ dateCreated: 2025-09-22T09:48:13.808Z
 
 10.Сохранить файл Excel на компьютере.
 
-## Определение измененных элементов
+## Определение измененных элементов {#sgw-определение-измененных-элементов}
+
 Инструкция по определению измененных элементов СМ в Revit по проектной модели.
 
 Данная инструкция предназначена для специалистов ПТО, Строительного контроля, подготавливающих строительную модель на объектах строительства.
@@ -212,7 +211,8 @@ dateCreated: 2025-09-22T09:48:13.808Z
 -   [_BIM 360 Docs_](https://docs.b360.autodesk.com/)
 -   [_Шаблон проекта для СМ в Revit_](https://wiki.sgnl.pro/app/page/16fpBthMAybTK7EM6Wu0mii9n9UsAk970)
 
-## Заполнение плановых дат
+## Заполнение плановых дат {#sgw-заполнение-плановых-дат}
+
 1.  Создать виды работ с условиями привязки элементов. Удобнее воспользоваться Excel.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdx3td1rxnAgSLnEQworIFP0JNjHO6CVpVaR115iXVE7WGNZY6iUVxy1XjIcI_FBqI_zkdzNw78zN3wE2QYCGZoU-a9CC3QQM5oJw9arpFhFDfoNUzu9wb0tXHbdVXtNeOAO3RhHg2HjJQ4zIpsZw?key=VU-jmFupEyGGoQhQjXGxCw)
@@ -242,5 +242,3 @@ dateCreated: 2025-09-22T09:48:13.808Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcvE37NHRo4-TJx5hhst3366vm6jkGiPMM_4UT_GiihKMdiOTTZzwHp--uPX5WxrRDUMF7usYlSrIXQn3p4q6n5-UDw4ue1X1dg4tOPiNQderv32x94Ilo9XY-8phsF6qYvbRqLJGO9hAigGe3zzg?key=VU-jmFupEyGGoQhQjXGxCw)
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdjDITwucn8kmkxPNTvCdkCOKeFX6GaozIyGQmRWHCRevc143-c6NuISww2dJ-IH3jqgDXqWYcql3IRPP7NpTfdmco4XFk6qOeqDsHPUgj8ecwz8Qyz5Ibn-WvlQ8VmlxSC9olzPpwD0D3Hczr74Q?key=VU-jmFupEyGGoQhQjXGxCw)
-
-#

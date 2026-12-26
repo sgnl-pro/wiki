@@ -12,17 +12,9 @@ dateCreated: 2025-09-21T11:37:48.157Z
 {.is-info}  
   
 ![roamer_vmejjtgnp4.png](/sgnl_tools_navis/coloring/roamer_vmejjtgnp4.png)
-  
-  
-  
-  
-# Вкладки{.tabset}
 
-  
-  
-  
 ## Цвет {#colour}
-### Цвет {#colour}
+
 > Инструмент присваивает элементу пользовательский цвет. Например, можно отмечать выполнение модели определенными цветами.
 {.is-info}
 
@@ -42,11 +34,10 @@ dateCreated: 2025-09-21T11:37:48.157Z
 -   В свойствах элементов во вкладке *“SIGNAL”* создается параметр *“UserColor”* (Пользовательский цвет).
 -   Создается поисковый набор “*UserColor”* соответствующий пользовательскому цвету.
 
-  
-  ## SIGNAL
-  ### Вкладки{.tabset}
-#### Раскрасить {#painting}
-##### Раскрасить {#painting}
+## SIGNAL {#sgw-signal}
+
+### Раскрасить {#painting}
+
 > Инструмент раскрашивает элементы согласно значению свойств SIGNAL.
 {.is-info}
 
@@ -73,11 +64,9 @@ dateCreated: 2025-09-21T11:37:48.157Z
 
 ![image-1688029338144.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdSHqXbQDLSfMW6928f6NOu559npKWFPx0ObrsftlQV_2m03JzfpguB7-AZh95noJznHSz0mAiB1-MByaBxbW7GuXBfS287BzwJ-mFNDfKyZaaLbKi-r27GLL_Eu9yzrohkfpxFQ-EPU1FeOnqfCw?key=frSD_mu7b1S_59XbZcG8EA)
 
-  
-  
-  
-#### Сбросить Цвет
-##### Сбросить Цвет {#reset}
+### Сбросить Цвет {#reset}
+<span id="sgw-сбросить-цвет"></span>
+
 > Инструмент сбрасывает цвет элемента до значения по умолчанию. Значения параметров “UserColor”,  “Color” и “IssueColor” при этом не меняются. 
 {.is-info}
 
@@ -89,11 +78,7 @@ dateCreated: 2025-09-21T11:37:48.157Z
 
 ![image-1683703455706.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXezVR_kHh_T3lE1ebfjo4JFYZHg9helWQApItaRDEvC1kseRZJ2-7PcXgk9ayFLP1yFyT6PyZhVhMJ_pdpiqIbEnhEiqa0nSqAxa1aeTqGKWFG2g5XapsBG3nC43kR3k71WpEgG9t3g9He-83iOEg?key=AN5uMck6SoiwAH06V6D7zQ)
 
-  
-  
-  
-#### Статус DOCS
-##### Статус DOCS {#DOCS}  
+### Статус DOCS {#DOCS}
 
 > Инструмент обновляет цвет элемента согласно его статусу в среде SIGNAL DOCS, полученного по ссылке, указанной в свойстве “S URL”. Используется, когда в модели пропали цвета замечаний, но остались заполненные свойства “S URL”, по которым возможно восстановить цвета.
 {.is-info}
@@ -110,12 +95,10 @@ dateCreated: 2025-09-21T11:37:48.157Z
 3\. Элементы будут раскрашены в соответствии со статусом их замечания в SIGNAL DOCS. Соотношения цветов и статусов задается в настройках [_“Раскраска”_](https://wiki.sgnl.pro/ru/tools/navis/settings#painting).
   ![roamer_npqh3bntvy.png](/roamer_npqh3bntvy.png)
 
-  
-  
-  ## SIGNAL PRO
-  ### Вкладки{.tabset}
-#### По параметрам
-##### По параметрам {#by_param}
+## SIGNAL PRO {#sgw-signal-pro}
+
+### По параметрам {#by_param}
+
 > Инструмент позволяет раскрасить элементы модели по указанным свойствам
 {.is-info}
 
@@ -142,11 +125,8 @@ dateCreated: 2025-09-21T11:37:48.157Z
 -   Элементы окрасятся в цвета, указанные в настройках
 -   В панели “Наборы” будет создан ПН по указанным свойствам
 
-  
-  
-#### По наборам
-##### По наборам {#by_searchsets}
-  
+### По наборам {#by_searchsets}
+
 > Инструмент позволяет раскрасить элементы модели по предварительно созданным поисковым наборам
 {.is-info}
 
@@ -168,8 +148,9 @@ dateCreated: 2025-09-21T11:37:48.157Z
 5\. Элементы раскрасятся в указанные цвета
 
 ![image-1683727741068.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdu8f25f7kGSPzjhJv2vFhna81ypRX8_cv5oI0hc4051lB6n6rv0o3n8tw-7Ph0_7faxSKJbSls5rs-Nz4ztsTBFBgHOyN7ke-rf4npjcxscjRsetrAsdtitzXeHvAkQl5L1zrdcinyH9rA0SGdKg?key=XMH0iYHEflHj_Yg5tgZfCQ)
-  #### По комплектам
-  ###### По комплектам {#by_sets}
+
+### По комплектам {#by_sets}
+
   > Инструмент позволяет раскрасить элементы модели по комплектам "Категория-Свойство" найденным в проекте
 {.is-info}
   
@@ -188,5 +169,3 @@ dateCreated: 2025-09-21T11:37:48.157Z
   
   После назначения цветов, все используемые цвета на элементах собираются в Наборе **UserColor**. Сами элементы разукрашенные в определенные цвета получают новую категорию SIGNAL, и свойство UserColor со значением цвета.
   ![roamer_upaiubzilp.png](/roamer_upaiubzilp.png)
-  
-  #

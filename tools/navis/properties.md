@@ -12,13 +12,9 @@ dateCreated: 2025-09-21T11:57:03.438Z
 {.is-info}
 
 ![roamer_w0np5xunca.png](/sgnl_tools_navis/prop/roamer_w0np5xunca.png)  
-  
-# Вкладки{.tabset}
 
-  
-## Копировать
-### Копировать {#copy}
-  
+## Копировать {#copy}
+
 > Инструмент позволяет скопировать значения свойств из одной вкладки в другую
 {.is-info}
 
@@ -41,14 +37,8 @@ dateCreated: 2025-09-21T11:57:03.438Z
 -   Будут созданы поисковые наборы с значениями скопированных свойств
 -   Значение выбранного свойства копируется в новое указанное свойство
 
-  
-  
-  
-  
-  
-## Удалить
-### Удалить {#delete}
-  
+## Удалить {#delete}
+
 > Инструмент позволяет удалить свойства SIGNAL у выбранных элементов.
 {.is-info}
 
@@ -58,16 +48,9 @@ dateCreated: 2025-09-21T11:57:03.438Z
 2\. Выберите параметры SIGNAL, которые требуется удалить и нажмите “ОК”. Плагин удалит значения свойств и сами свойства.
 
 ![image-1683703773937.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNwLiOxDb2LHLcXopdTKMDmAx19S09AJIuFlO-ycYjeNffJSiPZIZVnqeS8BS5SuXkzLfx7coX2uD3MrmYLD3eSUOyx1b4TehpsAALz2JY737GTRbLItqtuKvKo2hPFMF-hkIfYzlp15L7-qONHQ?key=bf5wcfC5ZPUq7JWSSAFMKQ)
-  
-  
-  
-  
-  
-  
-  
+
 ## Копировать из R {#copy_from_revit}
-### Копировать из R {#copy_from_revit}
-  
+
 > Инструмент используется для копирования S параметров согласования из вкладки “Объект” в вкладку “SIGNAL”, если присвоение статусов ([_закрытие работ_](https://wiki.sgnl.pro/ru/tools/revit/acceptance)) производилось в Revit.
 {.is-info}
 
@@ -76,4 +59,3 @@ dateCreated: 2025-09-21T11:57:03.438Z
 2\. В элементах, которым присвоены статусы, свойства*“S Completed”, “S Accepted” и “S Planned”, а также “S Work”, “S Unit”, “S Color”, “S Contractor”* из вкладки “Объект” скопируются в вкладку “SIGNAL”
 
 ![image-1683289905105.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdZpnoNRIzJc1aMt6ACEobZoRGg5bdR3RGMRKI6-TSG3WkCIzK7iMOAHTiaXxDgnj64jfrYcljtZexOWFnRxEKmrCO_c2V6TSH13UZYPEixsiItfqqVWxYOWgH4Oop3Y3-vR0BjUElmvbLm-sCE?key=Hmk684qvnczX_w97ZRPBTg)  
-  #

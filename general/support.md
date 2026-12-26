@@ -17,8 +17,3 @@ dateCreated: 2025-09-09T14:46:59.376Z
 - [Telegram-бот *Техническая поддержка*](https://t.me/signal_helpdesk_bot)
 - [Ошибки при работе с SIGNAL *Решение известных ошибок*](/general/faq/troubleshooting)
 {.links-list}
-
-
-  
-  
-#
