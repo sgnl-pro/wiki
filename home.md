@@ -1,8 +1,8 @@
 ---
-title: СПРАВКА ПО ПРОДУКТАМ SIGNAL
+title: СПРАВКА
 description: Текущая версия: 2026.23 от 24.12.2026
 published: true
-date: 2026-12-26T15:55:23.280Z
+date: 2026-12-26T15:58:29.992Z
 tags: 
 editor: markdown
 dateCreated: 2025-06-24T16:23:47.235Z
