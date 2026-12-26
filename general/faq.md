@@ -48,15 +48,9 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Начало работы в DOCS](/docs/intro).
 
-</details>
-
 ## Работа с документами
   
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">03</span>
-        <span style="flex-grow: 1;">Загрузка файлов</span>
-    </summary>
+### Загрузка файлов {#upload-files}
 
 Для загрузки файлов в SIGNAL DOCS достаточно перетащить их из проводника, либо в нужной папке нажать **➕ → Файл** и в открывшемся окне выбрать нужные файлы.
 
@@ -69,13 +63,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Загрузка файлов и новых версий](/docs/folders#uploadings).
 
-</details>
-
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">04</span>
-        <span style="flex-grow: 1;">Версионность файлов</span>
-    </summary>
+### Версионность файлов {#file-versions}
 
 Каждый файл хранит в себе историю версий. Чтобы посмотреть предыдущие версии, нажмите на число рядом с названием документа:
 - если у вас есть права на редактирование, вы можете сделать ревизию файла (сделать актуальной версией одну из предыдущих)
@@ -86,14 +74,8 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Просмотр, скачивание и выбор текущей версии файла](/docs/folders#versions).
 
-</details>
-  
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">05</span>
-        <span style="flex-grow: 1;">Поиск документов</span>
-    </summary>
-  
+### Поиск документов {#find-documents}
+
 Чтобы быстро найти нужные файлы на проекте, воспользуйтесь поиском или быстрыми фильтрами:
   
 | Обозначение | Результат фильтрации |
@@ -115,13 +97,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Поиск и фильтрация файлов](/docs/folders#filters).
 
-</details>
-  
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">06</span>
-        <span style="flex-grow: 1;">Просмотр и сравнение PDF</span>
-    </summary>
+### Просмотр и сравнение PDF {#compare-pdf}
 
 Для просмотра PDF документов в SIGNAL DOCS не нужно никакого дополнительного ПО — достаточно кликнуть по нужному файлу.  Инструменты разделены на несколько групп:
   
@@ -158,13 +134,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Просмотр PDF](/docs/viewers#pdf) и [сравнение PDF](/docs/viewers#drawingCompare).
 
-</details>
-  
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">07</span>
-        <span style="flex-grow: 1;">Просмотр и сравнение САПР форматов</span>
-    </summary>
+### Просмотр и сравнение САПР форматов {#compare-cad}
 
 Для просмотра BIM форматов (`.ifc`, `.rvt`, `.dwg`, `.nwd`) также не нужно никакого ПО на компьютере. Обработка файлов для просмотра происходит на серверах. Инструменты собраны в одной группе в нижней части экрана по центру:
 - Перемещение по модели от первого лица (ходилка)
@@ -184,15 +154,9 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Просмотр BIM-моделей](/docs/viewers#bim) и [сравнение BIM-моделей](/docs/viewers#modelCompare).
 
-</details>
-
 ## Работа с замечаниями
   
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">08</span>
-        <span style="flex-grow: 1;">Создание замечания</span>
-    </summary>
+### Создание замечания {#create-issue}
 
 С помощью замечаний в DOCS можно создать задание к любому типу файлов. Для создания замечания к файлу перейдите в него и в правой части экрана найдите значок ![image9.png](/faq/image9.png =25x)
   
@@ -209,13 +173,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Создание замечаний к документам](/docs/issues#documents) и [замечаний к моделям](/docs/issues#models).
 
-</details>
-  
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">09</span>
-        <span style="flex-grow: 1;">Отработка замечания</span>
-    </summary>
+### Отработка замечания {#resolve-issue}
 
 Как только на вас будет назначено замечание, на почту придёт уведомление. Нажав по номеру замечания, либо по названию файла вы сразу окажетесь в нужной карточке:
   
@@ -228,13 +186,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Статусы и участники замечания](/docs/issues#main_info).
 
-</details>
-  
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">10</span>
-        <span style="flex-grow: 1;">Поиск замечаний</span>
-    </summary>
+### Поиск замечаний {#find-issues}
 
 Для поиска замечаний перейдите в их реестр и воспользуйтесь быстрыми фильтрами:
   
@@ -257,15 +209,9 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Реестр замечаний](/docs/issues#register).
 
-</details>
-
 ## Работа с согласованиями
   
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">11</span>
-        <span style="flex-grow: 1;">Инициация согласования</span>
-    </summary>
+### Инициация согласования {#start-review}
 
 Есть два основных способа запустить процесс согласования.
   
@@ -282,13 +228,7 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Создание комплекта и запуск согласования](/docs/reviews#start_reviews).
 
-</details>
-   
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">12</span>
-        <span style="flex-grow: 1;">Проверка этапа согласования</span>
-    </summary>
+### Проверка этапа согласования {#review-step}
 
 Как только наступит ваш этап согласования, на почту придет уведомление. Перейдите по ссылке, чтобы открыть комплект:
 
@@ -301,14 +241,8 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 Подробнее — [Проверка файлов и завершение этапа согласования](/docs/reviews#main_stages).
 
-</details>
+### Поиск согласований {#find-reviews}
 
-<details>
-    <summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px">
-        <span style="font-size: 20px;">13</span>
-        <span style="flex-grow: 1;">Поиск согласований</span>
-    </summary>
-  
 Для поиска согласований перейдите в их реестр и воспользуйтесь быстрыми фильтрами:
   
 | Обозначение | Результат фильтрации |
@@ -324,5 +258,3 @@ dateCreated: 2025-09-12T09:34:38.591Z
   
 
 Подробнее — [Действия с реестром согласований](/docs/reviews#actions_reviews).
-
-</details>
