@@ -8,10 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T13:25:49.821Z
 ---
 
-<sub>**[<   TOOLS FOR REVIT. Утилиты  ](/ru/tools/revit/attachments)     **|**     [TOOLS FOR REVIT. Расчеты   >](/ru/tools/revit/calculations)**</sub>
-
----
-
 ## Завершить / Принять / Запланировать
 
 > Используя команды Завершить (Completed), Принять (Accepted) и Запланировать (Planned) можно присвоить соответствующий статус зафиксированным элементам.
@@ -79,4 +75,3 @@ dateCreated: 2025-09-21T13:25:49.821Z
 
 
 #
-<sub>**[<   TOOLS FOR REVIT. Утилиты  ](/ru/tools/revit/attachments)     **|**     [TOOLS FOR REVIT. Расчеты   >](/ru/tools/revit/calculations)**</sub>

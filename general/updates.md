@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2025-09-25T13:55:16.192Z
 ---
 
-<sub>**[<   SIGNAL. Поддержка](/ru/general/support)     **|**     [SIGNAL. Публичный API   >](/ru/general/api)**</sub>
-
 > [Последние видео SIGNAL на RUTUBE](https://rutube.ru/channel/43554810/videos/) · [Плейлист «Обновления ПО»](https://rutube.ru/plst/558794/)
 >
 > Смотрите новости разработки в [Telegram](https://t.me/signal_docs), на [YouTube](https://youtube.com/playlist?list=PLtTaFDza_glCo_-5EBKg303YwiEXWG85K) и в [VK Видео](https://vkvideo.ru/playlist/-223002264_6).
@@ -107,5 +105,3 @@ dateCreated: 2025-09-25T13:55:16.192Z
 {.links-list}
   
 #
-  
-<sub>**[<   SIGNAL. Поддержка](/ru/general/support)     **|**     [SIGNAL. Публичный API   >](/ru/general/api)**</sub>

@@ -8,32 +8,19 @@ editor: markdown
 dateCreated: 2025-09-18T13:41:20.629Z
 ---
 
-<sub>**[<   DASHBOARD. Карточки 50. 3D карточки](/ru/dash/cards-50)     **|**     [DASHBOARD. Карточки 90. Другие    >](/ru/dash/cards-90)**</sub>
+<div class="signal-toc">
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/dash/cards-60/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
+#### [Карточки_60. DOCS](#card-61) {#карточки_60-docs}
 
----
-
-
-
-<div class="toc-grid">
-
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#card-61">Карточки_60. DOCS</a></h4>
-    <ul class="toc-list">
-      <li><a href="#cards-60-settings">Настройки карточек 60-х</a></li>
-      <li><a href="#card-61"><span class="toc-badge">1.1</span> 61_Динамика замечаний в DOCS</a></li>
-      <li><a href="#card-62"><span class="toc-badge">1.2</span> 62_Замечания DOCS</a></li>
-      <li><a href="#card-63"><span class="toc-badge">1.3</span> 63_Общая по согласованиям в DOCS</a></li>
-      <li><a href="#card-64"><span class="toc-badge">1.4</span> 64_Динамика согласований в DOCS 2</a></li>
-      <li><a href="#card-65"><span class="toc-badge">1.5</span> 65_Реестр согласований в DOCS</a></li>
-      <li><a href="#card-65-2"><span class="toc-badge">1.6</span> 65_Согласования DOCS 2</a></li>
-      <li><a href="#card-66"><span class="toc-badge">1.7</span> 66_SLA по ролям</a></li>
-      <li><a href="#card-67"><span class="toc-badge">1.8</span> 67_SLA по согласованиям</a></li>
-    </ul>
-  </div>
+- [Настройки карточек 60-х](#cards-60-settings)
+- [1.1 61_Динамика замечаний в DOCS](#card-61)
+- [1.2 62_Замечания DOCS](#card-62)
+- [1.3 63_Общая по согласованиям в DOCS](#card-63)
+- [1.4 64_Динамика согласований в DOCS 2](#card-64)
+- [1.5 65_Реестр согласований в DOCS](#card-65)
+- [1.6 65_Согласования DOCS 2](#card-65-2)
+- [1.7 66_SLA по ролям](#card-66)
+- [1.8 67_SLA по согласованиям](#card-67)
 
 </div>
 
@@ -392,4 +379,3 @@ dateCreated: 2025-09-18T13:41:20.629Z
 
 
 #
-<sub>**[<   DASHBOARD. Карточки 50. 3D карточки](/ru/dash/cards-50)     **|**     [DASHBOARD. Карточки 90. Другие    >](/ru/dash/cards-90)**</sub>

@@ -8,60 +8,40 @@ editor: markdown
 dateCreated: 2025-09-21T11:51:01.935Z
 ---
 
-<sub>**[<   TOOLS FOR NAVIS. Создание ПН](/ru/tools/navis/search-sets)     **|**     [TOOLS FOR NAVIS. Раскраска   >](/ru/tools/navis/coloring)**</sub>
-
----
 >Инструменты, расположенные во вкладке Экспорт/Импорт, позволяют извлекать данные из информационные модели в самых разнообразных форматах, а также импортировать атрибутивную информацию из сторонних систем и/или других версий данной информационной модели. Инструменты заточены под реальные практики из жизненного цикла информационной модели
 {.is-info}
   
 ![export_import_main.png](/sgnl_tools_navis/export_import/export_import_main.png)  
-  
-  
 
-<div class="toc-grid">
+<div class="signal-toc">
 
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#export_section">1. Экспорт</a></h4>
-    <ul class="toc-list">
-      <li><a href="#export"><span class="toc-badge">1.1</span> Экспорт</a></li>
-      <li><a href="#export_s"><span class="toc-badge">1.2</span> Экспорт S</a></li>
-      <li><a href="#by_searchsets"><span class="toc-badge">1.3</span> Объемы по ПН</a></li>
-      <li><a href="#ks2"><span class="toc-badge">1.4</span> КС-2</a></li>
-      <li><a href="#procent"><span class="toc-badge">1.5</span> Экспорт процента</a></li>
-      <li><a href="#primavera"><span class="toc-badge">1.6</span> Процент Primavera</a></li>
-      <li><a href="#jobs_log"><span class="toc-badge">1.7</span> Журнал работ</a></li>
-    </ul>
-  </div>
+#### [1. Экспорт](#export_section) {#h-1-экспорт}
 
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#import_section">2. Импорт</a></h4>
-    <ul class="toc-list">
-      <li><a href="#import_s"><span class="toc-badge">2.1</span> Импорт S</a></li>
-      <li><a href="#procent_import"><span class="toc-badge">2.2</span> Импорт процента</a></li>
-    </ul>
-  </div>
+- [1.1 Экспорт](#export)
+- [1.2 Экспорт S](#export_s)
+- [1.3 Объемы по ПН](#by_searchsets)
+- [1.4 КС-2](#ks2)
+- [1.5 Экспорт процента](#procent)
+- [1.6 Процент Primavera](#primavera)
+- [1.7 Журнал работ](#jobs_log)
 
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#photo360_section">3. Фото360</a></h4>
-    <ul class="toc-list">
-      <li><a href="#photo360_publish"><span class="toc-badge">3.1</span> Публикация Фото360 в INSPECTION</a></li>
-      <li><a href="#photo360_export"><span class="toc-badge">3.2</span> Экспорт Фото360</a></li>
-    </ul>
-  </div>
+#### [2. Импорт](#import_section) {#h-2-импорт}
 
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#budget_section">4. Бюджет</a></h4>
-    <ul class="toc-list">
-      <li><a href="#budget"><span class="toc-badge">4.1</span> Бюджет</a></li>
-    </ul>
-  </div>
+- [2.1 Импорт S](#import_s)
+- [2.2 Импорт процента](#procent_import)
 
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#report_section">5. Отчет</a></h4>
-    <ul class="toc-list">
-      <li><a href="#log"><span class="toc-badge">5.1</span> Отчет</a></li>
-    </ul>
-  </div>
+#### [3. Фото360](#photo360_section) {#h-3-фото360}
+
+- [3.1 Публикация Фото360 в INSPECTION](#photo360_publish)
+- [3.2 Экспорт Фото360](#photo360_export)
+
+#### [4. Бюджет](#budget_section) {#h-4-бюджет}
+
+- [4.1 Бюджет](#budget)
+
+#### [5. Отчет](#report_section) {#h-5-отчет}
+
+- [5.1 Отчет](#log)
 
 </div>
 
@@ -499,4 +479,3 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 
   #
-<sub>**[<   TOOLS FOR NAVIS. Создание ПН](/ru/tools/navis/search-sets)     **|**     [TOOLS FOR NAVIS. Раскраска   >](/ru/tools/navis/coloring)**</sub>

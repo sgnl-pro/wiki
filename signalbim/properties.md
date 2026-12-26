@@ -8,7 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T08:59:55.791Z
 ---
 
-<sub><strong><a href="/ru/signalbim/structure">&lt; &nbsp; Структура</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/measurements">Измерения &nbsp; &gt;</a></strong></sub>
 ## Свойства
 ![снимок_экрана_2026-11-13_153359.png](/снимок_экрана_2026-11-13_153359.png)
 
@@ -25,5 +24,3 @@ dateCreated: 2026-11-13T08:59:55.791Z
 ![снимок_экрана_2026-11-13_153412.png](/снимок_экрана_2026-11-13_153412.png =500x)
 
 Виды работ выбранного элемента доступны в категории **«Строительная модель»**.
-
-<sub><strong><a href="/ru/signalbim/structure">&lt; &nbsp; Структура</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/measurements">Измерения &nbsp; &gt;</a></strong></sub>

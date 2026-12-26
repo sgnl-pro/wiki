@@ -8,9 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T11:37:48.157Z
 ---
 
-<sub>**[<   TOOLS FOR NAVIS. Экспорт-Импорт](/ru/tools/navis/export-import)     **|**     [TOOLS FOR NAVIS. Свойства   >](/ru/tools/navis/properties)**</sub>
-
----
 >Во вкладке "Раскраска" располагаются инструменты позволяющие изменять визуальное представление элементов информационной модели. Цвет элементов можно определять как в ручную, так и с использованием различных свойств заложенных в них. В отличие от раскраски элементов встроенным функционалом Navisworks, данные о цвете элементов записываются в специальное свойство, и могут быть экспортированы в другие форматы (например: IFC)
 {.is-info}  
   
@@ -193,4 +190,3 @@ dateCreated: 2025-09-21T11:37:48.157Z
   ![roamer_upaiubzilp.png](/roamer_upaiubzilp.png)
   
   #
-<sub>**[<   TOOLS FOR NAVIS. Экспорт-Импорт](/ru/tools/navis/export-import)     **|**     [TOOLS FOR NAVIS. Свойства   >](/ru/tools/navis/properties)**</sub>

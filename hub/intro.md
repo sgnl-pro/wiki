@@ -8,10 +8,6 @@ editor: markdown
 dateCreated: 2025-06-24T16:50:10.735Z
 ---
 
-<sub>**[<   SIGNAL. Публичный API](/ru/general/api)     **|**     [HUB. Администратор   >](/ru/hub/admin)**</sub>
-
-----
-
 **[SIGNAL HUB](https://hub.sgnl.pro/)** — центральный сервис для работы с учетной записью, компаниями, проектами, лицензиями и доступными модулями SIGNAL.
 
 Учетная запись не привязана к одной компании: пользователь может состоять в нескольких компаниях и иметь в каждой из них свою роль.
@@ -67,4 +63,3 @@ dateCreated: 2025-06-24T16:50:10.735Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfTY75oKWEB7SrkuuZXe8fSoFfF8QQReiZoqOGB7yLJa9e2tl1BSatRAjBI_t4sNBZcvVqwTUlGbBqyiQSvb941orzC2Ie-NDqY2NdJfmyESSS9kFc4CeyTTnMGv4_jhqea47vZwFJ_y1X4G3lFW6tS-5s?key=qA_rPwevXHo6Xnot-JrtBg)
 
 #
-<sub>**[<   SIGNAL. Публичный API](/ru/general/api)     **|**     [HUB. Администратор   >](/ru/hub/admin)**</sub>

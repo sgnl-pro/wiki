@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2026-05-15T19:44:31.248Z
 ---
 
-<sub>**[<   FORMS. Конструктор](/ru/forms/builder)     **|**     [FORMS. Заполнение формы   >](/ru/forms/create)**</sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/forms/settings/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-  
----
-  
 > Описанные здесь функции доступны только **Администратору организации**
 > {.is-warning}
 
@@ -166,5 +158,3 @@ dateCreated: 2026-05-15T19:44:31.248Z
 Для подготовки FORMS нужны доступ к проекту, лицензия FORMS и включённый модуль. Если лицензия выдана позже, настройки подготавливаются при следующем входе в DOCS.
 
 #
----
-<sub>**[<   FORMS. Конструктор](/ru/forms/builder)     **|**     [FORMS. Заполнение формы   >](/ru/forms/create)**</sub>

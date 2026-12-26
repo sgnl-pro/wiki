@@ -8,10 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T13:29:34.133Z
 ---
 
-<sub>**[<   TOOLS FOR REVIT. Расчеты  ](/ru/tools/revit/calculations)     **|**     [TOOLS FOR REVIT. Вид    >](/ru/tools/revit/view)**</sub>
-
----
-
 # Вкладки{.tabset}
 ## Код по типу
 
@@ -79,4 +75,3 @@ dateCreated: 2025-09-21T13:29:34.133Z
 5\. Нажмите Выполнить Кодирование ➤ плагин запишет код и описание кода в указанные параметры
 
 #
-<sub>**[<   TOOLS FOR REVIT. Расчеты  ](/ru/tools/revit/calculations)     **|**     [TOOLS FOR REVIT. Вид    >](/ru/tools/revit/view)**</sub>

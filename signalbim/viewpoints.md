@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T09:01:40.932Z
 ---
 
-<sub><strong><a href="/ru/signalbim/measurements">&lt; &nbsp; Измерения</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/construction">Работа со строительной моделью &nbsp; &gt;</a></strong></sub>
-
 ## Точки обзора
 
 Точка обзора сохраняет положение и направление камеры.
@@ -22,5 +20,3 @@ dateCreated: 2026-11-13T09:01:40.932Z
 Выберите точку в списке, чтобы вернуться к ракурсу. Точки обзора сохраняются с текущей сводной моделью.
 
 **«Очистить все»** удаляет все точки обзора.
-
-<sub><strong><a href="/ru/signalbim/measurements">&lt; &nbsp; Измерения</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/construction">Работа со строительной моделью &nbsp; &gt;</a></strong></sub>

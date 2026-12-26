@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-06-26T21:27:10.041Z
 ---
 
-<sub>**[<   INSPECTION. Приложение Photomaker](/ru/insp/app)     **|**     [TOOLS. Методология работы    >](/ru/tools/general/methodology)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/general/plug-in-install/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 1\. В HUB откройте **«Модули»** и выберите **«Плагины»** либо перейдите прямо на [страницу загрузки плагинов](https://tools.sgnl.pro/plugins).
  
 
@@ -113,4 +105,3 @@ dateCreated: 2025-06-26T21:27:10.041Z
  После переустановки, установите плагин (скачать можно на [странице плагинов](https://tools.sgnl.pro/plugins)) и положите скопированные папки по тем же указанным путям из п.1 и п.2, а также импортируйте настройки (как на скрине, но кнопка "Импорт")
   
 #
-<sub>**[<   INSPECTION. Приложение Photomaker](/ru/insp/app)     **|**     [TOOLS. Методология работы    >](/ru/tools/general/methodology)**</sub>

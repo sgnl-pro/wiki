@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2026-11-30T13:42:56.983Z
 ---
 
-<sub>**[<   DOCS Disk](/ru/docs/disk)     **|**     [DOCS. Дополнительно   >](/ru/docs/more)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/docs/mobile/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-----
-
 **DOCS Mobile** даёт доступ к проектам SIGNAL DOCS со смартфона, в том числе на строительной площадке без стабильного интернета. Скачайте нужные файлы и замечания заранее, работайте с ними без связи, а когда связь появится — отправьте изменения в DOCS.
 
 - Просматривайте папки проекта, PDF, изображения, видео и модели.
@@ -23,9 +15,8 @@ dateCreated: 2026-11-30T13:42:56.983Z
 - Добавляйте в проект фотографии и видео с камеры или из галереи.
 - Создавайте замечания, в том числе с точкой на листе PDF. Меняйте статус, прикладывайте вложения и оставляйте комментарии.
 
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Работа с замечаниями в DOCS Mobile без интернета</strong> · 1:28</summary>
-<iframe src="https://rutube.ru/play/embed/7c98ac2ad6e19c6202e22ce343d85cfe?autoplay=false" title="Работа с замечаниями в DOCS Mobile без интернета" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Работа с замечаниями в DOCS Mobile без интернета · 1:28</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/7c98ac2ad6e19c6202e22ce343d85cfe/) · [Telegram](https://t.me/signal_docs/521)
 
@@ -409,4 +400,3 @@ dateCreated: 2026-11-30T13:42:56.983Z
 При обращении в [поддержку SIGNAL](/general/support) укажите номер версии из меню профиля. Если в разделе «Настройки» → «Хранилище» доступны журналы, приложите их через «Поделиться логами» или, на Android, «Сохранить логи на устройство».
 
 #
-<sub>**[<   DOCS Disk](/ru/docs/disk)     **|**     [DOCS. Дополнительно   >](/ru/docs/more)**</sub>

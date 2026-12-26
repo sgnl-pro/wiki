@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T13:13:39.334Z
 ---
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/revit/copying/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-<sub>**[<   TOOLS FOR REVIT. Проверка  ](/ru/tools/revit/checker)     **|**     [TOOLS FOR REVIT. Утилиты    >](/ru/tools/revit/attachments)**</sub>
-
----
-
 # Вкладки{.tabset}
 ## Зафиксировать элементы
 
@@ -143,4 +135,3 @@ dateCreated: 2025-09-21T13:13:39.334Z
 ![image-1683719072606.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXepzXL7SkYIptlnJKhBhkX_iVoSXl4Q61H7i0eae8wlN4Wz8ybPfwwK2NPEF2B-ZAoi6_5iG2gcikXDggi7TucSBnyzWQnh-nT4HKHnFIvjpD8sBWEDXaAGqagUGMYCD3CSobzgZ5UWC_kZzmJALA?key=q-zPPVedAJFkbB7Ww6M5Jg)
   
 #
-<sub>**[<   TOOLS FOR REVIT. Проверка  ](/ru/tools/revit/checker)     **|**     [TOOLS FOR REVIT. Утилиты    >](/ru/tools/revit/attachments)**</sub>

@@ -8,32 +8,19 @@ editor: markdown
 dateCreated: 2025-09-18T13:37:28.921Z
 ---
 
-<sub>**[<   DASHBOARD. Карточки 30. Сроки](/ru/dash/cards-30)     **|**     [DASHBOARD. Карточки 50. 3D карточки    >](/ru/dash/cards-50)**</sub>
+<div class="signal-toc">
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/dash/cards-40/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
+#### [Карточки_40. Объемы](#card-40) {#карточки_40-объемы}
 
----
-
-
-
-<div class="toc-grid">
-
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#card-40">Карточки_40. Объемы</a></h4>
-    <ul class="toc-list">
-      <li><a href="#cards-40-settings">Настройки карточек 40-х</a></li>
-      <li><a href="#card-40"><span class="toc-badge">1.1</span> 40_Процент освоения объемов</a></li>
-      <li><a href="#card-41"><span class="toc-badge">1.2</span> 41_План-факт по объемам</a></li>
-      <li><a href="#card-41-mpp"><span class="toc-badge">1.3</span> 41_План-факт по объёмам MPP</a></li>
-      <li><a href="#card-42"><span class="toc-badge">1.4</span> 42_План-Факт-Замечания</a></li>
-      <li><a href="#card-43"><span class="toc-badge">1.5</span> 43_Темпы выполнения по объемам</a></li>
-      <li><a href="#card-44"><span class="toc-badge">1.6</span> 44_Прогноз выполнения</a></li>
-      <li><a href="#card-46"><span class="toc-badge">1.7</span> 46_План факт по объёмам с прогнозом</a></li>
-      <li><a href="#card-49"><span class="toc-badge">1.8</span> 49_DOCS</a></li>
-    </ul>
-  </div>
+- [Настройки карточек 40-х](#cards-40-settings)
+- [1.1 40_Процент освоения объемов](#card-40)
+- [1.2 41_План-факт по объемам](#card-41)
+- [1.3 41_План-факт по объёмам MPP](#card-41-mpp)
+- [1.4 42_План-Факт-Замечания](#card-42)
+- [1.5 43_Темпы выполнения по объемам](#card-43)
+- [1.6 44_Прогноз выполнения](#card-44)
+- [1.7 46_План факт по объёмам с прогнозом](#card-46)
+- [1.8 49_DOCS](#card-49)
 
 </div>
 
@@ -529,4 +516,3 @@ dateCreated: 2025-09-18T13:37:28.921Z
 
 
 #
-<sub>**[<   DASHBOARD. Карточки 30. Сроки](/ru/dash/cards-30)     **|**     [DASHBOARD. Карточки 50. 3D карточки    >](/ru/dash/cards-50)**</sub>

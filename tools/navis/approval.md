@@ -8,9 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T11:29:02.534Z
 ---
 
-<sub>**[<   TOOLS FOR NAVIS. Checker](/ru/tools/navis/checker)     **|**     [TOOLS FOR NAVIS. Замечания   >](/ru/tools/navis/issues)**</sub>
-
----
 >Во вкладке "Согласования" располагаются инструменты для проставления текущего статуса элементам модели. Данные функции нужны для создания строительной модели и ее дальнейшей [визуализации в модуле DASHBOARD](https://wiki.sgnl.pro/ru/dash/cards-50)
 {.is-info}  
   
@@ -120,4 +117,3 @@ dateCreated: 2025-09-21T11:29:02.534Z
 
 
   #
-<sub>**[<   TOOLS FOR NAVIS. Checker](/ru/tools/navis/checker)     **|**     [TOOLS FOR NAVIS. Замечания   >](/ru/tools/navis/issues)**</sub>

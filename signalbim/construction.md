@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T09:02:48.560Z
 ---
 
-<sub><strong><a href="/ru/signalbim/viewpoints">&lt; &nbsp; Точки обзора</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/quick-calculation">Быстрый подсчёт &nbsp; &gt;</a></strong></sub>
-
 ## Работа со строительной моделью
 ![снимок_экрана_2026-11-13_154918.png](/снимок_экрана_2026-11-13_154918.png)
 
@@ -53,5 +51,3 @@ dateCreated: 2026-11-13T09:02:48.560Z
 
 
 #
-
-<sub><strong><a href="/ru/signalbim/viewpoints">&lt; &nbsp; Точки обзора</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/quick-calculation">Быстрый подсчёт &nbsp; &gt;</a></strong></sub>

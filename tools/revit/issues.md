@@ -8,12 +8,6 @@ editor: markdown
 dateCreated: 2026-10-24T07:59:42.411Z
 ---
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/revit/issues/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-<sub>**[<   TOOLS FOR REVIT. Вид](/tools/revit/view)**</sub>
-
 ## Связь модели Revit с файлом DOCS {#model-docs}
 
 Свяжите рабочую модель с опубликованным файлом модели в DOCS, чтобы создавать и назначать замечания с привязкой к её элементам. Изменения рабочей модели не обновляют файл DOCS автоматически: публикуйте новую версию отдельно. Установленная связь сама по себе не подтверждает, что все элементы уже присутствуют в опубликованной модели.
@@ -47,7 +41,3 @@ dateCreated: 2026-10-24T07:59:42.411Z
   
 
 Замечания можно создавать и из [результатов Checker](/ru/tools/revit/checker#создание-замечаний-docs-по-результатам-проверки).
-
-
-
-<sub>**[<   TOOLS FOR REVIT. Вид](/tools/revit/view)**</sub>

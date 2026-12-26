@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2026-05-15T14:05:05.223Z
 ---
 
-<sub>**[<   FORMS. Введение](/ru/forms/intro)     **|**     [FORMS. Настройки проекта   >](/ru/forms/settings)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/forms/builder/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-  
----
-
 > Описанные здесь функции сейчас доступны только **Суперадминистратору SIGNAL**
 > {.is-warning}
   
@@ -140,4 +132,3 @@ dateCreated: 2026-05-15T14:05:05.223Z
 **Описание** | Нет | Подсказка, отображаемая в карточке формы.
 
 #
-<sub>**[<   FORMS. Введение](/ru/forms/intro)     **|**     [FORMS. Настройки проекта   >](/ru/forms/settings)**</sub>

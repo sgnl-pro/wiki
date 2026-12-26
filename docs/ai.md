@@ -8,15 +8,6 @@ editor: markdown
 dateCreated: 2026-09-09T10:05:20.167Z
 ---
 
-<sub>**[<   DOCS. Уведомления](/ru/docs/notifications)     **|**     [DOCS Disk   >](/ru/docs/disk)**</sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/docs/ai/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-
----
-  
 **ИИ-ассистент** отвечает на вопросы по справке, помогает работать с файлами проекта и готовит замечания. Он также может проверить чертежи PDF, ответить на вопросы по BIM-модели и сохранить отчёт по данным проекта.
 
 > См. **[кейсы использования ИИ-ассистента в SIGNAL DOCS.](https://vkvideo.ru/video-230401166_456239033)**
@@ -186,5 +177,3 @@ dateCreated: 2026-09-09T10:05:20.167Z
 ![Запрос ассистенту и готовый отчёт по согласованиям в DOCS](/release_notes/2026-22-docs-ai-approval-report.png =1200x)
 
 #
-  
-<sub>**[<   DOCS. Уведомления](/ru/docs/notifications)     **|**     [DOCS Disk   >](/ru/docs/disk)**</sub>

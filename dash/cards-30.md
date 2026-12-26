@@ -8,29 +8,16 @@ editor: markdown
 dateCreated: 2025-09-18T13:35:13.037Z
 ---
 
-<sub>**[<   DASHBOARD. Карточки 20. Деньги](/ru/dash/cards-20)     **|**     [DASHBOARD. Карточки 40. Объёмы    >](/ru/dash/cards-40)**</sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/dash/cards-30/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
+<div class="signal-toc">
 
----
+#### [Карточки_30. Сроки](#card-30) {#карточки_30-сроки}
 
-
-
-<div class="toc-grid">
-
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#card-30">Карточки_30. Сроки</a></h4>
-    <ul class="toc-list">
-      <li><a href="#cards-30-settings">Настройки карточек 30-х</a></li>
-      <li><a href="#card-30"><span class="toc-badge">1.1</span> 30_Процент срока реализации</a></li>
-      <li><a href="#card-31"><span class="toc-badge">1.2</span> 31_Вехи на проекте</a></li>
-      <li><a href="#card-32"><span class="toc-badge">1.3</span> 32_График Excel</a></li>
-      <li><a href="#card-33"><span class="toc-badge">1.4</span> 33_График MPP</a></li>
-      <li><a href="#card-34"><span class="toc-badge">1.5</span> 34_График MPP с вехами</a></li>
-    </ul>
-  </div>
+- [Настройки карточек 30-х](#cards-30-settings)
+- [1.1 30_Процент срока реализации](#card-30)
+- [1.2 31_Вехи на проекте](#card-31)
+- [1.3 32_График Excel](#card-32)
+- [1.4 33_График MPP](#card-33)
+- [1.5 34_График MPP с вехами](#card-34)
 
 </div>
 
@@ -271,4 +258,3 @@ WBS определяет иерархию: например, `1`, `1.1`, `1.2`. 
 
 
 #
-<sub>**[<   DASHBOARD. Карточки 20. Деньги](/ru/dash/cards-20)     **|**     [DASHBOARD. Карточки 40. Объёмы    >](/ru/dash/cards-40)**</sub>

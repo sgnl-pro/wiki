@@ -8,10 +8,6 @@ editor: markdown
 dateCreated: 2025-09-12T09:34:38.591Z
 ---
 
-<sub>**[<   SIGNAL. Лицензионное соглашение](/ru/general/license-agreement)     **|**     [SIGNAL. Поддержка   >](/ru/general/support)**</sub>
-
-----
-  
 > Если у вас возникли проблемы с доступами, обратитесь к вашему администратору. По всем вопросам и предложениям также обращайтесь в поддержку: **[support@sgnl.pro](mailto:support@sgnl.pro)** или **[Telegram-бот ](https://t.me/signal_helpdesk_bot)**
 {.is-info}
   
@@ -343,4 +339,3 @@ dateCreated: 2025-09-12T09:34:38.591Z
 
 
 #
-<sub>**[<   SIGNAL. Лицензионное соглашение](/ru/general/license-agreement)     **|**     [SIGNAL. Поддержка   >](/ru/general/support)**</sub>

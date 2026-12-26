@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T13:22:22.479Z
 ---
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/revit/attachments/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-<sub>**[<   TOOLS FOR REVIT. Копирование элементов  ](/ru/tools/revit/copying)     **|**     [TOOLS FOR REVIT. Приемка   >](/ru/tools/revit/acceptance)**</sub>
-
----
-
 # Вкладки{.tabset}
 ## Переключить стадию
 
@@ -453,4 +445,3 @@ IFC экспортирует выбранные модели в формат IFC
 Данная функция будет удобна для клиентов не имеющих доступ к SIGNAL DOCS и она не требует мощных устройств, саму модель можно разместить на публичных сайтах. Так, пользователь может без проблем посмотреть квартиру и определенные системы в 3 и 2D-видах, при необходимости сделать замеры.
   
 #
-<sub>**[<   TOOLS FOR REVIT. Копирование элементов  ](/ru/tools/revit/copying)     **|**     [TOOLS FOR REVIT. Приемка   >](/ru/tools/revit/acceptance)**</sub>

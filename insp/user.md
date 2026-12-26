@@ -8,33 +8,22 @@ editor: markdown
 dateCreated: 2025-09-19T11:49:12.639Z
 ---
 
-<sub>**[<   INSPECTION. Администратор](/ru/insp/admin)     **|**     [INSPECTION. Приложение Photomaker    >](/ru/insp/app)**</sub>
-
----
-
 > Страница для всех пользователей проекта: просмотр фотографий, комментарии и личные настройки. Всё описанное на странице выполняется в пользовательском интерфейсе — pb.sgnl.pro. Те же действия доступны администратору. Планы, точки, загрузку фотографий и настройки проекта ведёт [администратор](/ru/insp/admin).
 {.is-info}
 
-<!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#photos">1. Фотографии</a></h4>
-    <ul class="toc-list">
-      <li><a href="#view"><span class="toc-badge">1.1</span> Просмотр фотографий</a></li>
-      <li><a href="#image-quality"><span class="toc-badge">1.2</span> Качество изображений</a></li>
-    </ul>
-  </div>
+<div class="signal-toc">
 
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#feedback">2. Комментарии</a></h4>
-    <ul class="toc-list">
-      <li><a href="#comments"><span class="toc-badge">2.1</span> Комментарии к фото</a></li>
-      <li><a href="#comments-registry"><span class="toc-badge">2.2</span> Реестр комментариев</a></li>
-    </ul>
-  </div>
+#### [1. Фотографии](#photos) {#h-1-фотографии}
+
+- [1.1 Просмотр фотографий](#view)
+- [1.2 Качество изображений](#image-quality)
+
+#### [2. Комментарии](#feedback) {#h-2-комментарии}
+
+- [2.1 Комментарии к фото](#comments)
+- [2.2 Реестр комментариев](#comments-registry)
+
 </div>
-
-----
 
 # Вкладки {.tabset}
 
@@ -110,5 +99,3 @@ dateCreated: 2025-09-19T11:49:12.639Z
 Удалить выбранные в реестре комментарии может администратор. Автор может удалить свой комментарий, выбрав в его карточке статус «Удален».
 
 #
-
-<sub>**[<   INSPECTION. Администратор](/ru/insp/admin)     **|**     [INSPECTION. Приложение Photomaker    >](/ru/insp/app)**</sub>

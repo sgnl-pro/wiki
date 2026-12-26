@@ -8,87 +8,57 @@ editor: markdown
 dateCreated: 2025-06-24T16:53:52.277Z
 ---
 
-<sub>**[<   HUB. Введение](/ru/hub/intro)     **|**     [HUB. Пользователь   >](/ru/hub/user)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/hub/admin/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-  
-----
-  
 > Для управления организацией и её настройками нужны права **Администратора** компании. Регистрация аккаунта и настройки собственного профиля доступны пользователю без этой роли.
 > {.is-warning}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Регистрация пользователей, выдача лицензий и создание компании в HUB</strong> · 10:27</summary>
-<iframe src="https://rutube.ru/play/embed/bc30683a2ead5fb4eecf1e87e80383a4?autoplay=false" title="Регистрация пользователей, выдача лицензий и создание компании в HUB" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Регистрация пользователей, выдача лицензий и создание компании в HUB · 10:27</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/bc30683a2ead5fb4eecf1e87e80383a4/) · [Telegram](https://t.me/signal_docs/188) · [YouTube](https://youtu.be/vHpK0phOz4w) · [VK](https://vk.com/video-223002264_456239031)
 
 </details>
-  
-<!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <!-- 0. Сервисы и ссылки (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#services">0. Сервисы и ссылки</a></h4>
-    <ul class="toc-list">
-      <li><a href="#services-support"><span class="toc-badge">0.1</span> Информационные материалы и поддержка</a></li>
-    </ul>
-  </div>
 
-  <!-- 1. Учетная запись (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#account">1. Учетная запись</a></h4>
-    <ul class="toc-list">
-      <li><a href="#account-registration"><span class="toc-badge">1.1</span> Регистрация аккаунта Администратора</a></li>
-      <li><a href="#account-settings"><span class="toc-badge">1.2</span> Настройки профиля и безопасность</a></li>
-    </ul>
-  </div>
+<div class="signal-toc">
 
-  <!-- 2. Организация (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#company">2. Организация</a></h4>
-    <ul class="toc-list">
-      <li><a href="#users"><span class="toc-badge">2.1</span> Пользователи</a></li>
-      <li><a href="#user-details">Дополнительные сведения о сотруднике</a></li>
-      <li><a href="#projects"><span class="toc-badge">2.2</span> Создание и управление проектами</a></li>
-      <li><a href="#roles"><span class="toc-badge">2.3</span> Создание и назначение ролей</a></li>
-      <li><a href="#log"><span class="toc-badge">2.4</span> Мониторинг действий (Логи)</a></li>
-      <li><a href="#counterparties"><span class="toc-badge">2.5</span> Компании</a></li>
-      <li><a href="#counterparty-inn">Заполнение реквизитов по ИНН</a></li>
-      <li><a href="#counterparties-mchd"><span class="toc-badge">2.5.1</span> Доверенности</a></li>
-      <li><a href="#additional"><span class="toc-badge">2.6</span> Дополнительно</a></li>
-      <li><a href="#company-billing"><span class="toc-badge">2.7</span> Счёт компании</a></li>
-    </ul>
-  </div>
+#### [0. Сервисы и ссылки](#services) {#h-0-сервисы-и-ссылки}
 
-  <!-- 3. Настройки (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#settings">3. Настройки</a></h4>
-    <ul class="toc-list">
-      <li><a href="#s3server"><span class="toc-badge">3.1</span> S3 Сервер хранилища</a></li>
-      <li><a href="#calendar"><span class="toc-badge">3.2</span> Настройка производственного календаря</a></li>
-      <li><a href="#integrations"><span class="toc-badge">3.3</span> Интеграции</a></li>
-      <li><a href="#adsso"><span class="toc-badge">3.4</span> AD и SSO</a></li>
-    </ul>
-  </div>
+- [0.1 Информационные материалы и поддержка](#services-support)
 
-  <!-- 4. Справочники (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#directories">4. Справочники</a></h4>
-    <ul class="toc-list">
-      <li><a href="#directory-accesses"><span class="toc-badge">4.1</span> Доступы</a></li>
-      <li><a href="#directory-attributes"><span class="toc-badge">4.2</span> Атрибуты</a></li>
-      <li><a href="#directory-work-types"><span class="toc-badge">4.3</span> Виды работ</a></li>
-      <li><a href="#directory-materials"><span class="toc-badge">4.4</span> Материалы</a></li>
-      <li><a href="#directory-ntd"><span class="toc-badge">4.5</span> НТД</a></li>
-    </ul>
-  </div>
+#### [1. Учетная запись](#account) {#h-1-учетная-запись}
+
+- [1.1 Регистрация аккаунта Администратора](#account-registration)
+- [1.2 Настройки профиля и безопасность](#account-settings)
+
+#### [2. Организация](#company) {#h-2-организация}
+
+- [2.1 Пользователи](#users)
+- [Дополнительные сведения о сотруднике](#user-details)
+- [2.2 Создание и управление проектами](#projects)
+- [2.3 Создание и назначение ролей](#roles)
+- [2.4 Мониторинг действий (Логи)](#log)
+- [2.5 Компании](#counterparties)
+- [Заполнение реквизитов по ИНН](#counterparty-inn)
+- [2.5.1 Доверенности](#counterparties-mchd)
+- [2.6 Дополнительно](#additional)
+- [2.7 Счёт компании](#company-billing)
+
+#### [3. Настройки](#settings) {#h-3-настройки}
+
+- [3.1 S3 Сервер хранилища](#s3server)
+- [3.2 Настройка производственного календаря](#calendar)
+- [3.3 Интеграции](#integrations)
+- [3.4 AD и SSO](#adsso)
+
+#### [4. Справочники](#directories) {#h-4-справочники}
+
+- [4.1 Доступы](#directory-accesses)
+- [4.2 Атрибуты](#directory-attributes)
+- [4.3 Виды работ](#directory-work-types)
+- [4.4 Материалы](#directory-materials)
+- [4.5 НТД](#directory-ntd)
+
 </div>
-  
-  
-----  
+
   
 # Вкладки {.tabset}
 ## 0. Сервисы и ссылки
@@ -591,4 +561,3 @@ dateCreated: 2025-06-24T16:53:52.277Z
   ![Справочник нормативно-технических документов](/hub/справочники_нтд.png)
 
 #
-<sub>**[<   HUB. Введение](/ru/hub/intro)     **|**     [HUB. Пользователь   >](/ru/hub/user)**</sub>

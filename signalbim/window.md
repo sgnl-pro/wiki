@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T08:52:40.704Z
 ---
 
-<sub><strong><a href="/ru/signalbim">&lt; &nbsp; SIGNAL BIM</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/file-manager">Диспетчер файлов &nbsp; &gt;</a></strong></sub>
-
 ![область.png](/область.png)
 ### Область модели и панели
 
@@ -20,5 +18,3 @@ dateCreated: 2026-11-13T08:52:40.704Z
 5. **Настройки отображения** — оптимизация модели, контуры, фон.
 6. **Быстрые действия** - панель быстрых инструментов
 #
-
-<sub><strong><a href="/ru/signalbim">&lt; &nbsp; SIGNAL BIM</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/file-manager">Диспетчер файлов &nbsp; &gt;</a></strong></sub>

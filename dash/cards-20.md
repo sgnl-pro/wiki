@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-18T13:21:31.877Z
 ---
 
-<sub>**[<   DASHBOARD. Карточки 10. Общие](/ru/dash/cards-10)     **|**     [DASHBOARD. Карточки 30. Сроки    >](/ru/dash/cards-30)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/dash/cards-20/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 Денежные карточки показывают освоение бюджета, расчёты по работам и движение денег по месяцам. Они используются в плановом отчёте проекта.
 
 | Что нужно показать | Карточка |
@@ -392,4 +384,3 @@ DASH читает последние версии подходящих файл�
 {.is-info}
 
 #
-<sub>**[<   DASHBOARD. Карточки 10. Общие](/ru/dash/cards-10)     **|**     [DASHBOARD. Карточки 30. Сроки    >](/ru/dash/cards-30)**</sub>

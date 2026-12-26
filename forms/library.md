@@ -8,49 +8,35 @@ editor: markdown
 dateCreated: 2026-10-21T09:59:55.435Z
 ---
 
-<sub>**[< FORMS. Генерация документов](/forms/generate)  **|**  [DASHBOARD. Введение >](/ru/dash/intro)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/forms/library/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового в библиотеке форм</a></span>
-</summary>
-
-----
-
 В «Перечне форм» собраны поля, связи между формами и ключи для шаблонов DOCX. На остальных вкладках показано, как вести ОЖР, подписать АОСР в DOCS, вызвать представителя строительного контроля и оформить предписание.
 
-<div class="toc-grid">
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#fields">1. Перечень форм</a></h4>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#aosr">2. ОЖР и АОСР</a></h4>
-    <ul class="toc-list">
-      <li><a href="#aosr"><span class="toc-badge">2.1</span> Схема связей</a></li>
-      <li><a href="#administration"><span class="toc-badge">2.2</span> Администрирование</a></li>
-      <li><a href="#data-entry"><span class="toc-badge">2.3</span> Материалы и ОЖР</a></li>
-      <li><a href="#supporting-documents"><span class="toc-badge">2.4</span> Подготовка АОСР</a></li>
-      <li><a href="#approval"><span class="toc-badge">2.5</span> Подписание в DOCS</a></li>
-      <li><a href="#troubleshooting"><span class="toc-badge">2.6</span> Устранение ошибок</a></li>
-    </ul>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#call-log">3. Журнал вызовов</a></h4>
-    <ul class="toc-list">
-      <li><a href="#call-log"><span class="toc-badge">3.1</span> Настройка</a></li>
-      <li><a href="#new-call"><span class="toc-badge">3.2</span> Заявка и бронирование</a></li>
-      <li><a href="#inspection-result"><span class="toc-badge">3.3</span> Результат осмотра</a></li>
-      <li><a href="#reschedule-call"><span class="toc-badge">3.4</span> Перенос и отмена</a></li>
-    </ul>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#construction-orders">4. Предписания СК</a></h4>
-    <ul class="toc-list">
-      <li><a href="#construction-orders"><span class="toc-badge">4.1</span> Настройка</a></li>
-      <li><a href="#order-issues"><span class="toc-badge">4.2</span> Замечания в DOCS</a></li>
-      <li><a href="#order-send"><span class="toc-badge">4.3</span> Выдача предписания</a></li>
-      <li><a href="#order-check"><span class="toc-badge">4.4</span> Проверка устранения</a></li>
-    </ul>
-  </div>
+<div class="signal-toc">
+
+#### [1. Перечень форм](#fields) {#h-1-перечень-форм}
+
+#### [2. ОЖР и АОСР](#aosr) {#h-2-ожр-и-аоср}
+
+- [2.1 Схема связей](#aosr)
+- [2.2 Администрирование](#administration)
+- [2.3 Материалы и ОЖР](#data-entry)
+- [2.4 Подготовка АОСР](#supporting-documents)
+- [2.5 Подписание в DOCS](#approval)
+- [2.6 Устранение ошибок](#troubleshooting)
+
+#### [3. Журнал вызовов](#call-log) {#h-3-журнал-вызовов}
+
+- [3.1 Настройка](#call-log)
+- [3.2 Заявка и бронирование](#new-call)
+- [3.3 Результат осмотра](#inspection-result)
+- [3.4 Перенос и отмена](#reschedule-call)
+
+#### [4. Предписания СК](#construction-orders) {#h-4-предписания-ск}
+
+- [4.1 Настройка](#construction-orders)
+- [4.2 Замечания в DOCS](#order-issues)
+- [4.3 Выдача предписания](#order-send)
+- [4.4 Проверка устранения](#order-check)
+
 </div>
 
 # Вкладки{.tabset}
@@ -3582,5 +3568,3 @@ dateCreated: 2026-10-21T09:59:55.435Z
 <img alt="Подтверждающие файлы и отметка об устранении в форме предписания" src="/снимок_экрана_2026-08-24_121732.png" width="340">
 
 #
-
-<sub>**[< FORMS. Генерация документов](/forms/generate)  **|**  [DASHBOARD. Введение >](/ru/dash/intro)**</sub>

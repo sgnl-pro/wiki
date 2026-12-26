@@ -8,38 +8,23 @@ editor: markdown
 dateCreated: 2025-09-19T13:31:12.321Z
 ---
 
-<sub>**[<   DASHBOARD. Карточки 90. Другие](/ru/dash/cards-90)     **|**     [INSPECTION. Администратор    >](/ru/insp/admin)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/insp/photo360/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 **[SIGNAL INSPECTION](https://pb.sgnl.pro/)** — это сервис для удаленного контроля строительства. С помощью фото 360, привязанных к точкам объекта можно сравнивать прогресс на еженедельной или ежедневной основе.
 {.is-info}
 
-<!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#roles-interfaces">1. Роли и интерфейсы</a></h4>
-    <ul class="toc-list">
-      <li><a href="#roles"><span class="toc-badge">1.1</span> Кто и где работает</a></li>
-      <li><a href="#interfaces"><span class="toc-badge">1.2</span> Доступ к интерфейсам</a></li>
-    </ul>
-  </div>
+<div class="signal-toc">
 
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#project">2. Устройство проекта</a></h4>
-    <ul class="toc-list">
-      <li><a href="#structure"><span class="toc-badge">2.1</span> Структура проекта</a></li>
-      <li><a href="#point-statuses"><span class="toc-badge">2.2</span> Статусы точек</a></li>
-      <li><a href="#status-example"><span class="toc-badge">2.3</span> Пример работы со статусами</a></li>
-    </ul>
-  </div>
+#### [1. Роли и интерфейсы](#roles-interfaces) {#h-1-роли-и-интерфейсы}
+
+- [1.1 Кто и где работает](#roles)
+- [1.2 Доступ к интерфейсам](#interfaces)
+
+#### [2. Устройство проекта](#project) {#h-2-устройство-проекта}
+
+- [2.1 Структура проекта](#structure)
+- [2.2 Статусы точек](#point-statuses)
+- [2.3 Пример работы со статусами](#status-example)
+
 </div>
-
-----
 
 # Вкладки {.tabset}
 
@@ -93,5 +78,3 @@ dateCreated: 2025-09-19T13:31:12.321Z
 Рекомендуется в настройках проекта выставить автоматический сброс статуса точек с «Выполнено» обратно на «Требуется» перед следующим приходом фотомейкера. Тогда после синхронизации фотомейкер снова получит точки, которые требуется пройти. Статус «Нет доступа» по расписанию не сбрасывается: его сбрасывает кнопка «Сбросить сейчас», новая фотография на точке при включённой настройке изменения статуса или ручная смена статуса.
 
 #
-
-<sub>**[<   DASHBOARD. Карточки 90. Другие](/ru/dash/cards-90)     **|**     [INSPECTION. Администратор    >](/ru/insp/admin)**</sub>

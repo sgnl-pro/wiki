@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-12T13:40:06.575Z
 ---
 
-<sub>**[<   DASHBOARD. Все карточки](/ru/dash/cards)     **|**     [DASHBOARD. Карточки 20. Деньги    >](/ru/dash/cards-20)**</sub>
- 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/dash/cards-10/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 Карточки этой группы помогают представить общую информацию о проекте: фотографии, характеристики, риски, видеотрансляции и динамику показателей. Выберите карточку по тому, что нужно показать читателю.
 
 | Если нужно | Подходящие карточки |
@@ -564,6 +556,3 @@ dateCreated: 2025-09-12T13:40:06.575Z
 | Превью и раскрытая таблица различаются | Когда обновлялось превью и какая версия XLSX загружена в DOCS |
 
 #
-<sub>**[<   DASHBOARD. Все карточки](/ru/dash/cards)     **|**     [DASHBOARD. Карточки 20. Деньги    >](/ru/dash/cards-20)**</sub>
-
-

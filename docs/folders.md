@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-09T09:17:01.781Z
 ---
 
-<sub>**[<   DOCS. Настройки проекта](/ru/docs/settings)     **|**     [DOCS. Работа в файлах   >](/ru/docs/viewers)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/docs/folders/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-----
-  
 > См. также:
 > • **[DOCS. Работа в файлах](/docs/viewers)**
 > • **[DOCS. Публикация файлов](/docs/sharedSettings)**
@@ -24,59 +16,40 @@ dateCreated: 2025-09-09T09:17:01.781Z
   
   
 ----
-<!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <!-- 1. Добавление файлов (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#addingFiles">1. Добавление файлов</a></h4>
-    <ul class="toc-list">
-      <li><a href="#uploadings"><span class="toc-badge">1.1</span> Загрузка файлов</a></li>
-      <li><a href="#statuses"><span class="toc-badge">1.2</span> Статусы файлов</a></li>
-      <li><a href="#versions"><span class="toc-badge">1.3</span> Версионность файлов</a></li>
-      <li><a href="#weblinks"><span class="toc-badge">1.4</span> Добавление ссылок</a></li>
-      <li><a href="#bulk-actions"><span class="toc-badge">1.5</span> Действия с несколькими файлами</a></li>
-    </ul>
-  </div>
 
-  <!-- 2. Подписание документов (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#signing">2. Подписание документов</a></h4>
-    <ul class="toc-list">
-      <li><a href="#crypto_pro"><span class="toc-badge">2.1</span> Подписание ЭЦП</a></li>
-      <li><a href="#faximile"><span class="toc-badge">2.2</span> Ручное подписание (факсимиле)</a></li>
-    </ul>
-  </div>
+<div class="signal-toc">
 
-  <!-- 3. Фильтрация (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#filters">3. Фильтрация</a></h4>
-    <ul class="toc-list">
-      <li><a href="#filters"><span class="toc-badge">3.1</span> Сортировка, быстрые фильтры и поиск</a></li>
-    </ul>
-  </div>
+#### [1. Добавление файлов](#addingFiles) {#h-1-добавление-файлов}
 
-  <!-- 4. Экспорт данных о файлах (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#export">4. Экспорт данных о файлах</a></h4>
-    <ul class="toc-list">
-      <li><a href="#export"><span class="toc-badge">4.1</span> Выгрузка реестра файлов</a></li>
-    </ul>
-  </div>
+- [1.1 Загрузка файлов](#uploadings)
+- [1.2 Статусы файлов](#statuses)
+- [1.3 Версионность файлов](#versions)
+- [1.4 Добавление ссылок](#weblinks)
+- [1.5 Действия с несколькими файлами](#bulk-actions)
 
-  <!-- 5. Администрирование (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#admin">5. Администрирование (Админ)</a></h4>
-    <ul class="toc-list">
-      <li><a href="#structure_tree"><span class="toc-badge">5.1</span> Создание структуры дерева</a></li>
-      <li><a href="#naming-masks"><span class="toc-badge">5.2</span> Маски именования файлов</a></li>
-      <li><a href="#access_folders"><span class="toc-badge">5.3</span> Настройка прав доступа</a></li>
-      <li><a href="#subscribe"><span class="toc-badge">5.4</span> Подписка на папки</a></li>
-      <li><a href="#trashbin"><span class="toc-badge">5.5</span> Корзина удаленных файлов</a></li>
-    </ul>
-  </div>
-</div>  
-  
-----
+#### [2. Подписание документов](#signing) {#h-2-подписание-документов}
+
+- [2.1 Подписание ЭЦП](#crypto_pro)
+- [2.2 Ручное подписание (факсимиле)](#faximile)
+
+#### [3. Фильтрация](#filters) {#h-3-фильтрация}
+
+- [3.1 Сортировка, быстрые фильтры и поиск](#filters)
+
+#### [4. Экспорт данных о файлах](#export) {#h-4-экспорт-данных-о-файлах}
+
+- [4.1 Выгрузка реестра файлов](#export)
+
+#### [5. Администрирование (Админ)](#admin) {#h-5-администрирование-админ}
+
+- [5.1 Создание структуры дерева](#structure_tree)
+- [5.2 Маски именования файлов](#naming-masks)
+- [5.3 Настройка прав доступа](#access_folders)
+- [5.4 Подписка на папки](#subscribe)
+- [5.5 Корзина удаленных файлов](#trashbin)
+
+</div>
+
   
   
 # Вкладки {.tabset}
@@ -262,9 +235,8 @@ dateCreated: 2025-09-09T09:17:01.781Z
 ## 3. Фильтрация
 ###### 3. Фильтрация {#filters}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Фильтры, поля и атрибуты</strong> · 12:34</summary>
-<iframe src="https://rutube.ru/play/embed/711c787788f1e03131a05563ba28599c?autoplay=false" title="Фильтры, поля и атрибуты" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Фильтры, поля и атрибуты · 12:34</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/711c787788f1e03131a05563ba28599c/) · [Telegram](https://t.me/signal_docs/259) · [YouTube](https://youtu.be/FnXnPphpW18) · [VK](https://vkvideo.ru/video-223002264_456239058)
 
@@ -318,9 +290,8 @@ dateCreated: 2025-09-09T09:17:01.781Z
 > Описанные здесь функции доступны только **Администратору проекта**
 > {.is-warning}  
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Вход в проект и права доступа к папкам</strong> · 11:31</summary>
-<iframe src="https://rutube.ru/play/embed/e03d00bc13f1ec5f9a5349f4e0cf0c23?autoplay=false" title="Вход в проект и права доступа к папкам" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Вход в проект и права доступа к папкам · 11:31</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) · [Telegram](https://t.me/signal_docs/255) · [YouTube](https://youtu.be/m3YP_LYgpcM) · [VK](https://vkvideo.ru/video-223002264_456239057)
 
@@ -385,9 +356,8 @@ dateCreated: 2025-09-09T09:17:01.781Z
 #### 5.3. Настройка прав доступа к папкам
 ###### 5.3. Настройка прав доступа к папкам {#access_folders}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Создание проекта, добавление пользователей, права на папки и работа с файлами</strong> · 12:08</summary>
-<iframe src="https://rutube.ru/play/embed/328b9099b6b7bea60e0235993cab47ab?autoplay=false" title="Создание проекта, добавление пользователей, права на папки и работа с файлами" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Создание проекта, добавление пользователей, права на папки и работа с файлами · 12:08</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/328b9099b6b7bea60e0235993cab47ab/) · [Telegram](https://t.me/signal_docs/194) · [YouTube](https://youtu.be/QwunTC_lYDo) · [VK](https://vk.com/wall-223002264_13)
 
@@ -443,4 +413,3 @@ dateCreated: 2025-09-09T09:17:01.781Z
 3\. Для выхода из корзины снова нажмите “КОРЗИНА”
 
 #
-<sub>**[<   DOCS. Настройки проекта](/ru/docs/settings)     **|**     [DOCS. Работа в файлах   >](/ru/docs/viewers)**</sub>

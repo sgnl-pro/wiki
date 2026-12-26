@@ -8,9 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T11:57:03.438Z
 ---
 
-<sub>**[<   TOOLS FOR NAVIS. Раскраска](/ru/tools/navis/coloring)     **|**     [TOOLS FOR NAVIS. Утилиты   >](/ru/tools/navis/attachments)**</sub>
-
----
 >Набор инструментов для работы с атрибутивной информацией модели. Копируйте свойства во вкладку SIGNAL, очищайте значения и синхронизируйте их с Revit.
 {.is-info}
 
@@ -80,4 +77,3 @@ dateCreated: 2025-09-21T11:57:03.438Z
 
 ![image-1683289905105.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdZpnoNRIzJc1aMt6ACEobZoRGg5bdR3RGMRKI6-TSG3WkCIzK7iMOAHTiaXxDgnj64jfrYcljtZexOWFnRxEKmrCO_c2V6TSH13UZYPEixsiItfqqVWxYOWgH4Oop3Y3-vR0BjUElmvbLm-sCE?key=Hmk684qvnczX_w97ZRPBTg)  
   #
-<sub>**[<   TOOLS FOR NAVIS. Раскраска](/ru/tools/navis/coloring)     **|**     [TOOLS FOR NAVIS. Утилиты   >](/ru/tools/navis/attachments)**</sub>

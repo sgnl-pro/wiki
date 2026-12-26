@@ -8,10 +8,6 @@ editor: markdown
 dateCreated: 2025-11-28T23:57:26.362Z
 ---
 
-<sub>**[<   DASHBOARD. Настройки проекта](/ru/dash/settings)     **|**     [DASHBOARD. Карточки 10. Общие    >](/ru/dash/cards-10)**</sub>
-
----
-
 <details>
 
 <summary><h3>Карточки 10. Общие</h3></summary>
@@ -109,4 +105,3 @@ dateCreated: 2025-11-28T23:57:26.362Z
 </details>
 
 #
-<sub>**[<   DASHBOARD. Настройки проекта](/ru/dash/settings)     **|**     [DASHBOARD. Карточки 10. Общие    >](/ru/dash/cards-10)**</sub>

@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T08:57:03.354Z
 ---
 
-<sub><strong><a href="/ru/signalbim/window">&lt; &nbsp; Окно приложения</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/structure">Структура &nbsp; &gt;</a></strong></sub>
-
 ## Диспетчер файлов
 ![](/снимок_экрана_2026-11-13_150003.png =700x)
 
@@ -36,5 +34,3 @@ dateCreated: 2026-11-13T08:57:03.354Z
 Если модели расположены неверно относительно друг друга, проверьте выбранный режим.
 
 #
-
-<sub><strong><a href="/ru/signalbim/window">&lt; &nbsp; Окно приложения</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/structure">Структура &nbsp; &gt;</a></strong></sub>

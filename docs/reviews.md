@@ -8,73 +8,46 @@ editor: markdown
 dateCreated: 2025-09-09T12:22:52.543Z
 ---
 
-<sub>**[<   DOCS. Замечания](/ru/docs/issues)     **|**     [DOCS. Передача   >](/ru/docs/documentsTransfers)**</sub>
- 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/docs/reviews/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
- 
-----
-<div class="toc-grid">
-  <!-- 1. Основные понятия (Синий) -->
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#main_info">1. Основные понятия</a></h4>
-  </div>
+<div class="signal-toc">
 
-  <!-- 2. Реестр согласований (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#register_reviews">2. Реестр согласований</a></h4>
-    <ul class="toc-list">
-      <li><a href="#columns_reviews"><span class="toc-badge">2.1</span> Колонки реестра</a></li>
-      <li><a href="#calendar_reviews"><span class="toc-badge">2.2</span> Календарь согласований</a></li>
-      <li><a href="#actions_reviews"><span class="toc-badge">2.3</span> Действия с реестром</a></li>
-    </ul>
-  </div>
+#### [1. Основные понятия](#main_info) {#h-1-основные-понятия}
 
-  <!-- 3. Карточка комплекта (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#set_card">3. Карточка комплекта</a></h4>
-    <ul class="toc-list">
-      <li><a href="#iterations"><span class="toc-badge">3.1</span> Итерации согласования</a></li>
-      <li><a href="#action_buttons"><span class="toc-badge">3.2</span> Кнопки действий</a></li>
-      <li><a href="#set_files"><span class="toc-badge">3.3</span> Файлы комплекта</a></li>
-      <li><a href="#reviews_issues"><span class="toc-badge">3.4</span> Связанные замечания</a></li>
-    </ul>
-  </div>
+#### [2. Реестр согласований](#register_reviews) {#h-2-реестр-согласований}
 
-  <!-- 4. Процесс согласования (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#process_reviews">4. Процесс согласования</a></h4>
-    <ul class="toc-list">
-      <li><a href="#start_reviews"><span class="toc-badge">4.1</span> Создание и запуск итерации</a></li>
-      <li><a href="#main_stages"><span class="toc-badge">4.2</span> Основные этапы проверки</a></li>
-      <li><a href="#expert-stages">Экспертные этапы</a></li>
-      <li><a href="#final_stamps_qr"><span class="toc-badge">4.3</span> Финальный этап, штамп и QR</a></li>
-      <li><a href="#signing"><span class="toc-badge">4.4</span> Этапы подписания ЭЦП</a></li>
-      <li><a href="#cancellation"><span class="toc-badge">4.5</span> Аннулирование, перезапуск, отмена</a></li>
-    </ul>
-  </div>
+- [2.1 Колонки реестра](#columns_reviews)
+- [2.2 Календарь согласований](#calendar_reviews)
+- [2.3 Действия с реестром](#actions_reviews)
 
-  <!-- 5. Настройки типов согласований (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#types_setting">5. Настройки типов (Админ)</a></h4>
-    <ul class="toc-list">
-      <li><a href="#types"><span class="toc-badge">5.1</span> Управление типами</a></li>
-      <li><a href="#access_user"><span class="toc-badge">5.2</span> Права доступа</a></li>
-      <li><a href="#main_settings"><span class="toc-badge">5.3</span> Общие настройки</a></li>
-      <li><a href="#stages_reviews"><span class="toc-badge">5.4</span> Маршруты и этапы</a></li>
-      <li><a href="#statuses_reviews"><span class="toc-badge">5.5</span> Статусы</a></li>
-      <li><a href="#stamps"><span class="toc-badge">5.6</span> Штампование и QR</a></li>
-      <li><a href="#signing-settings"><span class="toc-badge">5.7</span> Подписания</a></li>
-      <li><a href="#copying"><span class="toc-badge">5.8</span> Копирование или перемещение</a></li>
-      <li><a href="#alerts"><span class="toc-badge">5.9</span> Оповещения</a></li>
-    </ul>
-  </div>
+#### [3. Карточка комплекта](#set_card) {#h-3-карточка-комплекта}
+
+- [3.1 Итерации согласования](#iterations)
+- [3.2 Кнопки действий](#action_buttons)
+- [3.3 Файлы комплекта](#set_files)
+- [3.4 Связанные замечания](#reviews_issues)
+
+#### [4. Процесс согласования](#process_reviews) {#h-4-процесс-согласования}
+
+- [4.1 Создание и запуск итерации](#start_reviews)
+- [4.2 Основные этапы проверки](#main_stages)
+- [Экспертные этапы](#expert-stages)
+- [4.3 Финальный этап, штамп и QR](#final_stamps_qr)
+- [4.4 Этапы подписания ЭЦП](#signing)
+- [4.5 Аннулирование, перезапуск, отмена](#cancellation)
+
+#### [5. Настройки типов (Админ)](#types_setting) {#h-5-настройки-типов-админ}
+
+- [5.1 Управление типами](#types)
+- [5.2 Права доступа](#access_user)
+- [5.3 Общие настройки](#main_settings)
+- [5.4 Маршруты и этапы](#stages_reviews)
+- [5.5 Статусы](#statuses_reviews)
+- [5.6 Штампование и QR](#stamps)
+- [5.7 Подписания](#signing-settings)
+- [5.8 Копирование или перемещение](#copying)
+- [5.9 Оповещения](#alerts)
+
 </div>
-  
-  
-  
-----
+
   
 **Согласования** — инструмент для сборки, проверки и подписания комплектов проектной документации.
 
@@ -617,9 +590,8 @@ dateCreated: 2025-09-09T12:22:52.543Z
 > Описанные здесь функции доступны только **Администратору проекта**
 > {.is-warning}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Настройка маршрутов согласования</strong> · 9:42</summary>
-<iframe src="https://rutube.ru/play/embed/2a701de2947896e9640b16a4b3ee289b?autoplay=false" title="Настройка маршрутов согласования" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Настройка маршрутов согласования · 9:42</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/2a701de2947896e9640b16a4b3ee289b/) · [Telegram](https://t.me/signal_docs/223) · [YouTube](https://youtu.be/sJSfiUyzFkM) · [VK](https://vk.com/video-223002264_456239043)
 
@@ -816,4 +788,3 @@ dateCreated: 2025-09-09T12:22:52.543Z
 
   
 #
-<sub>**[<   DOCS. Замечания](/ru/docs/issues)     **|**     [DOCS. Передача   >](/ru/docs/documentsTransfers)**</sub>

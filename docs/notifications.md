@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-09T15:51:54.255Z
 ---
 
-<sub>**[<   DOCS. Публикация файлов](/ru/docs/sharedSettings)     **|**     [DOCS. ИИ-ассистент   >](/ru/docs/ai)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/docs/notifications/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-----
-
 В SIGNAL настройки уведомлений разделены между HUB и DOCS:
 
 - в [профиле HUB](/hub/user#notifications) вы выбираете события, каналы доставки и способ объединения уведомлений;
@@ -24,29 +16,21 @@ dateCreated: 2025-09-09T15:51:54.255Z
 > Чтобы получать уведомления об изменениях в папке, включите событие **«Уведомлять о событиях в папках»** в профиле HUB, разрешите уведомления для текущего проекта в DOCS и подпишитесь на папку. Если хотя бы одна из этих настроек выключена, уведомления по подписке не придут.
 {.is-info}
 
-<!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#project-settings">1. Настройки текущего проекта</a></h4>
-    <ul class="toc-list">
-      Включите уведомления о событиях в папках и проверьте подписки
-    </ul>
-  </div>
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#personal-subscriptions">2. Личные подписки</a></h4>
-    <ul class="toc-list">
-      Подпишитесь на обновления нужных папок
-    </ul>
-  </div>
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#role-subscriptions">3. Подписки ролей</a></h4>
-    <ul class="toc-list">
-      Настройте получение уведомлений участниками роли
-    </ul>
-  </div>
-</div>
+<div class="signal-toc">
 
-----
+#### [1. Настройки текущего проекта](#project-settings) {#h-1-настройки-текущего-проекта}
+
+Включите уведомления о событиях в папках и проверьте подписки
+
+#### [2. Личные подписки](#personal-subscriptions) {#h-2-личные-подписки}
+
+Подпишитесь на обновления нужных папок
+
+#### [3. Подписки ролей](#role-subscriptions) {#h-3-подписки-ролей}
+
+Настройте получение уведомлений участниками роли
+
+</div>
 
 # Вкладки{.tabset}  
 ## 1. Настройки текущего проекта
@@ -94,4 +78,3 @@ dateCreated: 2025-09-09T15:51:54.255Z
 Участники выбранных ролей, у которых есть право на чтение папки, увидят такие подписки в разделе **«По ролям»** на вкладке **«Настройки» → «Уведомления»**. Удалить подписку роли можно через команду **«Настроить подписки»** в контекстном меню папки.
 
 #
-<sub>**[<   DOCS. Публикация файлов](/ru/docs/sharedSettings)     **|**     [DOCS. ИИ-ассистент   >](/ru/docs/ai)**</sub>

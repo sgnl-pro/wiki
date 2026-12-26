@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-09T08:02:36.643Z
 ---
 
-<sub>**[<   DOCS. Введение](/ru/docs/intro)     **|**     [DOCS. Документы   >](/ru/docs/folders)**</sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/docs/settings/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-  
----
- 
 > Описанные здесь функции доступны только **Администратору организации**
 > {.is-warning}
 
@@ -29,71 +21,47 @@ dateCreated: 2025-09-09T08:02:36.643Z
 > • **[HUB. Пользователь → Профиль → Уведомления](/ru/hub/user#notifications)**
 > • **[DOCS. Дополнительно → Установка MinIO на Linux / Windows](/ru/docs/more)**
 {.is-info}
-  
-  <!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <!-- 1. Атрибуты (Зеленый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#project-attributes">1. Атрибуты</a></h4>
-    <ul class="toc-list">
-      Дополнительные пользовательские поля для папок, файлов и замечаний
-    </ul>
-  </div>
 
-  <!-- 2. Сервисы (Зеленый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#services">2. Сервисы</a></h4>
-    <ul class="toc-list">
-      <li><a href="#sign_pdf"><span class="toc-badge">2.1</span> Подписание PDF документов</a></li>
-      <li><a href="#color_issue"><span class="toc-badge">2.2</span> Цвет пометок</a></li>
-      <li><a href="#bim_viewer"><span class="toc-badge">2.3</span> BIM-вьювер</a></li>
-      <li><a href="#tangl_client"><span class="toc-badge">2.4</span> Клиент Tangl</a></li>
-      <li><a href="#simple_view"><span class="toc-badge">2.5</span> Простой просмотр</a></li>
-    </ul>
-  </div>
+<div class="signal-toc">
 
-  <!-- 3. Функциональность (Зеленый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#functions">3. Функциональность</a></h4>
-    <ul class="toc-list">
-      Регулирование публичных ссылок
-    </ul>
-  </div>
+#### [1. Атрибуты](#project-attributes) {#h-1-атрибуты}
 
-  <!-- 4. Доверенности (Зеленый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#powerOfAttorney">4. Доверенности</a></h4>
-    <ul class="toc-list">
-     Добавление и прикрепление (XML) МЧД
-    </ul>
-  </div>
+Дополнительные пользовательские поля для папок, файлов и замечаний
 
-  <!-- 5. XML документы (Зеленый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#xml">5. XML документы</a></h4>
-    <ul class="toc-list">
-      Редактирование и создание XML-схем
-   </ul>
-  </div>
-   <!-- 6. Маски (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#masks">6. Маски (Документы)</a></h4>
-    <ul class="toc-list">
-      Правила именования файлов и расширений
-    </ul>
-  </div>
-</div>  
-  
-----
+#### [2. Сервисы](#services) {#h-2-сервисы}
+
+- [2.1 Подписание PDF документов](#sign_pdf)
+- [2.2 Цвет пометок](#color_issue)
+- [2.3 BIM-вьювер](#bim_viewer)
+- [2.4 Клиент Tangl](#tangl_client)
+- [2.5 Простой просмотр](#simple_view)
+
+#### [3. Функциональность](#functions) {#h-3-функциональность}
+
+Регулирование публичных ссылок
+
+#### [4. Доверенности](#powerOfAttorney) {#h-4-доверенности}
+
+Добавление и прикрепление (XML) МЧД
+
+#### [5. XML документы](#xml) {#h-5-xml-документы}
+
+Редактирование и создание XML-схем
+
+#### [6. Маски (Документы)](#masks) {#h-6-маски-документы}
+
+Правила именования файлов и расширений
+
+</div>
+
 >Чтобы зайти в **Настройки проекта** в интерфейсе SIGNAL DOCS, нажмите на свой **профиль** в правом верхнем углу → **Настройки.** Изменения сохраняются сразу. Все внесённые изменения влияют только на текущий проект (отображается в левом верхнем углу).{.is-info}
 
 # Вкладки{.tabset}
 ## 1. Атрибуты
 ###### 1. Атрибуты {#project-attributes}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Настройка типов замечаний и атрибутов</strong> · 12:02</summary>
-<iframe src="https://rutube.ru/play/embed/ff98be6edbe568e45ddec40a0ebce695?autoplay=false" title="Настройка типов замечаний и атрибутов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Настройка типов замечаний и атрибутов · 12:02</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/ff98be6edbe568e45ddec40a0ebce695/) · [Telegram](https://t.me/signal_docs/198) · [YouTube](https://youtu.be/0ki2I6Tl2KE) · [VK](https://vk.com/wall-223002264_14)
 
@@ -141,9 +109,8 @@ dateCreated: 2025-09-09T08:02:36.643Z
   
 ## 2. Сервисы
 ###### 2. Сервисы {#services}
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Сервисы, уведомления, доверенности и шаблоны проектов</strong> · 8:18</summary>
-<iframe src="https://rutube.ru/play/embed/da44a5f3ead58f1d37c4e7bba841833b?autoplay=false" title="Сервисы, уведомления, доверенности и шаблоны проектов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Сервисы, уведомления, доверенности и шаблоны проектов · 8:18</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/da44a5f3ead58f1d37c4e7bba841833b/) · [Telegram](https://t.me/signal_docs/231) · [YouTube](https://youtu.be/sisd758B0tM) · [VK](https://vk.com/video-223002264_456239046)
 
@@ -333,9 +300,8 @@ dateCreated: 2025-09-09T08:02:36.643Z
       
 ## 4. Доверенности
 ###### 4. Доверенности {#powerOfAttorney}  
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Сервисы, уведомления, доверенности и шаблоны проектов</strong> · 8:18</summary>
-<iframe src="https://rutube.ru/play/embed/da44a5f3ead58f1d37c4e7bba841833b?autoplay=false" title="Сервисы, уведомления, доверенности и шаблоны проектов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Сервисы, уведомления, доверенности и шаблоны проектов · 8:18</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/da44a5f3ead58f1d37c4e7bba841833b/) · [Telegram](https://t.me/signal_docs/231) · [YouTube](https://youtu.be/sisd758B0tM) · [VK](https://vk.com/video-223002264_456239046)
 
@@ -446,4 +412,3 @@ DOCS ищет среди доверенностей, загруженных в �
 Порядок загрузки и действия с файлами описаны в статье [«Документы»](/docs/folders#uploadings).
 
 #
-<sub>**[<   DOCS. Введение](/ru/docs/intro)     **|**     [DOCS. Документы   >](/ru/docs/folders)**</sub>

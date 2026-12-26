@@ -8,9 +8,6 @@ editor: markdown
 dateCreated: 2025-10-02T12:39:27.694Z
 ---
 
-<sub>**[<   SIGNAL. Частые вопросы](/ru/general/faq)     **|**     [SIGNAL. Что нового   >](/ru/general/updates)**</sub>
-
-----
 # Возможные ошибки при работе с SIGNAL DOCS
 # Вкладки{.tabset}
 ## Самостоятельная диагностика
@@ -57,6 +54,3 @@ dateCreated: 2025-10-02T12:39:27.694Z
   Открытие файла .doc .xls| Файл не найден| Форматы .doc .xls не поддерживаются в DOCS, переведите их в более современные форматы .docx .xlsx|\
   Открытие документов| Network Error| Проверьте VPN/Прокси на вашей сети и отключите их <br> Обновите браузер <br> Перезагрузите компьютер|
   Открытие документов| Failed to load PDF file <br> ERR_UPLOAD_FILE_CHANGED| 1. Попробуйте открыть файл в режиме "Инкогнито" <br> 2. Проверьте журнал угроз вашего антивируса Kaspersky <br> **[Как добавить DOCS в список разрешенных сайтов](https://support.kaspersky.com/help/Kaspersky/Mac23/ru-RU/166599.htm)**
-
-
-<sub>**[<   SIGNAL. Частые вопросы](/ru/general/faq)     **|**     [SIGNAL. Что нового   >](/ru/general/updates)**</sub>

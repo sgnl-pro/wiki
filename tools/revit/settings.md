@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T13:04:35.671Z
 ---
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/revit/settings/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-<sub>**[<   TOOLS FOR NAVIS. Утилиты ](/ru/tools/navis/attachments)     **|**     [TOOLS FOR REVIT. Панель   >](/ru/tools/revit/panel)**</sub>
-
----
-
 Настройки плагина SIGNAL TOOLS for Revit находятся на панели Настройки ➤ Настройки
 
 ![image-1683718160995.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcNBmrRNSKKqTbGUs6wlHhT9uywpMU9IeUjH8vHb32vtBLl3RwrvJP5pkMx09daNzbwOihpITg-v4a3Ur1eH9CGb1ke3VdU4w4bADXhFnV_12wIkVKUqsfJ85HO0IXNgjNFslHO-T3lvZcoggJtgA?key=_8pwR1JvEne1qpW3eVJzug)
@@ -113,4 +105,3 @@ dateCreated: 2025-09-21T13:04:35.671Z
 -   Добавьте названия параметров, которые должны копироваться при фиксации элементов
   
 #
-<sub>**[<   TOOLS FOR NAVIS. Утилиты ](/ru/tools/navis/attachments)     **|**     [TOOLS FOR REVIT. Панель   >](/ru/tools/revit/panel)**</sub>

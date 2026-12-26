@@ -8,13 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T12:21:15.211Z
 ---
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/navis/issues/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-<sub>**[<   TOOLS FOR NAVIS. Согласование](/ru/tools/navis/approval)     **|**     [TOOLS FOR NAVIS. Расчет   >](/ru/tools/navis/calculation)**</sub>
-
----
 > Группа инструметов отвечающая за прикрепление замечаний к элементам информационной модели. Инженеры могут выставлять замечания как в самом TOOLS, так и в браузере, используя функционал модуля DOCS
 {.is-info}
   
@@ -173,4 +166,3 @@ dateCreated: 2025-09-21T12:21:15.211Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc9vNcQiE-yzQfZ4lxzYhp1CGcgrdNpKuFZYaFnKBQ3Yf0inmw_5pjG5HTjjiP1KV30Mj_MfcaJq6y_2ENnAKTLp_CCiKfITFCTjJRZj9pbyoiORTz9brsKjFoxHTDyZMqj1pE0?key=IbnQ9QC0ZrgOH91pJKt7uA)
 
 #
-<sub>**[<   TOOLS FOR NAVIS. Согласование](/ru/tools/navis/approval)     **|**     [TOOLS FOR NAVIS. Расчет   >](/ru/tools/navis/calculation)**</sub>

@@ -8,61 +8,38 @@ editor: markdown
 dateCreated: 2025-10-16T13:16:45.534Z
 ---
 
-<sub>**[<   DOCS. Документы](/ru/docs/folders)     **|**     [DOCS. Замечания   >](/ru/docs/issues)** </sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/docs/viewers/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
+<div class="signal-toc">
 
-----
-  
-<div class="toc-grid">
-  <!-- 1. Офисные документы -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#viewer-office">1. Офисные документы</a></h4>
-    <ul class="toc-list">
-      <li><a href="#office"><span class="toc-badge">1.1</span> Работа с DOCX, XLSX, PPTX</a></li>
-      <li><a href="#mpp"><span class="toc-badge">1.2</span> Создание графиков MPP</a></li>
-    </ul>
-  </div>
+#### [1. Офисные документы](#viewer-office) {#h-1-офисные-документы}
 
-  <!-- 2. CAD -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#viewer-cad">2. CAD</a></h4>
-    <ul class="toc-list">
-      <li><a href="#bim"><span class="toc-badge">2.1</span> Просмотр BIM-моделей</a></li>
-      <li><a href="#signal-navigation">Управление SIGNAL Viewer</a></li>
-      <li><a href="#signal-properties">Поиск свойств элемента</a></li>
-      <li><a href="#signal-conversion-errors">Ошибки обработки модели</a></li>
-      <li><a href="#assemblies"><span class="toc-badge">2.2</span> Сборки BIM-моделей</a></li>
-      <li><a href="#modelCompare"><span class="toc-badge">2.3</span> Сравнение BIM-моделей</a></li>
-      <li><a href="#potree_viewer"><span class="toc-badge">2.4</span> Просмотр облаков точек</a></li>
-      <li><a href="#dwg_viewer"><span class="toc-badge">2.5</span> Просмотр DWG</a></li>
-      <li><a href="#dwg_compare"><span class="toc-badge">2.6</span> Сравнение DWG</a></li>
-    </ul>
-  </div>
+- [1.1 Работа с DOCX, XLSX, PPTX](#office)
+- [1.2 Создание графиков MPP](#mpp)
 
-  <!-- 3. PDF -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#viewer-pdf">3. PDF</a></h4>
-    <ul class="toc-list">
-      <li><a href="#pdf"><span class="toc-badge">3.1</span> Просмотр PDF</a></li>
-      <li><a href="#drawingCompare"><span class="toc-badge">3.2</span> Сравнение PDF</a></li>
-    </ul>
-  </div>
+#### [2. CAD](#viewer-cad) {#h-2-cad}
 
-  <!-- 4. Прочее -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#viewer-other">4. Прочее</a></h4>
-    <ul class="toc-list">
-      <li><a href="#xml"><span class="toc-badge">4.1</span> Создание документов XML</a></li>
-      <li><a href="#markdown"><span class="toc-badge">4.2</span> Создание интерактивных справок</a></li>
-      <li><a href="#html-preview"><span class="toc-badge">4.3</span> Предпросмотр HTML</a></li>
-    </ul>
-  </div>
+- [2.1 Просмотр BIM-моделей](#bim)
+- [Управление SIGNAL Viewer](#signal-navigation)
+- [Поиск свойств элемента](#signal-properties)
+- [Ошибки обработки модели](#signal-conversion-errors)
+- [2.2 Сборки BIM-моделей](#assemblies)
+- [2.3 Сравнение BIM-моделей](#modelCompare)
+- [2.4 Просмотр облаков точек](#potree_viewer)
+- [2.5 Просмотр DWG](#dwg_viewer)
+- [2.6 Сравнение DWG](#dwg_compare)
+
+#### [3. PDF](#viewer-pdf) {#h-3-pdf}
+
+- [3.1 Просмотр PDF](#pdf)
+- [3.2 Сравнение PDF](#drawingCompare)
+
+#### [4. Прочее](#viewer-other) {#h-4-прочее}
+
+- [4.1 Создание документов XML](#xml)
+- [4.2 Создание интерактивных справок](#markdown)
+- [4.3 Предпросмотр HTML](#html-preview)
+
 </div>
-  
-----
+
   
 # Вкладки {.tabset}
 
@@ -142,9 +119,8 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 #### 2.1. Просмотр BIM-моделей
 ##### 2.1. Просмотр BIM-моделей {#bim}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сборка BIM-моделей</strong> · 13:30</summary>
-<iframe src="https://rutube.ru/play/embed/f39934525e1ec6c4ac2b8e79101c6c75?autoplay=false" title="Просмотр и сборка BIM-моделей" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Просмотр и сборка BIM-моделей · 13:30</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
 
@@ -259,9 +235,8 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 #### 2.2. Сборки BIM-моделей
 ##### 2.2. Сборки BIM-моделей {#assemblies}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сборка BIM-моделей</strong> · 13:30</summary>
-<iframe src="https://rutube.ru/play/embed/f39934525e1ec6c4ac2b8e79101c6c75?autoplay=false" title="Просмотр и сборка BIM-моделей" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Просмотр и сборка BIM-моделей · 13:30</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
 
@@ -302,9 +277,8 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 #### 2.3. Сравнение BIM-моделей
 ##### 2.3. Сравнение BIM-моделей {#modelCompare}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сборка BIM-моделей</strong> · 13:30</summary>
-<iframe src="https://rutube.ru/play/embed/f39934525e1ec6c4ac2b8e79101c6c75?autoplay=false" title="Просмотр и сборка BIM-моделей" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Просмотр и сборка BIM-моделей · 13:30</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
 
@@ -429,9 +403,8 @@ SIGNAL DOCS имеет возможность работы с облаками �
 ##### 3.1. Просмотр PDF {#pdf}
 
 При работе с инструментом пометок рисуйте левой кнопкой мыши. Чтобы передвинуть лист, зажмите среднюю кнопку и перетащите его. После перемещения можно продолжить рисовать тем же инструментом.
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сравнение PDF</strong> · 12:57</summary>
-<iframe src="https://rutube.ru/play/embed/6c121c69bdea591e00e8cee06e5cbdc1?autoplay=false" title="Просмотр и сравнение PDF" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Просмотр и сравнение PDF · 12:57</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) · [Telegram](https://t.me/signal_docs/284) · [YouTube](https://youtu.be/APrrvpOYETM) · [VK](https://vkvideo.ru/video-223002264_456239070)
 
@@ -528,9 +501,8 @@ SIGNAL DOCS имеет возможность работы с облаками �
 #### 3.2. Сравнение PDF
 ##### 3.2. Сравнение PDF {#drawingCompare}
 
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Просмотр и сравнение PDF</strong> · 12:57</summary>
-<iframe src="https://rutube.ru/play/embed/6c121c69bdea591e00e8cee06e5cbdc1?autoplay=false" title="Просмотр и сравнение PDF" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Просмотр и сравнение PDF · 12:57</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) · [Telegram](https://t.me/signal_docs/284) · [YouTube](https://youtu.be/APrrvpOYETM) · [VK](https://vkvideo.ru/video-223002264_456239070)
 
@@ -633,5 +605,3 @@ SIGNAL DOCS имеет возможность работы с облаками �
 Чтобы изображения и диаграммы отображались и при блокировке сетевых запросов, включите их в сам HTML-файл.
 
 #
-
-<sub>**[<   DOCS. Документы](/ru/docs/folders)     **|**     [DOCS. Замечания   >](/ru/docs/issues)** </sub>

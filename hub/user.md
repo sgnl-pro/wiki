@@ -8,40 +8,29 @@ editor: markdown
 dateCreated: 2025-06-24T17:30:45.102Z
 ---
 
-<sub>**[<   HUB. Администратор](/ru/hub/admin)     **|**     [DOCS. Введение   >](/ru/docs/intro)**</sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/hub/user/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-  
-----
-  
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Вход в проект и права доступа к папкам</strong> · 11:31</summary>
-<iframe src="https://rutube.ru/play/embed/e03d00bc13f1ec5f9a5349f4e0cf0c23?autoplay=false" title="Вход в проект и права доступа к папкам" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Вход в проект и права доступа к папкам · 11:31</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/e03d00bc13f1ec5f9a5349f4e0cf0c23/) · [Telegram](https://t.me/signal_docs/255) · [YouTube](https://youtu.be/m3YP_LYgpcM) · [VK](https://vkvideo.ru/video-223002264_456239057)
 
 </details>
 
-<div class="toc-card toc-green">
-  <h4 class="toc-card-title"><a href="?toc_target=account#account">1. Регистрация и вход</a></h4>
-  <ul class="toc-list">
-    <li><a href="?toc_target=invitation_login#invitation_login"><span class="toc-badge">1.1</span> Вход по приглашению</a></li>
-    <li><a href="?toc_target=self_registration#self_registration"><span class="toc-badge">1.2</span> Самостоятельная регистрация</a></li>
-    <li><a href="?toc_target=sso_login#sso_login"><span class="toc-badge">1.3</span> Вход по SSO</a></li>
-  </ul>
-</div>
+<div class="signal-toc">
 
-<div class="toc-card toc-green">
-  <h4 class="toc-card-title"><a href="?toc_target=profile#profile">2. Профиль</a></h4>
-  <ul class="toc-list">
-    <li><a href="?toc_target=my_companies#my_companies"><span class="toc-badge">2.1</span> Мои компании</a></li>
-    <li><a href="?toc_target=about_me#about_me"><span class="toc-badge">2.2</span> О себе</a></li>
-    <li><a href="?toc_target=alternative_login#alternative_login"><span class="toc-badge">2.3</span> Альтернативный вход</a></li>
-    <li><a href="?toc_target=security#security"><span class="toc-badge">2.4</span> Безопасность</a></li>
-    <li><a href="?toc_target=notifications#notifications"><span class="toc-badge">2.5</span> Уведомления</a></li>
-  </ul>
+#### [1. Регистрация и вход](?toc_target=account#account) {#h-1-регистрация-и-вход}
+
+- [1.1 Вход по приглашению](?toc_target=invitation_login#invitation_login)
+- [1.2 Самостоятельная регистрация](?toc_target=self_registration#self_registration)
+- [1.3 Вход по SSO](?toc_target=sso_login#sso_login)
+
+#### [2. Профиль](?toc_target=profile#profile) {#h-2-профиль}
+
+- [2.1 Мои компании](?toc_target=my_companies#my_companies)
+- [2.2 О себе](?toc_target=about_me#about_me)
+- [2.3 Альтернативный вход](?toc_target=alternative_login#alternative_login)
+- [2.4 Безопасность](?toc_target=security#security)
+- [2.5 Уведомления](?toc_target=notifications#notifications)
+
 </div>
 
 # Вкладки {.tabset}
@@ -306,5 +295,3 @@ dateCreated: 2025-06-24T17:30:45.102Z
 ![browser_howlhfm5oc.png](/hub/browser_howlhfm5oc.png)
   
 #
-
-<sub>**[<   HUB. Администратор](/ru/hub/admin)     **|**     [DOCS. Введение   >](/ru/docs/intro)**</sub>

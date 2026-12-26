@@ -8,10 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T13:27:10.059Z
 ---
 
-<sub>**[<   TOOLS FOR REVIT. Приемка  ](/ru/tools/revit/acceptance)     **|**     [TOOLS FOR REVIT. Классификация   >](/ru/tools/revit/classification)**</sub>
-
----
-
 **Объем / Площадь / Длина / Кол-во**
 
 > Используя команды Объем, Площадь, Длина и Количество можно получить значения соответствующих параметров у элементов. Названия параметров, с которых требуется собирать значения, задаются в Настройках SIGNAL в разделе [_Количественное свойство_](https://wiki.sgnl.pro/ru/tools/tools-for-revit/quantitative-property)
@@ -27,4 +23,3 @@ dateCreated: 2025-09-21T13:27:10.059Z
 ![image-1683719103639.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdLIoHlaXgdTQTIpUSTTdncudVT0ma9CuV7Eh0hgj10VTnh-DIJ4Zo6IRwq72BmNKjFAXMjfrEmZA2tJxCD7xYxEOTkNm-2Akwob5cNPbzCUlHTgr2H1aXGhVkZ4vjBQNaipNXZ7oTB35-QZS5PQA?key=YXcjPbNSU0EtrPiT14ctdA)
   
 #
-<sub>**[<   TOOLS FOR REVIT. Приемка  ](/ru/tools/revit/acceptance)     **|**     [TOOLS FOR REVIT. Классификация   >](/ru/tools/revit/classification)**</sub>

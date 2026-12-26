@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-18T13:42:30.202Z
 ---
 
-<sub>**[<   DASHBOARD. Карточки 60. DOCS](/ru/dash/cards-60)     **|**     [INSPECTION. Введение    >](/ru/insp/intro)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/dash/cards-90/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 # Вкладки{.tabset}
 ## 90_Интеграция
 ###### 90_Интеграция {#caed-90}
@@ -84,4 +76,3 @@ dateCreated: 2025-09-18T13:42:30.202Z
 Если данные файла не загрузились, карточка показывает сообщение об ошибке. Проверьте выбранный JSON-файл в DOCS.
 
 #
-<sub>**[<   DASHBOARD. Карточки 60. DOCS](/ru/dash/cards-60)     **|**     [INSPECTION. Введение    >](/ru/insp/intro)**</sub>

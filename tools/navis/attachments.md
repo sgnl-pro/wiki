@@ -8,9 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T12:32:52.422Z
 ---
 
-<sub>**[<   TOOLS FOR NAVIS. Свойства ](/ru/tools/navis/properties)     **|**     [TOOLS FOR REVIT. Настройки    >](/ru/tools/revit/settings)**</sub>
-
----
 >Дополнительные инструменты входящие в состав модуля SIGNAL TOOLS. Создавайте график работ и синхронизируйте его между TOOLS и Power Project, Добавляйте вложения сравнивайте модели и переносите изменения
 {.is-info}
 
@@ -295,4 +292,3 @@ _Способ 2. - Импорт укрупненных работ_
 ![image-1684853414649.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeaVkNEnYn21614Tk5PW4Oj4PCz_S2ZzgONorWyZDhMzJb9uCwRPgnSzRELx6k-lehRNInymt3_tuUH1oZ98b0X3BFAnfXv8DhR_ZFny7Z2qg49owTRRYEsl-TKJM0k8DmFHAphPfevtJLP6_92?key=WNZdJUhNIG01jsxJqayPXg)
   
 #
-<sub>**[<   TOOLS FOR NAVIS. Свойства ](/ru/tools/navis/properties)     **|**     [TOOLS FOR REVIT. Настройки    >](/ru/tools/revit/settings)**</sub>

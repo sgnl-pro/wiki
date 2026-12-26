@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2026-05-15T19:45:47.214Z
 ---
 
-<sub>**[<   FORMS. Настройки проекта](/ru/forms/settings)     **|**     [FORMS. Генерация документов   >](/ru/forms/generate)**</sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/forms/create/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 Пользователи с соответствующими правами создают и заполняют экземпляры форм (собственно формы). Форма всегда привязана к конкретному проекту и типу формы.
 
 Выберите, какие события форм отслеживать и куда получать уведомления, в [профиле пользователя](/hub/user#notifications).
@@ -301,4 +293,3 @@ dateCreated: 2026-05-15T19:45:47.214Z
 ![Журнал формы с разными событиями и изменениями значений](/release_notes/2026-19-form-events.png =1200x)
 
 #
-<sub>**[<   FORMS. Настройки проекта](/ru/forms/settings)     **|**     [FORMS. Генерация документов   >](/ru/forms/generate)**</sub>

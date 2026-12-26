@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2025-09-22T09:48:13.808Z
 ---
 
-<sub>**[<   TOOLS. Установка плагина](/ru/tools/general/plug-in-install)     **|**     [TOOLS FOR NAVIS. Настройки    >](/ru/tools/navis/settings)**</sub>
-
 # Вкладки{.tabset}
 
 ## Работа со строительной моделью
@@ -246,4 +244,3 @@ dateCreated: 2025-09-22T09:48:13.808Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdjDITwucn8kmkxPNTvCdkCOKeFX6GaozIyGQmRWHCRevc143-c6NuISww2dJ-IH3jqgDXqWYcql3IRPP7NpTfdmco4XFk6qOeqDsHPUgj8ecwz8Qyz5Ibn-WvlQ8VmlxSC9olzPpwD0D3Hczr74Q?key=VU-jmFupEyGGoQhQjXGxCw)
 
 #
-<sub>**[<   TOOLS. Установка плагина](/ru/tools/general/plug-in-install)     **|**     [TOOLS FOR NAVIS. Настройки    >](/ru/tools/navis/settings)**</sub>

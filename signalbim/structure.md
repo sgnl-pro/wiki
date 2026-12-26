@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T08:58:05.223Z
 ---
 
-<sub><strong><a href="/ru/signalbim/file-manager">&lt; &nbsp; Диспетчер файлов</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/properties">Свойства &nbsp; &gt;</a></strong></sub>
-
 ## Структура
 ![снимок_экрана_2026-11-13_151054.png](/снимок_экрана_2026-11-13_151054.png =50%x)
 
@@ -66,5 +64,3 @@ dateCreated: 2026-11-13T08:58:05.223Z
 - удалить
 
 #
-
-<sub><strong><a href="/ru/signalbim/file-manager">&lt; &nbsp; Диспетчер файлов</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/properties">Свойства &nbsp; &gt;</a></strong></sub>

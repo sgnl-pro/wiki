@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T12:26:39.914Z
 ---
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/navis/search-sets/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-<sub>**[<   TOOLS FOR NAVIS. Расчет](/ru/tools/navis/calculation)     **|**     [TOOLS FOR NAVIS. Экспорт/Импорт   >](/ru/tools/navis/export-import)**</sub>
-
-
----
 >Группа инструментов для работы с поисковыми наборами в Navisworks. Создавайте поисковые наборы в 1 клик, используя настройки плагина, excel таблицы или классификаторы компании.
 {.is-info}
   
@@ -271,4 +263,3 @@ W2.1.1 - означает, что ПН должен быть создан вну
   
   
 #
-<sub>**[<   TOOLS FOR NAVIS. Расчет](/ru/tools/navis/calculation)     **|**     [TOOLS FOR NAVIS. Экспорт/Импорт   >](/ru/tools/navis/export-import)**</sub>

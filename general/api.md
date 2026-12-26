@@ -8,56 +8,43 @@ editor: markdown
 dateCreated: 2025-11-06T14:53:09.140Z
 ---
 
-<sub>**[<   SIGNAL. Что нового](/ru/general/updates)     **|**     [HUB. Введение   >](/ru/hub/intro)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/general/api/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
 > Через API можно работать с файлами, замечаниями, согласованиями и другими данными SIGNAL из своей системы.
 {.is-info}
 
-<div class="toc-grid">
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#doc">1. Начало работы</a></h4>
-    <ul class="toc-list">
-      <li><a href="#api-docs"><span class="toc-badge">1.1</span> Адрес и документация</a></li>
-      <li><a href="#swagger"><span class="toc-badge">1.2</span> Подключение и авторизация в Swagger</a></li>
-      <li><a href="#api-rules"><span class="toc-badge">1.3</span> Запросы, ответы и ограничения</a></li>
-    </ul>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#examples">2. Примеры</a></h4>
-    <ul class="toc-list">
-      <li><a href="#example-setup"><span class="toc-badge">2.1</span> Подготовка</a></li>
-      <li><a href="#example-auth"><span class="toc-badge">2.2</span> Авторизация</a></li>
-      <li><a href="#example-upload"><span class="toc-badge">2.3</span> Загрузка файла</a></li>
-      <li><a href="#example-download"><span class="toc-badge">2.4</span> Скачивание файла</a></li>
-      <li><a href="#example-review"><span class="toc-badge">2.5</span> Данные согласования</a></li>
-      <li><a href="#example-issues"><span class="toc-badge">2.6</span> Реестр замечаний</a></li>
-      <li><a href="#example-videos"><span class="toc-badge">2.7</span> Видео и интеграции</a></li>
-    </ul>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#reference">3. Справочник API</a></h4>
-    <ul class="toc-list">
-      <li><a href="#reference-v1"><span class="toc-badge">3.1</span> Файлы и версии</a></li>
-      <li><a href="#reference-folders"><span class="toc-badge">3.2</span> Папки и доступ</a></li>
-      <li><a href="#reference-issues"><span class="toc-badge">3.3</span> Замечания</a></li>
-      <li><a href="#reference-reviews"><span class="toc-badge">3.4</span> Согласования</a></li>
-      <li><a href="#reference-transfers"><span class="toc-badge">3.5</span> Передачи</a></li>
-      <li><a href="#reference-forms"><span class="toc-badge">3.6</span> Формы</a></li>
-      <li><a href="#reference-attributes"><span class="toc-badge">3.7</span> Атрибуты</a></li>
-      <li><a href="#reference-access"><span class="toc-badge">3.8</span> Компания и проекты</a></li>
-      <li><a href="#reference-models"><span class="toc-badge">3.9</span> Модели и подписи</a></li>
-      <li><a href="#reference-modules"><span class="toc-badge">3.10</span> Другие модули</a></li>
-      <li><a href="#reference-v2"><span class="toc-badge">3.11</span> Методы v2</a></li>
-      <li><a href="#reference-errors"><span class="toc-badge">3.12</span> Коды ответов</a></li>
-    </ul>
-  </div>
-</div>
+<div class="signal-toc">
 
-----
+#### [1. Начало работы](#doc) {#h-1-начало-работы}
+
+- [1.1 Адрес и документация](#api-docs)
+- [1.2 Подключение и авторизация в Swagger](#swagger)
+- [1.3 Запросы, ответы и ограничения](#api-rules)
+
+#### [2. Примеры](#examples) {#h-2-примеры}
+
+- [2.1 Подготовка](#example-setup)
+- [2.2 Авторизация](#example-auth)
+- [2.3 Загрузка файла](#example-upload)
+- [2.4 Скачивание файла](#example-download)
+- [2.5 Данные согласования](#example-review)
+- [2.6 Реестр замечаний](#example-issues)
+- [2.7 Видео и интеграции](#example-videos)
+
+#### [3. Справочник API](#reference) {#h-3-справочник-api}
+
+- [3.1 Файлы и версии](#reference-v1)
+- [3.2 Папки и доступ](#reference-folders)
+- [3.3 Замечания](#reference-issues)
+- [3.4 Согласования](#reference-reviews)
+- [3.5 Передачи](#reference-transfers)
+- [3.6 Формы](#reference-forms)
+- [3.7 Атрибуты](#reference-attributes)
+- [3.8 Компания и проекты](#reference-access)
+- [3.9 Модели и подписи](#reference-models)
+- [3.10 Другие модули](#reference-modules)
+- [3.11 Методы v2](#reference-v2)
+- [3.12 Коды ответов](#reference-errors)
+
+</div>
 
 # Вкладки {.tabset}
 ## Начало работы
@@ -2046,5 +2033,3 @@ console.log("Сохранено " + issues.length + " замечаний: " + st
 
 
 #
-
-<sub>**[<   SIGNAL. Что нового](/ru/general/updates)     **|**     [HUB. Введение   >](/ru/hub/intro)**</sub>

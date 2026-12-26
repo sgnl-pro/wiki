@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T09:00:47.860Z
 ---
 
-<sub><strong><a href="/ru/signalbim/properties">&lt; &nbsp; Свойства</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/viewpoints">Точки обзора &nbsp; &gt;</a></strong></sub>
-
 ## Измерения
 ![снимок_экрана_2026-11-13_154416.png](/снимок_экрана_2026-11-13_154416.png)
 
@@ -36,5 +34,3 @@ dateCreated: 2026-11-13T09:00:47.860Z
 Нажмите **«Сохранить»**. Настройки применятся и к уже созданным измерениям.
 
 #
-
-<sub><strong><a href="/ru/signalbim/properties">&lt; &nbsp; Свойства</a> &nbsp; &nbsp; | &nbsp; &nbsp; <a href="/ru/signalbim/viewpoints">Точки обзора &nbsp; &gt;</a></strong></sub>

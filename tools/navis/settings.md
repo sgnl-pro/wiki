@@ -8,13 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T11:03:08.040Z
 ---
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"><a href="/tools/navis/settings/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
-<sub>**[<   TOOLS. Методология работы](/ru/tools/general/methodology)     **|**     [TOOLS FOR NAVIS. Панель    >](/ru/tools/navis/panel)**</sub>
-
----
 Настройки плагина SIGNAL TOOLS for Navisworks находятся на панели Настройки ➤ Настройки
 
 ![image-1683797920357.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf8UlPG6Lb0z7W1pfkQUxpq2UrJ1kcn6wbcABLWx6JX1aN1mDM3iVANWROUv5-0Vb3W2RyGNIH0PhXBIE_SFD_rdFW-qfMlSbcHWuNy8IDIiNNrSaeX1kMvQLYQRcvFMXX85WaQGum4E5uo-oVx8A?key=RyU3QcfxdhVsnxrCcipjXw)
@@ -302,4 +295,3 @@ C помощью команды [_“Стандартные”_](https://wiki.sg
 ![image-1683790122205.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfm_1xoDgdE3oxUikvW6VZdpuzpSDMsyFK0pQQujOZnBVsqaeONbOZMQq3VVuPS7JO8NbSw9zsUlzCInqvDrZgZWPI2coVf8tVFjGj7OwtDofUFrNL6WbxBaUySPPn-5dTfADFUS2KFmeGpACyA8g?key=ZswrB95vAK-WTdbpiZVA9g)  
 
 #
-<sub>**[<   TOOLS. Методология работы](/ru/tools/general/methodology)     **|**     [TOOLS FOR NAVIS. Панель    >](/ru/tools/navis/panel)**</sub>

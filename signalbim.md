@@ -19,5 +19,3 @@ dateCreated: 2026-11-13T08:47:12.696Z
 - [Работа со строительной моделью](/ru/signalbim/construction)
 - [Быстрый подсчёт](/ru/signalbim/quick-calculation)
 {.links-list}
-
-<sub><strong><a href="/ru/signalbim/window">Окно приложения &nbsp; &gt;</a></strong></sub>

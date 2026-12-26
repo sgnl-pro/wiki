@@ -8,70 +8,50 @@ editor: markdown
 dateCreated: 2025-09-19T12:58:07.798Z
 ---
 
-<sub>**[<   INSPECTION. Введение](/ru/insp/intro)     **|**     [INSPECTION. Пользователь    >](/ru/insp/user)**</sub>
-
----
-
 > Страница для администратора приложения INSPECTION и суперпользователя. Всё описанное на странице выполняется в административном интерфейсе — pa.sgnl.pro. Просмотр фотографий и работа с комментариями описаны на странице [«Пользователь»](/ru/insp/user), съёмка — на странице [«Приложение Photomaker»](/ru/insp/app).
 {.is-info}
 
-<!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#project-structure">1. Структура проекта</a></h4>
-    <ul class="toc-list">
-      <li><a href="#plans"><span class="toc-badge">1.1</span> Планы</a></li>
-      <li><a href="#plans-edit"><span class="toc-badge">1.1.1</span> Редактирование и удаление планов</a></li>
-      <li><a href="#plans-setup"><span class="toc-badge">1.1.2</span> Настройка плана</a></li>
-      <li><a href="#points"><span class="toc-badge">1.2</span> Точки</a></li>
-      <li><a href="#points-create"><span class="toc-badge">1.2.1</span> Создание точки</a></li>
-      <li><a href="#points-setup"><span class="toc-badge">1.2.2</span> Настройка точек</a></li>
-      <li><a href="#photos"><span class="toc-badge">1.3</span> Фото</a></li>
-      <li><a href="#photos-setup"><span class="toc-badge">1.3.1</span> Настройка фотографий</a></li>
-    </ul>
-  </div>
+<div class="signal-toc">
 
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#settings">2. Настройки проекта</a></h4>
-    <ul class="toc-list">
-      <li><a href="#settings-project"><span class="toc-badge">2.1</span> Вкладка «Проект»</a></li>
-      <li><a href="#settings-points"><span class="toc-badge">2.2</span> Вкладка «Точки»</a></li>
-      <li><a href="#settings-notifications"><span class="toc-badge">2.3</span> Вкладка «Уведомления»</a></li>
-      <li><a href="#settings-transfer"><span class="toc-badge">2.4</span> Вкладка «Перенос»</a></li>
-    </ul>
-  </div>
+#### [1. Структура проекта](#project-structure) {#h-1-структура-проекта}
 
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#publishing">3. Публикация фотографий</a></h4>
-    <ul class="toc-list">
-      <li><a href="#photo-links"><span class="toc-badge">3.1</span> Ссылки на фото</a></li>
-      <li><a href="#album"><span class="toc-badge">3.2</span> Альбом</a></li>
-      <li><a href="#album-create"><span class="toc-badge">3.2.1</span> Создание альбома</a></li>
-      <li><a href="#album-content"><span class="toc-badge">3.2.2</span> Выбор содержимого</a></li>
-      <li><a href="#album-publish"><span class="toc-badge">3.2.3</span> Публикация</a></li>
-      <li><a href="#album-edit"><span class="toc-badge">3.2.4</span> Изменение и удаление</a></li>
-    </ul>
-  </div>
+- [1.1 Планы](#plans)
+- [1.1.1 Редактирование и удаление планов](#plans-edit)
+- [1.1.2 Настройка плана](#plans-setup)
+- [1.2 Точки](#points)
+- [1.2.1 Создание точки](#points-create)
+- [1.2.2 Настройка точек](#points-setup)
+- [1.3 Фото](#photos)
+- [1.3.1 Настройка фотографий](#photos-setup)
 
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#bim">4. Сравнение со сборной ЦИМ</a></h4>
-    <ul class="toc-list">
-      <li><a href="#bim-export"><span class="toc-badge">4.1</span> Экспорт фото</a></li>
-      <li><a href="#bim-publish"><span class="toc-badge">4.2</span> Публикация фото360</a></li>
-    </ul>
-  </div>
+#### [2. Настройки проекта](#settings) {#h-2-настройки-проекта}
 
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#project-data">5. Комментарии, корзина и экспорт</a></h4>
-    <ul class="toc-list">
-      <li><a href="#moderation"><span class="toc-badge">5.1</span> Комментарии</a></li>
-      <li><a href="#trash"><span class="toc-badge">5.2</span> Корзина</a></li>
-      <li><a href="#export-statistics"><span class="toc-badge">5.3</span> Экспорт статистики</a></li>
-    </ul>
-  </div>
+- [2.1 Вкладка «Проект»](#settings-project)
+- [2.2 Вкладка «Точки»](#settings-points)
+- [2.3 Вкладка «Уведомления»](#settings-notifications)
+- [2.4 Вкладка «Перенос»](#settings-transfer)
+
+#### [3. Публикация фотографий](#publishing) {#h-3-публикация-фотографий}
+
+- [3.1 Ссылки на фото](#photo-links)
+- [3.2 Альбом](#album)
+- [3.2.1 Создание альбома](#album-create)
+- [3.2.2 Выбор содержимого](#album-content)
+- [3.2.3 Публикация](#album-publish)
+- [3.2.4 Изменение и удаление](#album-edit)
+
+#### [4. Сравнение со сборной ЦИМ](#bim) {#h-4-сравнение-со-сборной-цим}
+
+- [4.1 Экспорт фото](#bim-export)
+- [4.2 Публикация фото360](#bim-publish)
+
+#### [5. Комментарии, корзина и экспорт](#project-data) {#h-5-комментарии-корзина-и-экспорт}
+
+- [5.1 Комментарии](#moderation)
+- [5.2 Корзина](#trash)
+- [5.3 Экспорт статистики](#export-statistics)
+
 </div>
-
-----
 
 # Вкладки {.tabset}
 
@@ -541,5 +521,3 @@ dateCreated: 2025-09-19T12:58:07.798Z
 {.is-info}
 
 #
-
-<sub>**[<   INSPECTION. Введение](/ru/insp/intro)     **|**     [INSPECTION. Пользователь    >](/ru/insp/user)**</sub>

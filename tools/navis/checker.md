@@ -8,10 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T12:01:58.429Z
 ---
 
-<sub>**[<   TOOLS FOR NAVIS. Панель](/ru/tools/navis/panel)     **|**     [TOOLS FOR NAVIS. Согласования   >](/ru/tools/navis/approval)**</sub>
-
----
-
 > Комплексный инструмент, позволяющий проверять модель на наличие свойств, заполненность значений свойств, на пересечения (Clash Detective), наличие элементов и т.д.
 {.is-info}
 
@@ -308,4 +304,3 @@ dateCreated: 2025-09-21T12:01:58.429Z
 
 
 #
-<sub>**[<   TOOLS FOR NAVIS. Панель](/ru/tools/navis/panel)     **|**     [TOOLS FOR NAVIS. Согласования   >](/ru/tools/navis/approval)**</sub>

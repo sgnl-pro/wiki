@@ -8,80 +8,48 @@ editor: markdown
 dateCreated: 2025-09-09T12:10:08.827Z
 ---
 
-<sub>**[<   DOCS. Работа в файлах](/ru/docs/viewers)     **|**     [DOCS. Согласования   >](/ru/docs/reviews)**</sub>
-  
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/docs/issues/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-  
-----
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Замечания в документах и BIM-моделях</strong> · 14:01</summary>
-<iframe src="https://rutube.ru/play/embed/5adeaf2ce0acb999e8ff5b2568b5e6a8?autoplay=false" title="Замечания в документах и BIM-моделях" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Замечания в документах и BIM-моделях · 14:01</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/5adeaf2ce0acb999e8ff5b2568b5e6a8/) · [Telegram](https://t.me/signal_docs/305) · [YouTube](https://youtu.be/yON9Jtl_ifg) · [VK](https://vkvideo.ru/video-223002264_456239085)
 
 </details>
 
+<div class="signal-toc">
 
-<div class="toc-grid">
-  <!-- 1. Основные понятия (Синий) -->
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#main_info">1. Основные понятия</a></h4>
-  </div>
+#### [1. Основные понятия](#main_info) {#h-1-основные-понятия}
 
-  <!-- 2. Замечания к документам (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#documents">2. Замечания к документам</a></h4>
-    <ul class="toc-list">
-      <li><a href="#documents"><span class="toc-badge">2.1</span> Создание и заполнение формы</a></li>
-      <li><a href="#documents"><span class="toc-badge">2.2</span> Перенос пометок между листами PDF</a></li>
-    </ul>
-  </div>
+#### [2. Замечания к документам](#documents) {#h-2-замечания-к-документам}
 
-  <!-- 3. Замечания к моделям (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#models">3. Замечания к моделям</a></h4>
-    <ul class="toc-list">
-      <li><a href="#forge_viewer"><span class="toc-badge">3.1</span> Forge Viewer</a></li>
-      <li><a href="#tangl_viewer"><span class="toc-badge">3.2</span> Tangl Viewer</a></li>
-      <li><a href="#signal_viewer"><span class="toc-badge">3.3</span> SIGNAL Viewer</a></li>
-    </ul>
-  </div>
+- [2.1 Создание и заполнение формы](#documents)
+- [2.2 Перенос пометок между листами PDF](#documents)
 
-  <!-- 4. Экспорт замечаний (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#export_issue">4. Экспорт замечаний</a></h4>
-    <ul class="toc-list">
-      <li><a href="#issue_pdf"><span class="toc-badge">4.1</span> Экспорт в PDF-отчёт</a></li>
-      <li><a href="#issue_excel"><span class="toc-badge">4.2</span> Экспорт в таблицы XLSX</a></li>
-      <li><a href="#issue_template"><span class="toc-badge">4.3</span> Генерация файла предписания</a></li>
-    </ul>
-  </div>
+#### [3. Замечания к моделям](#models) {#h-3-замечания-к-моделям}
 
-  <!-- 5. Реестр замечаний (Зеленый) -->
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#register">5. Реестр замечаний</a></h4>
-    <ul class="toc-list">
-      <li><a href="#register"><span class="toc-badge">5.1</span> Таблица замечаний проекта</a></li>
-      <li><a href="#register"><span class="toc-badge">5.2</span> Поиск и фильтрация</a></li>
-    </ul>
-  </div>
+- [3.1 Forge Viewer](#forge_viewer)
+- [3.2 Tangl Viewer](#tangl_viewer)
+- [3.3 SIGNAL Viewer](#signal_viewer)
 
-  <!-- 6. Настройки типов замечаний (Фиолетовый) -->
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#admin">6. Настройки типов (Админ)</a></h4>
-    <ul class="toc-list">
-      <li><a href="#access"><span class="toc-badge">6.1</span> Ролевые доступы</a></li>
-      <li><a href="#general"><span class="toc-badge">6.2</span> Общие настройки типа</a></li>
-      <li><a href="#properties_docs"><span class="toc-badge">6.3</span> Пользовательские атрибуты</a></li>
-      <li><a href="#temp_doc"><span class="toc-badge">6.4</span> Шаблон предписания</a></li>
-      <li><a href="#types-update"><span class="toc-badge">6.5</span> Обновление типов из проектов</a></li>
-    </ul>
-  </div>
+#### [4. Экспорт замечаний](#export_issue) {#h-4-экспорт-замечаний}
+
+- [4.1 Экспорт в PDF-отчёт](#issue_pdf)
+- [4.2 Экспорт в таблицы XLSX](#issue_excel)
+- [4.3 Генерация файла предписания](#issue_template)
+
+#### [5. Реестр замечаний](#register) {#h-5-реестр-замечаний}
+
+- [5.1 Таблица замечаний проекта](#register)
+- [5.2 Поиск и фильтрация](#register)
+
+#### [6. Настройки типов (Админ)](#admin) {#h-6-настройки-типов-админ}
+
+- [6.1 Ролевые доступы](#access)
+- [6.2 Общие настройки типа](#general)
+- [6.3 Пользовательские атрибуты](#properties_docs)
+- [6.4 Шаблон предписания](#temp_doc)
+- [6.5 Обновление типов из проектов](#types-update)
+
 </div>
-  
-----  
 
 **Замечания** — инструмент для фиксации несоответствий, ошибок и задач по файлам проекта (документам, моделям, изображениям) с помощью атрибутов и пометок, а также для организации процесса их устранения с назначением ответственных, контролем статусов и обсуждением.
 
@@ -341,9 +309,8 @@ dateCreated: 2025-09-09T12:10:08.827Z
 ## 5. Реестр замечаний
 ###### 5. Реестр замечаний {#register}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Реестр замечаний</strong> · 13:03</summary>
-<iframe src="https://rutube.ru/play/embed/fd149dcd26349dbe0b3f6243bea8bba4?autoplay=false" title="Реестр замечаний" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Реестр замечаний · 13:03</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/fd149dcd26349dbe0b3f6243bea8bba4/) · [Telegram](https://t.me/signal_docs/303) · [YouTube](https://youtu.be/x99hg1513T0) · [VK](https://vkvideo.ru/video-223002264_456239083)
 
@@ -396,9 +363,8 @@ dateCreated: 2025-09-09T12:10:08.827Z
 > Описанные здесь функции доступны только **Администратору проекта**
 > {.is-warning}
   
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Настройка типов замечаний и атрибутов</strong> · 12:02</summary>
-<iframe src="https://rutube.ru/play/embed/ff98be6edbe568e45ddec40a0ebce695?autoplay=false" title="Настройка типов замечаний и атрибутов" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Настройка типов замечаний и атрибутов · 12:02</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/ff98be6edbe568e45ddec40a0ebce695/) · [Telegram](https://t.me/signal_docs/198) · [YouTube](https://youtu.be/0ki2I6Tl2KE) · [VK](https://vk.com/wall-223002264_14)
 
@@ -424,9 +390,8 @@ dateCreated: 2025-09-09T12:10:08.827Z
 #### 6.1. Доступы
 ###### 6.1. Доступы {#access}
 
-<details class="signal-video is-info" style="margin: 1em 0; border-left: 4px solid #64b5f6;">
-<summary style="cursor: pointer; padding: 0.55em 0.8em;"><strong>Видео. Доступ к замечаниям по ролям</strong> · 10:25</summary>
-<iframe src="https://rutube.ru/play/embed/df489d86a1ea6129a017b0d04bba640a?autoplay=false" title="Доступ к замечаниям по ролям" width="100%" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen style="display: block; max-width: 960px; min-height: 180px; aspect-ratio: 16 / 9; border: 0;"></iframe>
+<details class="signal-video">
+<summary>Видео. Доступ к замечаниям по ролям · 10:25</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/df489d86a1ea6129a017b0d04bba640a/) · [Telegram](https://t.me/signal_docs/208) · [YouTube](https://youtu.be/X0aCckILkgc) · [VK](https://vk.com/wall-223002264_19)
 
@@ -569,4 +534,3 @@ dateCreated: 2025-09-09T12:10:08.827Z
 
 
 #
-<sub>**[<   DOCS. Работа в файлах](/ru/docs/viewers)     **|**     [DOCS. Согласования   >](/ru/docs/reviews)**</sub>

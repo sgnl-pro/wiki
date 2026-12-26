@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2025-09-18T13:39:52.568Z
 ---
 
-<sub>**[<   DASHBOARD. Карточки 40. Объёмы](/ru/dash/cards-40)     **|**     [DASHBOARD. Карточки 60. DOCS    >](/ru/dash/cards-60)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/dash/cards-50/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 # Вкладки{.tabset}
 
 ## Подготовка 3D-моделей
@@ -575,4 +567,3 @@ dateCreated: 2025-09-18T13:39:52.568Z
 После загрузки новой версии модели проверьте фильтры, сохраните актуальные значения и обновите нужные снимки. Порядок работы с файлом описан в [обновлении модели](#model-versions).
 
 #
-<sub>**[<   DASHBOARD. Карточки 40. Объёмы](/ru/dash/cards-40)     **|**     [DASHBOARD. Карточки 60. DOCS    >](/ru/dash/cards-60)**</sub>

@@ -8,45 +8,31 @@ editor: markdown
 dateCreated: 2025-09-19T13:05:45.034Z
 ---
 
-<sub>**[<   INSPECTION. Пользователь](/ru/insp/user)     **|**     [TOOLS. Настройки    >](/ru/tools/navis/settings)**</sub>
+<div class="signal-toc">
 
----
+#### [1. Сопутствующее ПО и информация](#software) {#h-1-сопутствующее-по-и-информация}
 
-<!-- Оглавление в виде карточек -->
-<div class="toc-grid">
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#software">1. Сопутствующее ПО и информация</a></h4>
-    <ul class="toc-list">
-      <li><a href="#app-download"><span class="toc-badge">1.1</span> Приложение SIGNAL Photomaker</a></li>
-      <li><a href="#cameras"><span class="toc-badge">1.2</span> Поддерживаемые камеры</a></li>
-    </ul>
-  </div>
+- [1.1 Приложение SIGNAL Photomaker](#app-download)
+- [1.2 Поддерживаемые камеры](#cameras)
 
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#field-work">2. Работа на объекте</a></h4>
-    <ul class="toc-list">
-      <li><a href="#prepare"><span class="toc-badge">2.1</span> Подготовка к работе</a></li>
-      <li><a href="#shooting"><span class="toc-badge">2.2</span> Процесс съёмки</a></li>
-      <li><a href="#point-colors"><span class="toc-badge">2.2.1</span> Цвета точек</a></li>
-      <li><a href="#point-no-access"><span class="toc-badge">2.2.2</span> Точка недоступна</a></li>
-      <li><a href="#shooting-tips"><span class="toc-badge">2.2.3</span> Рекомендации по съёмке</a></li>
-      <li><a href="#upload"><span class="toc-badge">2.3</span> Выгрузка фотографий</a></li>
-    </ul>
-  </div>
+#### [2. Работа на объекте](#field-work) {#h-2-работа-на-объекте}
 
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#troubles">3. Возможные ошибки и проблемы</a></h4>
-    <ul class="toc-list">
-      <li><a href="#trouble-camera"><span class="toc-badge">3.1</span> Камера не работает или работает неправильно</a></li>
-      <li><a href="#trouble-compass"><span class="toc-badge">3.2</span> Фотографии размещаются на планах с явно некорректным направлением севера или отображается ошибка калибровки компаса</a></li>
-      <li><a href="#trouble-battery"><span class="toc-badge">3.3</span> График расхода батареи при различных режимах использования</a></li>
-      <li><a href="#trouble-webview"><span class="toc-badge">3.4</span> Ошибка при открытии приложения на смартфоне с ОС Android</a></li>
-      <li><a href="#trouble-messages"><span class="toc-badge">3.5</span> Сообщения в приложении</a></li>
-    </ul>
-  </div>
+- [2.1 Подготовка к работе](#prepare)
+- [2.2 Процесс съёмки](#shooting)
+- [2.2.1 Цвета точек](#point-colors)
+- [2.2.2 Точка недоступна](#point-no-access)
+- [2.2.3 Рекомендации по съёмке](#shooting-tips)
+- [2.3 Выгрузка фотографий](#upload)
+
+#### [3. Возможные ошибки и проблемы](#troubles) {#h-3-возможные-ошибки-и-проблемы}
+
+- [3.1 Камера не работает или работает неправильно](#trouble-camera)
+- [3.2 Фотографии размещаются на планах с явно некорректным направлением севера или отображается ошибка калибровки компаса](#trouble-compass)
+- [3.3 График расхода батареи при различных режимах использования](#trouble-battery)
+- [3.4 Ошибка при открытии приложения на смартфоне с ОС Android](#trouble-webview)
+- [3.5 Сообщения в приложении](#trouble-messages)
+
 </div>
-
-----
 
 # Вкладки {.tabset}
 ## 1. Сопутствующее ПО и информация
@@ -252,5 +238,3 @@ dateCreated: 2025-09-19T13:05:45.034Z
 | «На устройстве установлены неверные дата/время» | Исправьте дату и время в настройках смартфона |
 
 #
-
-<sub>**[<   INSPECTION. Пользователь](/ru/insp/user)     **|**     [TOOLS. Настройки    >](/ru/tools/navis/settings)**</sub>

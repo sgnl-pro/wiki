@@ -8,54 +8,37 @@ editor: markdown
 dateCreated: 2025-09-09T12:28:36.555Z
 ---
 
-<sub>**[<   DOCS. Согласования](/ru/docs/reviews)     **|**     [DOCS. Публикация файлов   >](/ru/docs/sharedSettings)**</sub>
+<div class="signal-toc">
 
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/docs/documentsTransfers/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
+#### [1. Основные понятия](#main_info) {#h-1-основные-понятия}
 
-----
-<div class="toc-grid">
-  <div class="toc-card toc-blue">
-    <h4 class="toc-card-title"><a href="#main_info">1. Основные понятия</a></h4>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#registry">2. Реестр передач</a></h4>
-    <ul class="toc-list">
-      <li><a href="#registry"><span class="toc-badge">2.1</span> Столбцы и навигация</a></li>
-      <li><a href="#registry_actions"><span class="toc-badge">2.2</span> Действия с реестром</a></li>
-    </ul>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#transfer_card">3. Карточка пакета</a></h4>
-    <ul class="toc-list">
-      <li><a href="#transfer_actions"><span class="toc-badge">3.1</span> Этапы и кнопки действий</a></li>
-      <li><a href="#files"><span class="toc-badge">3.2</span> Файлы пакета</a></li>
-    </ul>
-  </div>
-  <div class="toc-card toc-green">
-    <h4 class="toc-card-title"><a href="#transfer_process">4. Процесс передачи</a></h4>
-    <ul class="toc-list">
-      <li><a href="#creating"><span class="toc-badge">4.1</span> Создание пакета</a></li>
-      <li><a href="#act"><span class="toc-badge">4.2</span> Формирование акта</a></li>
-      <li><a href="#senderSigning"><span class="toc-badge">4.3</span> Подтверждение отправителем</a></li>
-      <li><a href="#sending"><span class="toc-badge">4.4</span> Отправка получателю</a></li>
-      <li><a href="#recipientSigning"><span class="toc-badge">4.5</span> Получение и отклонение</a></li>
-      <li><a href="#downloading"><span class="toc-badge">4.6</span> Скачивание</a></li>
-    </ul>
-  </div>
-  <div class="toc-card toc-purple">
-    <h4 class="toc-card-title"><a href="#admin">5. Настройки типов (Админ)</a></h4>
-    <ul class="toc-list">
-      <li><a href="#transfer_types"><span class="toc-badge">5.1</span> Управление типами</a></li>
-      <li><a href="#transfer_access"><span class="toc-badge">5.2</span> Права доступа</a></li>
-      <li><a href="#transfer_general"><span class="toc-badge">5.3</span> Общие настройки</a></li>
-      <li><a href="#transfer_defaults"><span class="toc-badge">5.4</span> Получатель и значения по умолчанию</a></li>
-    </ul>
-  </div>
+#### [2. Реестр передач](#registry) {#h-2-реестр-передач}
+
+- [2.1 Столбцы и навигация](#registry)
+- [2.2 Действия с реестром](#registry_actions)
+
+#### [3. Карточка пакета](#transfer_card) {#h-3-карточка-пакета}
+
+- [3.1 Этапы и кнопки действий](#transfer_actions)
+- [3.2 Файлы пакета](#files)
+
+#### [4. Процесс передачи](#transfer_process) {#h-4-процесс-передачи}
+
+- [4.1 Создание пакета](#creating)
+- [4.2 Формирование акта](#act)
+- [4.3 Подтверждение отправителем](#senderSigning)
+- [4.4 Отправка получателю](#sending)
+- [4.5 Получение и отклонение](#recipientSigning)
+- [4.6 Скачивание](#downloading)
+
+#### [5. Настройки типов (Админ)](#admin) {#h-5-настройки-типов-админ}
+
+- [5.1 Управление типами](#transfer_types)
+- [5.2 Права доступа](#transfer_access)
+- [5.3 Общие настройки](#transfer_general)
+- [5.4 Получатель и значения по умолчанию](#transfer_defaults)
+
 </div>
-
-----
 
 **Передача** — инструмент для обмена пакетами документации между сторонами с фиксацией состава и версий файлов. В зависимости от настроек типа система может сформировать акт приёма-передачи, запросить подписи отправителя и получателя и разрешить скачивание только после получения пакета.
 
@@ -305,4 +288,3 @@ dateCreated: 2025-09-09T12:28:36.555Z
 Для нового пакета можно заранее задать список оповещаемых пользователей и ролей. Для акта можно задать отправителя, получателя, номер договора, название проекта и дополнительный текст длиной до 1000 символов. При создании пакета подставленные значения можно изменить.
 
 #
-<sub>**[<   DOCS. Согласования](/ru/docs/reviews)     **|**     [DOCS. Публикация файлов   >](/ru/docs/sharedSettings)**</sub>

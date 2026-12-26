@@ -8,14 +8,6 @@ editor: markdown
 dateCreated: 2026-07-01T15:50:50.506Z
 ---
 
-<sub>**[<   FORMS. Заполнение форм](/ru/forms/create)     **|**     [FORMS. Библиотека форм   >](/forms/library)**</sub>
-
-<summary style="font-size: 16px; color: #0D47A1; background: #E3F2FD; border-radius: 7px; border: 1px solid #64B5F6; display: flex; gap: 10px; padding: 5px 16px; display: block; margin-top: 10px;">
-<span style="flex-grow: 1;"> <a href="/forms/generate/updates" onclick="event.stopPropagation();" style="color: inherit; text-decoration: none;">🔄 Что нового (история изменений этого функционала)</a></span>
-</summary>
-
----
-
 В модуле реализована генерация готовых документов на основе заполненных форм. Это позволяет быстро создавать официальные документы (акты, протоколы, письма) без ручного копирования данных.
 
 <a id="library"></a>
@@ -461,4 +453,3 @@ SIGNAL Forms XML — отдельное приложение для подгот
 
 
 #
-<sub>**[<   FORMS. Заполнение форм](/ru/forms/create)     **|**     [FORMS. Библиотека форм   >](/forms/library)**</sub>

@@ -8,13 +8,6 @@ editor: markdown
 dateCreated: 2025-09-21T13:10:00.060Z
 ---
 
-<sub>**[<   TOOLS FOR REVIT. Панель  ](/ru/tools/revit/panel)     **|**     [TOOLS FOR REVIT. Копирование элементов    >](/ru/tools/revit/copying)**</sub>
-
----
-
-
-  
-  
 # Вкладки{.tabset}
 ## Общая информация
   > Комплексный инструмент, позволяющий проверять модель на наличие параметров в элементах и заполненность значений этих параметров. Например, перед выгрузкой модели в Navisworks проектировщик может проверить модель на заполненность важных параметров
@@ -199,4 +192,3 @@ dateCreated: 2025-09-21T13:10:00.060Z
 ![image-1683720891006.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXehYEXmNIJCk6tZr4cdhRUBT0_3wTITu5cU_zPsNNeay5KLh2PJS2CqThQ8ROUln1z-aWSqq-rhHzLUL-coTi1CiHuMLQj9I1jeuA_IGcHa9W-csZjfr40puswV8up0uEw_qtrHWo8MH_SrzkrLzA?key=nUSYHZFjdjztzjH0-zmv3g)
   
 #
-<sub>**[<   TOOLS FOR REVIT. Панель  ](/ru/tools/revit/panel)     **|**     [TOOLS FOR REVIT. Копирование элементов    >](/ru/tools/revit/copying)**</sub>

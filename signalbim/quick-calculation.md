@@ -8,8 +8,6 @@ editor: markdown
 dateCreated: 2026-11-13T09:05:00.879Z
 ---
 
-<sub><strong><a href="/ru/signalbim/construction">&lt; &nbsp; Работа со строительной моделью</a></strong></sub>
-
 ## Быстрый подсчёт
 ![снимок_экрана_2026-11-13_155037.png](/снимок_экрана_2026-11-13_155037.png =500x)
 
@@ -86,5 +84,3 @@ dateCreated: 2026-11-13T09:05:00.879Z
 {.is-warning}
 
 #
-
-<sub><strong><a href="/ru/signalbim/construction">&lt; &nbsp; Работа со строительной моделью</a></strong></sub>
