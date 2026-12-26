@@ -68,7 +68,6 @@ dateCreated: 2025-09-21T13:04:35.671Z
 ![image-1683718369795.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdJY3yGlKht_S8atLDweCPbBzm16UPYE2GcJ8bf3owGpRRSZUWGKJ9zzaE8ivl0QcmVoNjrcGKHpXyqoeD26xQy3-5l7lu6wInfGg0KoMzXhOTat8Yo4rbDeVp1FkbgmavVD2LjRLIX6ISGlmVXVQ?key=jqd6IlUkmDJD9M40khVxJQ)
 
 ## Пользовательские свойства {#custom-properties}
-<span id="sgw-пользовательские-свойства"></span>
 
 При настройке добавляемых пользовательских свойств в Revit можно использовать до **50 свойств**.
 

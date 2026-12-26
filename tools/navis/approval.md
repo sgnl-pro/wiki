@@ -48,7 +48,6 @@ dateCreated: 2025-09-21T11:29:02.534Z
 ![image-1683289638537.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfqCC2cYOEKdjr3ssSSahmQ2HE_jxtoY2N4dC38XDT4raslZ85fTryuA8rOSWb4qR-AXPeebgTm1KqAh_ui0_m4rlCatIC1JJIKqbbxLRjiYSOKzViNlpdTY9WQcPNFfSOqmHR32GYPWKM-9j_MuA?key=y84hG1tGSPT0ueaXfEQOLw)
 
 ## Вид работ {#work-type}
-<span id="sgw-вид-работ"></span>
 
 Команда «Вид работ» назначает элементам вид работ без даты завершения. Основной вид и дополнительные слои 1–4 позволяют учитывать несколько работ для одного элемента. Список доступных работ настраивается на [панели SIGNAL](/ru/tools/navis/panel#jobs), список исполнителей — в настройках.
   

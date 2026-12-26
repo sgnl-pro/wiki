@@ -10,8 +10,7 @@ dateCreated: 2025-09-21T11:09:12.445Z
 
 На панели SIGNAL в Navisworks можно просматривать свойства элементов, работать с видами работ и прикреплять документы к модели.
 
-## Свойства SIGNAL {#attributes}
-<span id="sgw-свойства-signal"></span>
+## Свойства SIGNAL {#sgw-свойства-signal}
 
 ![image-1684403221122.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdV1bmw49Rk9Wn_iW-KBxRm9JV2lma4p8tBEp3_WoiWHhbMFjr55Mk6PWuaX2O61ariQz_ALzRC6zTGyWnna19s3Qlim_eFmCvNw2cyhLZH_FL6v0J0ALoNuwq7S3caHas0KdNFM9KXY_ZFAYgkUg?key=tRlsOkJXozCsU1RvreZA6g)
 
@@ -31,8 +30,8 @@ dateCreated: 2025-09-21T11:09:12.445Z
 Настройка позволяет добавить Виды работ, которые будут указываться при использовании инструментов
 * [_Завершить/Принять/Запланировать_](https://wiki.sgnl.pro/ru/tools/navis/approval), 
 * [_КС-2_](https://wiki.sgnl.pro/ru/tools/navis/export-import#ks2), 
-* [_Отчет_](https://wiki.sgnl.pro/ru/tools/navis/export-import#log), 
-* [_Бюджет_](https://wiki.sgnl.pro/ru/tools/navis/export-import#budget). 
+* [_Отчет_](https://wiki.sgnl.pro/ru/tools/navis/export-import#report_section),
+* [_Бюджет_](https://wiki.sgnl.pro/ru/tools/navis/export-import#budget_section).
 
 Подготовьте свою структуру по видам работ, используемую на объекте. Виды работ находятся на панели SIGNAL в вкладке “Работы”
 

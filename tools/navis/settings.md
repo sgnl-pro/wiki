@@ -26,10 +26,6 @@ dateCreated: 2025-09-21T11:03:08.040Z
 2.  Экспорт настроек плагина в файл формата XML. Файл с настройками можно отправить коллегам, чтобы при работе с плагином они использовали один и те же настройки.
 3.  Импорт настроек плагина в формате XML.
 
-  
-  
-  
-  
 В настройках, использующих категории и свойства элементов, значения можно выбрать из выпадающих списков по данным открытой модели. Если нужного значения нет в списке, сохранена возможность ввести название вручную. Проверьте категорию и свойство в модели, чтобы правило обращалось к существующим данным.
 
 ## Раскраска {#painting}
@@ -44,7 +40,6 @@ dateCreated: 2025-09-21T11:03:08.040Z
 
 > ***Примечание:*** Для команд [_“Завершить”, “Принять” и “Запланировать”_](https://wiki.sgnl.pro/ru/tools/navis/approval#statuses) цвет будет задаваться в свойство SIGNAL-Color. Для команд  “Комментарий” и “Замечание” цвет будет задаваться в свойство SIGNAL - IssueColor.
 {.is-info}
-
 
 -   В нижней части окна представлены допустимые названия статусов замечаний (Issue) для файлов из DOCS. Для каждого цвета укажите через запятую название статусов. При импорте замечаний из DOCS командой [_“Из DOCS”_](https://wiki.sgnl.pro/ru/tools/navis/issues#from_docs) элементы будут окрашиваться в цвета указанных статусов.
 
@@ -81,7 +76,6 @@ dateCreated: 2025-09-21T11:03:08.040Z
 > ***Важно:*** Названия должны вписываться точь-в-точь как прописано в панели свойств, с соблюдением заглавных букв, пробелов, дефисов и т.д., для того чтобы плагин мог найти данные категорию и свойство.
 {.is-warning}
 
-
 2\. При необходимости создайте собственные количественные свойства, которые можно использовать в качестве приведения к одним единицам измерения, например, м в км или кг в т. Для этого нажмите “Добавить” в правом верхнем углу.
 
 ![image-1683702212795.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfs1eZNR8-ibEVCL7SrSA0YCevGd5Z0vXsie3CGlsss15FBT1GKOZLCaRC3YymLxUmJCvTN0T00jb-pfhctcH1bVLJaJjYLfbjW2CM-uNrAkbz5L0ipO-271I733E-ONcu5Fk1CalxADb00cePsNA?key=k6iRdsF6jiaLjR-r1Qvtng)
@@ -105,8 +99,6 @@ dateCreated: 2025-09-21T11:03:08.040Z
  1. Нажмите на панели Настройки ➤ Стандартные ПН
 
 ![image-1683296118134.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXef_Rncj4t-DDsszmdhZAO9_5Npr6we22mFWmrMUG5WsJA6kOeT2rQRM6DyCD95aTKFXC_r8EKBb6fnew5f8IN9XmehwSXoUiymEFf2tdj-PBfQCi1b5ZFHHkKuEAY23eWGBBQSN5JRFx2mLtEd?key=3YqF-xp4RZHSwh8tV_v6MQ)
-
-
 
 2\. Для того чтобы добавить правило создания ПН нажмите "+" в правой верхней части окна и выберите одно из правил
 
@@ -219,7 +211,6 @@ C помощью команды [_“Стандартные”_](https://wiki.sg
 ![image-1684131749491.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdsHaYzrhb3rZAho-deCs-3kpzWi6xczz_gSqZERF2bqRtnymvVRmFaR-n1swmPLVpO3F1GqFUyrSbINUcCEDmACb_xFT6K1u_Aca_aNRVacTElbrphr8crbCWHmQJnRtC3SbwFGBd4qWA0u3WAuA?key=jOUloeX4PaB4ZiVYildZ8Q)
 
 -   Создайте группу, нажав , напишите название группы, поставьте допуск на пересечения элементов, и добавьте в группу необходимые поисковые наборы.
-
 
 ![image-1684131786740.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc-1ZVBXaD6EG7075WbkSLTRGCIhf94DTDuK1go3TdopyG2otGanq1YbFAKQ5T5gAhGOQL7cPem4NHMFbsd3_o3IQrX_HB7Fi4Xybyn_2Ax0AWaQGk7HDU5KynsBlVt_d5BxESHhPXfhFakRJt0?key=jOUloeX4PaB4ZiVYildZ8Q)
 

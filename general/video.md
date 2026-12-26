@@ -11,7 +11,6 @@ dateCreated: 2026-12-23T08:17:49.068Z
 Здесь можно посмотреть уроки по работе в DOCS и HUB. Под каждым видео есть ссылки на другие площадки.
 
 ## DOCS для пользователя {#docs-user}
-<span id="sgw-docs-для-пользователя"></span>
 
 <details class="signal-video">
 <summary>Часть I. Вход в проект и права доступа к папкам · 11:31</summary>
@@ -56,7 +55,6 @@ dateCreated: 2026-12-23T08:17:49.068Z
 </details>
 
 ## DOCS для администратора проекта {#docs-admin}
-<span id="sgw-docs-для-администратора-проекта"></span>
 
 <details class="signal-video">
 <summary>Часть I. Создание проекта, добавление пользователей, права на папки и работа с файлами · 12:08</summary>
@@ -94,7 +92,6 @@ dateCreated: 2026-12-23T08:17:49.068Z
 </details>
 
 ## DOCS Disk и DOCS Mobile {#docs-apps}
-<span id="sgw-docs-disk-и-docs-mobile"></span>
 
 <details class="signal-video">
 <summary>Работа с DOCS Disk в Проводнике Windows · 1:58</summary>

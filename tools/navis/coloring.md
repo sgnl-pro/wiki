@@ -65,8 +65,7 @@ SIGNAL записывает выбранный цвет в отдельное с
 
 ![image-1688029338144.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdSHqXbQDLSfMW6928f6NOu559npKWFPx0ObrsftlQV_2m03JzfpguB7-AZh95noJznHSz0mAiB1-MByaBxbW7GuXBfS287BzwJ-mFNDfKyZaaLbKi-r27GLL_Eu9yzrohkfpxFQ-EPU1FeOnqfCw?key=frSD_mu7b1S_59XbZcG8EA)
 
-### Сбросить Цвет {#reset}
-<span id="sgw-сбросить-цвет"></span>
+### Сбросить Цвет {#sgw-сбросить-цвет}
 
 > Инструмент сбрасывает цвет элемента до значения по умолчанию. Значения параметров “UserColor”,  “Color” и “IssueColor” при этом не меняются. 
 {.is-info}

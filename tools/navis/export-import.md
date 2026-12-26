@@ -11,7 +11,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 В Navisworks можно выгружать данные модели и загружать свойства из других систем и версий модели.
 
 ## Экспорт {#export_section}
-<span id="h-1-экспорт"></span>
 
 ![export_import_main.png](/sgnl_tools_navis/export_import/export_import_main.png)
 
@@ -19,7 +18,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 > Инструмент позволяет выгрузить в Excel свойства всех элементов.
 {.is-info}
-
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Экспорт
 
@@ -46,7 +44,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 > Инструмент позволяет выгрузить в Excel все свойства из вкладки “SIGNAL” с их значениями для всех или выбранных элементов.  Например, можно экспортировать свойства SIGNAL, подкорректировать их и загрузить обратно в модель.
 {.is-info}
 
-
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Экспорт S
 
 ![image-1688031690563.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcR7WkC1WIcyRUmEDN6z6aqfFPTuYB6o_5cHe93KLutr16h0kjOooAZBsOWcKNMFVm9jKvSykTSX33eXgzoQp3cfLpXnppWEQkplM7VwXfNOMPg1tiiDoRAHD3ulT0ZrWL5w2imGggz7s1Ruk2K?key=dTJjJFsG32zncwAjgIeraw)
@@ -64,7 +61,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
   ![image-1683284919110.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfaT4kJhQISuA9mpCGsyk6D6bJu2iolSo9GCNj-O0EjnwYAS8J6ksqNpwMKJUzffPQhJkpnk933HXeXE7pEj-CoVS0IRXj2gJoG_HjX_p-Ead3MDBS5LAxYHVOUQXaV_uRO60BKvLRG6UgK9tnXuw?key=cFPg5WmNNNH9gozh3mLdew =40%x)
 {.is-warning}  
 
-
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Объемы по ПН
 
 ![image-1688032465907.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfnNaJdtH85QOjcxYRwXMpRj5lMjjIwuW5_UiHTFRY_KN_aGM7XtqMJdA4jYjZ0yF5JBD6bNbkeH3qgrbGEtPMVSjYbZ80FBWGw5nL3O4crA26cXClCY3VSTpdqn2PLVG6yHFD3kw_fB6_cLi9C?key=cFPg5WmNNNH9gozh3mLdew)
@@ -81,7 +77,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 > Инструмент позволяет выгрузить КС-2 с привязкой к внесенным в элементы работам и объемам из BIM модели.
 {.is-info}
-
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ КС-2.
 
@@ -114,7 +109,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 > Инструмент позволяет выгрузить в Excel объем видов работ, с расчетом процента по выполненным работам
 {.is-info}
 
-
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Экспорт процента
 
 ![image-1688029438856.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXckQ4UxXzWrPQgt3TU3OKBO8N38TIg3qJmAnD2pxEDtKliz8A7hw89wDn3FpB9liIb6cMjRcPdEB1A2nWkWsGXcow2ii21PqluM45djC-yvA9V5DzPpuEGtZcCLkaryIarzS_NeBVfbEmGsadcQgQ?key=wV8BOgO_ZhjQUUapWSdqAQ)
@@ -134,7 +128,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 > Инструмент позволяет выгрузить процент выполнения работ в файл XML, изначально выгруженный из Primavera.
 {.is-info}
-
 
 ***Алгоритм использования:*** экспортировав виды работ из Primavera в формате XML импортируете их в Tools for Navisworks командой “Импорт из Primavera” (см. [_Виды работ_](https://wiki.sgnl.pro/ru/tools/navis/panel#jobs)). Далее отмечаете через команды [_“Завершить/Принять”_](https://wiki.sgnl.pro/ru/tools/navis/approval) даты выполнения работ. Теперь процент выполнения работ можно загрузить в тот же самый XML с помощью данной команды "Процент Primavera". И наконец, импортировать XML файл обратно в Primavera, чтобы наблюдать процент выполнения.
 
@@ -161,7 +154,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 > Инструмент позволяет выгрузить в Excel виды работ с разбивкой на объемы и даты их выполнения. Например, производитель работ на стройплощадке может сверять свой общий журнал работ, который он ведет ежедневно в бумажном виде, с выгруженными данными из BIM модели
 {.is-info}
 
-
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Журнал работ
 
 ![image-1688032564761.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdnyoTx_0oDEj_V8k2ESlxqeu0VthnxAlXsTnrepNfNpahtOobm8ljxVqdQBGuLohnfNSlqRtTVbJFdVN9inEPvyN666KRznY53mdIiUf3DwJdECMgBVjuSHd2TCRHKuj3eh9pnzhs2H849bw0DnA?key=62pCUWyo5iGQFN3Lbl_jdA)
@@ -171,7 +163,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 ![image-1683286174401.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdrKwlsWHAumxYPAKP6QuyHmFvdEu9trGtB_5LCJRtIqC_xERajqqvJKwgMqdkd4zsKr5X9mrRIZrwslpl3LsAq9-9BX1HWQA7pK1Sb_bwxVVyYxbF3XA2Gsx4Z7RRUBeIx6XMDPwMR_Xgt3DTY?key=62pCUWyo5iGQFN3Lbl_jdA)
 
 -   Также дополнительно можно разбить по “Типу конструкции” и по “Местоположению”, указав соответствующие пары “Категория-Свойство”  
-     
 
 3\. Выгрузится Excel файл, содержащий даты выполнения работ и сами работы, разбивку по категориям и уровню, объем выполненных работ и id элементов, входящих в указанные работы.
 
@@ -180,13 +171,11 @@ dateCreated: 2025-09-21T11:51:01.935Z
 ![image-1683286182169.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfzDkHUhecVzd80_bhG3-Kgi7kLJ0uLoc8y_z12zf4CtBqCbTSYeehS0BEWmpzLY66lU7i1vgCYFr1dG68Qcbue3wGs8KkTPCBGciiCUZRMb-1NR1ZjdvIwKF-64QNTHWTH8Db54oTu9aMd45ag1Q?key=62pCUWyo5iGQFN3Lbl_jdA)
 
 ## Импорт {#import_section}
-<span id="h-2-импорт"></span>
 
 ### Импорт S {#import_s}
 
 > Инструмент позволяет загрузить в модель все свойства из вкладки “SIGNAL” с их значениями из файла Excel. Например, можно экспортировать свойства SIGNAL через команду [_“Экспорт S”_](https://wiki.sgnl.pro/ru/tools/navis/export-import#export_s), подкорректировать заполненные виды работ и загрузить обратно в модель.
 {.is-info}
-
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Импорт S
 
@@ -204,7 +193,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 > Инструмент позволяет импортировать в элементы модели процент выполнения работ из Excel. Например, его можно использовать для оценки прогресса выполнения инженерных сетей с разбивкой по этажам, квартирам или по помещениям. Это позволяет более точно контролировать прогресс работ и оценить степень завершенности проекта.
 {.is-info}
-
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Импорт процента
 
@@ -233,19 +221,16 @@ dateCreated: 2025-09-21T11:51:01.935Z
 ![image-1688029788328.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfbMj8BMK1d6LFnZ8BVbvnJYhKmLtFRTfqLuEI8AGaxqQxR3t3vgFLI0W8TUHxqsdqz1bFViVqMrs8-Ga2fegJP9QjsZkoH32vk4qMw4WjPeApLpvUJQU1JG3dlPg2nU7huikb04mRzVkEQ7-PUCg?key=HN--DieFzm94qLpYmm381Q)
 
 ## Фото360 {#photo360_section}
-<span id="h-3-фото360"></span>
 
 ### Публикация Фото360 в INSPECTION {#photo360_publish}
 
 > Инструмент позволяет загрузить в сервис INSPECTION точки обзора, сделанные в модели Navisworks, для сравнения модели с фактическим состоянием объекта строительства. Для загрузки фото необходимы права администратора в сервисе INSPECTION.
 {.is-info}
 
-
 1\. Сперва создайте точки обзора в Navisworks. Для создания точки обзора необходимо выбрать место, где Вы хотите получить панорамное фото, и расположить свой вид в этом месте.
 
 > **Внимание!** Следует выровнять вид точно по вертикали с помощью команды "Выровнять камеру по вертикали". В противном случае, если камера не будет строго параллельна полу, при публикации в INSPECTION изображение сошьется некорректно.
 {.is-warning}
-
 
 ![image-1690287893433.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdOE6P1ONM0VQ0jWuYR_xuelJCHcoBob-ozCuBn48C87IXKlTCWJhJV9woECgIVqAAjI7nbrmzrRVIi12RF1z2dWJUh7AAwZy2a6fIZKxc63Y0nVMx9Uc4rRyjkTY8Y2FmzWXnA1W6miht5laCLtQ?key=KyV5yw2WEWnh8F9TlW6UOw)
 
@@ -280,12 +265,10 @@ dateCreated: 2025-09-21T11:51:01.935Z
 > Инструмент позволяет экспортировать выбранные точки обзора как панорамное изображение, чтобы в последующем вставить его в модуль INSPECTION.
 {.is-info}
 
-
 1\. Для создания точки обзора необходимо выбрать место, где Вы хотите получить панорамное фото, и расположить свой вид в этом месте.
 
 > **Внимание!** Следует выровнять вид точно по вертикали с помощью команды "Выровнять камеру по вертикали". В противном случае, если камера не будет строго параллельна полу, при публикации в INSPECTION изображение сошьется некорректно.
 {.is-warning}
-
 
 ![image-1690287893433.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXful1WyKJ_4zN3hceUFRKoLdKy_Ih1Ed9k9LeZA0mZN6YCz7E2--eHzB4WgUuQkaL5_mLXUGkN7t81r9fuIjNwEfIac9kwklGSzZbWqc77pcpMtzvEDSKVgMDBWuYz7l8V6YNsdk_KrOPuGIdWyCQ?key=3tbzJ1qi-ZaW-pOGnn24Bg)
 
@@ -302,21 +285,17 @@ dateCreated: 2025-09-21T11:51:01.935Z
 > **Примечание:** Если на панорамном фото возникают засветы, то рекомендуется выбрать другой тип освещения.
 {.is-info}
 
-
 > **Примечание:** Разрешение панорамного фото влияет на продолжительность его выгрузки. Низкое - 5-10 секунд. Среднее - 30-60 секунд. Высокое - 3-5 минут.
 {.is-info}
-
 
 4\. Получившиеся панорамы в формате .png можно вставить в модуль INSPECTION для сравнения с фактическим состоянием на стройплощадке
 
 ![image-1683703576495.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfJEEj3VziMDqvywCvv1YiQU_-TA-_mJ0iJ0jiD4QvugyzSC01ijQ-TH2ujKS4HT8lY07reRXDF7aSJwQnUTU62Agtry39GYaCw-M5lqJLF4DC6Gydq1rGchvBeNcMYKDFXzp9woNawBa1tn1ww?key=3tbzJ1qi-ZaW-pOGnn24Bg)
 
 ## Бюджет {#budget_section}
-<span id="h-4-бюджет"></span><span id="budget"></span><span id="h-41-бюджет"></span>
 
 > Инструмент позволяет выгрузить в Excel стоимость объемов по видам работ.
 {.is-info}
-
 
 Требуется, чтобы в панели “Наборы” были созданы поисковые наборы по видам работ. Это можно сделать с помощью команды [_“Работы”_](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs) В самих видах работ должна быть заполнена “Расценка” по видам работ. ([_см. Виды работ_](https://wiki.sgnl.pro/ru/tools/navis/panel#jobs))
 
@@ -329,7 +308,6 @@ dateCreated: 2025-09-21T11:51:01.935Z
 ![image-1683726934991.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdnYHSM0Ci5JfHp4THLO2Y-rr4CmEBTsJl5eCc8f6mzRApGb5PRR-pck5Ux9e33ZOkx1mUpeQYz4G9NDzjzDqxe7p8to1510NueGiH-loQWBJNQzBnso1NxEdB4V0Mu5jGifQ8_AgGUd31vvA79vg?key=B43oNwrpJT1qIY8l9Fipkg)
 
 ## Отчет {#report_section}
-<span id="h-5-отчет"></span><span id="log"></span><span id="h-51-отчет"></span>
 
 > Инструмент позволяет сформировать отчет по выполненным видам работ с таблицей Excel и Графиком.
 {.is-info}

@@ -11,20 +11,12 @@ dateCreated: 2025-06-26T21:27:10.041Z
 В HUB можно выбрать и скачать плагины SIGNAL для Revit, Navisworks и AutoCAD, а после установки войти в свою учётную запись.
 
 1\. В HUB откройте **«Модули»** и выберите **«Плагины»** либо перейдите прямо на [страницу загрузки плагинов](https://tools.sgnl.pro/plugins).
- 
 
 ![image-1690191142768.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdLn_j-XWNbYhEiRbDg2cFfZLzrzQpuWb1Ne88BS7_dFzGbDeLKQth0tINtwv2wX2wiTwz_Ttrtyv3o3BOudqzUVkx8c09oGREiPB-uNtPSO4YpMCQoj2sx4SA4qpsTzt57fVl9lvFErt6yFZ04MQ?key=oBVR7RC984DQbpSI4d7ShA)
 
-  
- 
-
 2\. Нажмите "ВОЙТИ".  
- 
 
 ![image-1690191176905.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd85DFsXB6xe8iThedMn3WVyt6fGO3cPM6lPCTn05cNKAmhyKokuDLVG2Qv5ma-ZZ5FLUWqKZu1Q-rwEzJbZ1YpPl2fqbTS5BZbwXLl6i0j0azO7QTdXzuOHxPgHA49RYJ8Q42eFM9B5HHrYtMWHg?key=oBVR7RC984DQbpSI4d7ShA)
-
-  
- 
 
 3\. Выберите нужную программу: **Revit**, **Navisworks** или **AutoCAD**. Фильтр по программе оставит только соответствующую группу. Рядом с названием группы указаны поддерживаемые версии программы.
 
@@ -32,36 +24,19 @@ dateCreated: 2025-06-26T21:27:10.041Z
 
 Далее описаны установка и вход в плагины для Revit и Navisworks.
 
-  
- 
-
 ![image-1690191389840.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeEArfIT4sAglM6T-vdk0lrXF8oRHAkCZ32wXlvbYD-1gBjhXjUO8wSzO8928wXC0kcA7kSbJu3tEYaUIemtpj24HjTNNCM32a-5Fv3XpML8LGJEZu4-9BYrZazDZbISooGhf2eB45Ts6z9sg7-?key=oBVR7RC984DQbpSI4d7ShA)
-
-  
- 
 
 ВНИМАНИЕ: если у вас на компьютере имеются установленные плагины SIGNAL TOOLS более ранних версий, то их необходимо удалить, прежде чем устанавливать новую версию плагинов. Удаление можно произвести стандартным функционалом Windows "Установка и удаление программ".
 
-  
- 
-
 ![image-1667241252594.jpg](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcyYdoe_v2koJaJqP1I9MUm_ktb4u2DHyav07juO8P6lQlY9-iu1MFhg43yUJ6C8ixTv1tmsdnyhf8sTxbTfwYfZAvJjEVJrE3l8N9bx2oLxHTBn20jnpH8KeD5dtZ9kq3h_ROWcMRp84WPzAUm1Q?key=oBVR7RC984DQbpSI4d7ShA)
 
-  
- 
-
 4\. Перед запуском установщика установите ту программу Autodesk, для которой скачан плагин. Поддерживаемые версии перечислены в соответствующей группе на странице загрузки.
- 
 
 -   Запустите скачанные файлы двойным кликом, ознакомьтесь с Лицензионным соглашением, подтвердите свое согласие и нажмите «Далее», затем «Готово».
-     
 
 ![image-1666257939947.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfD-IarJtXYWXcnVJIk9g1jB11_ktpsx6i_lox7RQChVd3Xz3Tj3kRoykxfIGevJ1mRx5RlMbpJ5Q80R6c0PLLdR5yPs4d5-HlVbMRjkmtKUeWhmyqV6JiqNxeGaoicGKtb0IMWGr3NeWOnumY1?key=oBVR7RC984DQbpSI4d7ShA)
 
 ![image-1666257947957.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfulFAUeIwVFQNhVY0jI_S7M6B0oGb6nfhsBvC3rkc_nrJMuryDaPYIDZahPWEc2bBgkb8RqvmQ5V7NAIWabq6jMNV6b9o1FZIVpfWlfE7EB8_rjpIYoAQ6HK8Oc9E1uQ72LXsE5f0aFYtEstas_A?key=oBVR7RC984DQbpSI4d7ShA)
-
-  
- 
 
 5\. После установки, на верхней панели управления ПО, появятся две вкладки: «SIGNAL» и «SIGNAL PRO».
 

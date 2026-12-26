@@ -13,7 +13,6 @@ dateCreated: 2025-09-19T11:49:12.639Z
 **Доступ** Все пользователи проекта, включая администратора. Интерфейс для просмотра — pb.sgnl.pro.
 
 ## Фотографии {#photos}
-<span id="h-1-фотографии"></span>
 
 ### Просмотр фотографий {#view}
 
@@ -40,7 +39,6 @@ dateCreated: 2025-09-19T11:49:12.639Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeVKJqe2jsU9rJLw4ffeW2pxQ1ttVbWGo2nWTPHi-pfNgSjfUHer5SfBO8u_9Oq6MYN3PsPwlRo6i-wIlaL9eruf_-kQ7Xt-KqFsEVDN50j6AFvDJ3qqsx3y90O7rIuGi4?key=DWGZxmmaNZoCcEbYj-xKaPm8)
 
 ## Комментарии {#feedback}
-<span id="h-2-комментарии"></span>
 
 ### Комментарии к фото {#comments}
 

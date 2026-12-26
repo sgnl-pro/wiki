@@ -10,9 +10,7 @@ dateCreated: 2025-09-18T13:42:30.202Z
 
 На карточках группы 90 можно показывать данные внешних сервисов, добавлять ссылки на файлы и размещать видео.
 
-## 90_Интеграция {#caed-90}
-
-<span id="card-90"></span>
+## 90_Интеграция {#card-90}
 
 Карточка встраивает страницу внешнего сайта в отчёт DASHBOARD. Страница отобразится, если сайт разрешает открывать её во встроенном окне.
 
@@ -54,9 +52,7 @@ dateCreated: 2025-09-18T13:42:30.202Z
 
 ![image-1676897607383.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf27gX0RDQd1FKwXev6lQPfzkUNedbg1PGnSi9gLh5t6uUivpCf_6BaY4V1KYudHBew3jP7VxeFUpOOGw4bwcd6zg8dl2sfonOxdnlhR8D6Vx_IvbUSp86Wz9_n8s5dtSSMJvvUm7VAsnRaQotbeg?key=iC3W1voxO311Wzy3rWDR3Q)
 
-## 93_Интеграция с Техзор {#cards-93}
-
-<span id="card-93"></span>
+## 93_Интеграция с Техзор {#card-93}
 
 Карточка строит график количества замечаний Техзора по статусам и датам на основе JSON-файла, загруженного в DOCS.
 

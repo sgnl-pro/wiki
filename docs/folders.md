@@ -11,7 +11,6 @@ dateCreated: 2025-09-09T09:17:01.781Z
 В разделе «Документы» можно загружать файлы, работать с версиями, управлять папками и настраивать права доступа.
 
 ## Добавление файлов {#addingFiles}
-<span id="h-1-добавление-файлов"></span>
 
 ### Загрузка файлов {#uploadings}
 
@@ -110,7 +109,7 @@ dateCreated: 2025-09-09T09:17:01.781Z
 
 При перемещении файла между папками с одним и тем же атрибутом типа **«Список»** значение атрибута переносится вместе с файлом.
 
-##### Блокировка файлов {#file-lock}
+#### Блокировка файлов {#file-lock}
 
 Чтобы защитить файл от изменений, откройте его контекстное меню и нажмите **«Заблокировать»**. Команда доступна с правом **«Редактирование»** на папку. Можно заблокировать несколько файлов одновременно, если каждый из них свободен. Если файл открыт для редактирования в Collabora, дождитесь окончания сессии. По значку замка видно, кто и когда заблокировал файл.
 
@@ -121,7 +120,6 @@ dateCreated: 2025-09-09T09:17:01.781Z
 </p>
 
 ## Подписание документов {#signing}
-<span id="h-2-подписание-документов"></span>
 
 ### Подписание ЭЦП {#crypto_pro}
 
@@ -167,7 +165,6 @@ dateCreated: 2025-09-09T09:17:01.781Z
 ![faximile_finish.png](/sgnl_docs/docs_documents/faximile_finish.png)  
 
 ## Фильтрация {#filters}
-<span id="h-3-фильтрация"></span>
 
 <details class="signal-video">
 <summary>Видео. Фильтры, поля и атрибуты · 12:34</summary>
@@ -191,7 +188,6 @@ dateCreated: 2025-09-09T09:17:01.781Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeSvKFz2UUSpqY4Fse4Owgit-POdvXcBT_KL78IUV2BK44prCTCv0wcohxuj0UUbcdAYPX5jmVeBQ1yiWU8_9n88RLC8702pnf3h6PVpqp5aqiJcOpLqpwoqIdgN0dTLpJxhUBN-BDxezv_IU83TA?key=Vis5mNfFGhcjlsBry-oKGw =70%x)
 
 ## Экспорт данных о файлах {#export}
-<span id="h-4-экспорт-данных-о-файлах"></span>
 
 В SIGNAL DOCS можно экспортировать данные о всех файлах в проекте. Полученные данные можно использовать в аналитических целях.
 
@@ -208,7 +204,6 @@ dateCreated: 2025-09-09T09:17:01.781Z
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhSwUMPiVcWkJcWpEdkky2Yx6j5pDWNlK1-gIiWQtjiLjE5N5bHlrTwweNxR0zzyQWdk0U2Bl8IGd_HFwDrsF1mJiqwx-725yCwWDFlC71NUj87UYQvLpNitdvr59TFJM?key=3A7uOwmP0D1pvIhJPefBkZc9 =70%x)
 
 ## Администрирование {#admin}
-<span id="h-5-администрирование-админ"></span>
 
 > Описанные здесь функции доступны только **Администратору проекта**
 > {.is-warning}  
