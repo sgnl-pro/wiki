@@ -23,7 +23,7 @@ dateCreated: 2025-09-21T13:04:35.671Z
 ![image-1683718177582.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdXduX1_q8X-Quf44FSif-qJgDlbGFy_6sN0emgZylR2rpbbtIeh42ZLjyeMwG0VuDMqOo2YwCe_xe5Gc4Ce8ILsMkViM98RDjXCBe9gqSAMSinUhUCqBo0SuJYEIUj53984cwxxOMGqx1ElK1z?key=_8pwR1JvEne1qpW3eVJzug)
 
 -   Войдите под Вашей учетной записью
--   Укажите название стадии, на которое будет меняться значение параметра “Стадия возведения” при использовании инструмента [_Переключить стадию_](https://wiki.sgnl.pro/app/page/191rwcm_mKUNUugRvJ3k21Oz0lP0Gij_G1LPvRq-KNP8). По умолчанию - Выполнено
+-   Укажите название стадии, на которое будет меняться значение параметра “Стадия возведения” при использовании инструмента [_Переключить стадию_](/tools/revit/attachments#sgw-переключить-стадию). По умолчанию - Выполнено
 
 > ***Примечание***: Название стадии должно быть также указано в Управление ➤ Стадии
 {.is-info}
@@ -39,7 +39,7 @@ dateCreated: 2025-09-21T13:04:35.671Z
 
 ![image-1683718228806.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdCLYHCXUxfrmZ7HnIN8T5-i7OmXcoNC8j8lfK0teHgMtOLx_rY44B_NpH-te9eWpQ2BmcquV2V-p66nu5YKgBO_MuKqpRpArxjN2G_YmUPrzNpoSqXA_7Gb_k4iPkSnR6r3dSTiGWpwcgKbl4vmQ?key=yMtBchPAhjkxe8SwdOcE_A)
 
--   При использовании команд [_Завершить/Принять/Запланировать_](https://wiki.sgnl.pro/app/page/1F_NQGrCyKvBs3TK006Kjjpemo_sPDwrdym1S8PKnCbc) записывает значение в параметр “S Color”
+-   При использовании команд [_Завершить/Принять/Запланировать_](/tools/revit/acceptance#завершить-принять-запланировать) записывает значение в параметр “S Color”
 
 ## Количественное свойство {#calculation}
 

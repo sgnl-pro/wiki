@@ -60,7 +60,7 @@ _Способ 2. - Импорт укрупненных работ_
 
 ### Создание детализированных работ
 
-> Данные работы создаются в видах работ (см. [_Виды работ_](https://wiki.sgnl.pro/app/page/1dhz_RYu3DczaEesG4yRQP9sK60FLyuz8SEMJI7nmX-w)[_)_](https://wiki.sgnl.pro/link/127#bkmrk-work-type). На основе этих работ будет построен сетевой график, по которому в свою очередь будет построена диаграмма Ганта. Для возможности визуализации построения модели, а также для просмотра объема работ требуется указать условия создания для данных видов работ (см. [_Условия создания видов работ_](https://wiki.sgnl.pro/app/page/1dhz_RYu3DczaEesG4yRQP9sK60FLyuz8SEMJI7nmX-w))
+> Данные работы создаются в видах работ (см. [_Виды работ_](/tools/navis/panel#виды-работ)). На основе этих работ будет построен сетевой график, по которому в свою очередь будет построена диаграмма Ганта. Для возможности визуализации построения модели, а также для просмотра объема работ требуется указать условия создания для данных видов работ (см. [_Условия создания видов работ_](/tools/navis/panel#виды-работ))
 {.is-info}
 
 ### Календарь
@@ -78,7 +78,7 @@ _Способ 2. - Импорт укрупненных работ_
 > Визуализация - это инструмент, который используется для создания временных линий, которые отображают последовательность возведения строительного объекта. Он позволяет пользователям визуализировать и анализировать изменения, происходящие в проекте на протяжении определенного периода времени.
 {.is-info}
 
-Предварительно требуется создать поисковые наборы видов работ с помощью команды [_“Работы”_](https://wiki.sgnl.pro/app/page/1-B8HMIqIDN4CnwWo3yZXYVBYlf7Lq4anPwmk5eLtGXw).
+Предварительно требуется создать поисковые наборы видов работ с помощью команды [_“Работы”_](/tools/navis/search-sets#jobs).
 
 1\. Нажмите “Визуализация” и в открывшемся окне отметьте галочками работы, которые вы хотите визуализировать. Затем нажмите “Принять”.
 
@@ -241,13 +241,13 @@ _Способ 2. - Импорт укрупненных работ_
 > Инструмент создает поисковые наборы Planned по планируемым датам завершения работ, благодаря чему данную модель можно подгрузить в карточки “План-Факт” модуля DASHBOARD как модель с плановыми работами.
 {.is-info}
 
-Предварительно требуется создать поисковые наборы видов работ с помощью команды [_“Работы”_](https://wiki.sgnl.pro/app/page/1-B8HMIqIDN4CnwWo3yZXYVBYlf7Lq4anPwmk5eLtGXw)
+Предварительно требуется создать поисковые наборы видов работ с помощью команды [_“Работы”_](/tools/navis/search-sets#jobs)
 
 1\. Нажмите “Создать ПН”
 
 ![image-1690894185752.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdqBKZY_t_OB93QATekiHRsmfxl9ktpdk0LW02SNVrI84keCZ6UMZKiNjVLa2XndVuLtRH2oHM7Ne0MX7Req1SrtE_1EFRvDV85cYBpgXfbmCjik045VzkTH3oPXwj7gSnBGMG8ElLtgb1hsHal3A?key=cARGhuBZ11N3r9azo6cjFA)
 
-2\. В элементах во вкладке “SIGNAL” будет создано свойство Planned. По этому свойству в панели “Наборы” будут созданы соответствующие поисковые наборы с плановыми датами. Данную модель можно будет использовать как плановую модель для карточек [_“План-Факт”_](https://wiki.sgnl.pro/books/32-dashboard) модуля DASHBOARD
+2\. В элементах во вкладке “SIGNAL” будет создано свойство Planned. По этому свойству в панели “Наборы” будут созданы соответствующие поисковые наборы с плановыми датами. Данную модель можно будет использовать как плановую модель для карточек [_“План-Факт”_](/dash/cards-50#model-properties) модуля DASHBOARD
 
 ![image-1690894475789.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeiy2iNgTXxZ7TaSauRFM7KL51QLg5DCMKHXUqeJ32OvOJNo0io4R9_QABvqlcRHr4kl6j6rx3nR4adG8kcTR1HVKfdATXKu4SQQw95A1nxajHtY9VmewXPPzjrbn_5yw0jLLLmtNXZaPi2zrrH4Q?key=cARGhuBZ11N3r9azo6cjFA)
 
@@ -269,14 +269,14 @@ _Способ 2. - Импорт укрупненных работ_
 ![image-1684853379671.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfBh0CJIx1p18JBPcfRe3RNyWCM-T6Rrd9kNNT4KEAFWMvDCxvhwxm-OSb3qOZ_UjtSOvY5UtW7VND5ubRdDr54lLjVfQ-A-u9D0uXDoMxrgablYKYLCq-M_vIbieo4QQG_19h0wiFbEkGMWX_3qw?key=WNZdJUhNIG01jsxJqayPXg)
 
 -   В столбце A укажите позицию документа в таблице, например, 1,2,3 и т.д.
--   В столбце B укажите путь к файлу или папке. Можно указать как полный путь, так и путь после корневой папки, указанной в [_Настройках Документов_](https://wiki.sgnl.pro/app/page/1ZiqzZQDduXanSaQ7i9MH_mfoefjEa6NqJw1AJyZ3DtY)
+-   В столбце B укажите путь к файлу или папке. Можно указать как полный путь, так и путь после корневой папки, указанной в [_Настройках Документов_](/tools/navis/settings#documents)
 -   Начиная со столбца C в строке 1 перечислите свойства в виде пары “Категория-свойство”, по которым плагин сможет определить элементы, к которым требуется прикрепить документы.
 
 ![image-1684853390494.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf8KEUmqHtMNelFqeqqkL2e066ifHlcgtHVUtU9dowPoocQMigfFOdAs_Azn5fPqK2QEF9iQTtTH8nLmciOwTk9pzhWDGFjP2VnfoH0zPJJs6OnmOO6uSXyvHcJX21Pox1t8rlc9I58iYjeOvXoHA?key=WNZdJUhNIG01jsxJqayPXg)
 
 -   На пересечениях путей и свойств заполните ячейки значениями перечисленных в предыдущем пункте свойств. Несколько заполненных свойств для одного пути задаются через оператор “И”.
 
-3\. Документы, указанные в реестре прикрепятся к элементам. Прикрепленные документы можно увидеть в панели SIGNAL в [_вкладке Документы_](https://wiki.sgnl.pro/app/page/1PEhiiFt2_X1mrHvdea1OCWkeOW_jqHt9_zLsGYB52aI) или в свойствах элемента в вкладке SIGNAL.
+3\. Документы, указанные в реестре прикрепятся к элементам. Прикрепленные документы можно увидеть в панели SIGNAL на вкладке Документы или в свойствах элемента на вкладке SIGNAL. См. [вложения в панели SIGNAL](/tools/navis/panel#attachments).
 
 ![image-1684853409359.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXexUWtplkg4rLv9El_Qyc7U6VJXQlcdv-ymNSLSU2dNS_34W5WauaVRg6DmjUKmE-xUpGcAkuqp65pzsP-GRvesRd5fuiR8KmHnn220_ARpzmNWXP-ayR9mRhAt8MHyXbDonecfzjGeSCsObp3GSA?key=WNZdJUhNIG01jsxJqayPXg)
 

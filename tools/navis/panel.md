@@ -85,7 +85,7 @@ W2.1.1 - означает, что вид работ должен быть соз
 
 ## Избранные свойства {#fav_attributes}
 
-Данная настройка собирает в одном месте избранные свойства, которые помогают в создании условий для видов работ и могут быть выгружены в [BIM-Link]() для упрощения поиска только необходимых свойств.
+Данная настройка собирает в одном месте избранные свойства, которые помогают в создании условий для видов работ и могут быть выгружены в BIM-Link для упрощения поиска только необходимых свойств.
 
 ![image-1684403381860.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeG5XgAlqrvemXV7wOhoSTkE2KRezYBv-7AyajHhAtNIFBHhlPhT2x9PzN_fciGgbZTiJSfEgfIcNwGAFH0fpqRoA1BrWh9xT3J9YLNH--Pb7m0QzbkN_CB2UFgnsf6YJ-hO8zzWkzJRxadJyh6?key=TD6yNyO8q0mQqb8xM9spyA)
 
