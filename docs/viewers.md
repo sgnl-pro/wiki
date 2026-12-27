@@ -59,15 +59,15 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 
 ## CAD {#viewer-cad}
 
-### Просмотр BIM-моделей {#bim}
-
 <details class="signal-video">
 <summary>Видео. Просмотр и сборка BIM-моделей · 13:30</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
 
 </details>
-  
+
+### Просмотр BIM-моделей {#bim}
+
 > Среда общих данных SIGNAL DOCS поддерживает работу с цифровыми информационными моделями прямо в браузере вашего устройства. Просматривайте свойства элементов, комментируйте модели, а также сравнивайте их версии.
 {.is-info}  
 
@@ -175,13 +175,6 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 
 ### Сборки BIM-моделей {#assemblies}
 
-<details class="signal-video">
-<summary>Видео. Просмотр и сборка BIM-моделей · 13:30</summary>
-
-[Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
-
-</details>
-  
 В SIGNAL DOCS есть возможность собрать сводную модель проекта. Со сводной моделью также доступны инструменты замечаний и все стандартные инструменты просмотра BIM-моделей.
 
 Для создания сборки нажмите “+” и выберите “Сборка”
@@ -210,13 +203,6 @@ SIGNAL поддерживает форматы файлов Microsoft Office в 
 
 ### Сравнение BIM-моделей {#modelCompare}
 
-<details class="signal-video">
-<summary>Видео. Просмотр и сборка BIM-моделей · 13:30</summary>
-
-[Открыть на RUTUBE](https://rutube.ru/video/f39934525e1ec6c4ac2b8e79101c6c75/) · [Telegram](https://t.me/signal_docs/316)
-
-</details>
-  
 Для перехода в режим сравнения нажмите 
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcwNlc7fxVs3g4s_Lk4l9FQQpIRciBeJsutaMb_SXENQvAsPhPbf849c2Yz6sXV_ymaSSLEgjAZUVMUOK1-61jw_g942f4WvP0LJzRIZ5W3GzfZ2AI5LurZwkI3jXpJmM-c7H9DYfZZ7z7fvxMZFg?key=KHpy2DnF1z7IiMGX0Lup-A )
@@ -306,15 +292,16 @@ SIGNAL DOCS имеет возможность работы с облаками �
 
 ## PDF {#viewer-pdf}
 
-### Просмотр PDF {#pdf}
-
-При работе с инструментом пометок рисуйте левой кнопкой мыши. Чтобы передвинуть лист, зажмите среднюю кнопку и перетащите его. После перемещения можно продолжить рисовать тем же инструментом.
 <details class="signal-video">
 <summary>Видео. Просмотр и сравнение PDF · 12:57</summary>
 
 [Открыть на RUTUBE](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) · [Telegram](https://t.me/signal_docs/284) · [YouTube](https://youtu.be/APrrvpOYETM) · [VK](https://vkvideo.ru/video-223002264_456239070)
 
 </details>
+
+### Просмотр PDF {#pdf}
+
+При работе с инструментом пометок рисуйте левой кнопкой мыши. Чтобы передвинуть лист, зажмите среднюю кнопку и перетащите его. После перемещения можно продолжить рисовать тем же инструментом.
 
 > Наведитесь на инструмент, чтобы увидеть подсказку
 {.is-info}
@@ -404,13 +391,6 @@ SIGNAL DOCS имеет возможность работы с облаками �
 
 ### Сравнение PDF {#drawingCompare}
 
-<details class="signal-video">
-<summary>Видео. Просмотр и сравнение PDF · 12:57</summary>
-
-[Открыть на RUTUBE](https://rutube.ru/video/6c121c69bdea591e00e8cee06e5cbdc1/) · [Telegram](https://t.me/signal_docs/284) · [YouTube](https://youtu.be/APrrvpOYETM) · [VK](https://vkvideo.ru/video-223002264_456239070)
-
-</details>
-  
 Для перехода в режим сравнения нажмите
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeyLYyjLgDSRyeb5q-aOvc5Qfha8qy7ca5xhnurAPA7lA6xhWUmqmCOiiRKrYTL2d8THumxDax0qD_CTkvH6DsGUY4F1j9VKzjWDT-P1V3KpYT7CCYY9yM7-i3ZGCrZlDN3R4HyL422kT9rcXe2-w?key=G5mC2kC-3FTUbBlnmOZq9Q )

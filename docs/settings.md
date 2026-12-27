@@ -217,13 +217,6 @@ dateCreated: 2025-09-09T08:02:36.643Z
 
 ## Доверенности {#powerOfAttorney}
 
-<details class="signal-video">
-<summary>Видео. Сервисы, уведомления, доверенности и шаблоны проектов · 8:18</summary>
-
-[Открыть на RUTUBE](https://rutube.ru/video/da44a5f3ead58f1d37c4e7bba841833b/) · [Telegram](https://t.me/signal_docs/231) · [YouTube](https://youtu.be/sisd758B0tM) · [VK](https://vk.com/video-223002264_456239046)
-
-</details>
-  
   Для юридической значимости ЭЦП в SIGNAL DOCS есть возможность подкрепить машиночитаемые доверенности (МЧД) - это электронный документ в формате XML, который юридически подтверждает полномочия сотрудника действовать от имени организации.
   Прикрепленные доверенности будут скачиваться вместе с подписанным ЭЦП документом
   ![powerofattorney_main.png](/sgnl_docs/powerofattorney_main.png)
