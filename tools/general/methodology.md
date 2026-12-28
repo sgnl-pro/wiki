@@ -108,35 +108,35 @@ dateCreated: 2025-09-22T09:48:13.808Z
 
 ### Создание захваток {#sgw-создание-захваток}
 
-**1\. Создание элементов редактируемой геометрии**
+**Создание элементов редактируемой геометрии**
 
 Если у Вас есть какие-то элементы, фиксация выполнения которых происходит поэтапно, их необходимо конвертировать в редактируемую геометрию.
 
-1.  На виде 2. Создание строительной модели элементы делят на захватки. Выберите элемент-Создание-Разделить части
+1. На виде 2. Создание строительной модели элементы делят на захватки. Выберите элемент-Создание-Разделить части
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcEuiXT4ux8lWlvWobdKRAEFkKeSP6kTXTzSJTAVedTyaSUagCe7zajTAonTyyN2IehMLCYWrI6SPY987vqkDTHZdq9kJa5T2rLoftLzKF3kes6R7ospcLDcubZ_xD8unFgfV6LOiRhW8JX_kq7?key=C1Q208mvu67IIZhzUVfjzQ)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcEuiXT4ux8lWlvWobdKRAEFkKeSP6kTXTzSJTAVedTyaSUagCe7zajTAonTyyN2IehMLCYWrI6SPY987vqkDTHZdq9kJa5T2rLoftLzKF3kes6R7ospcLDcubZ_xD8unFgfV6LOiRhW8JX_kq7?key=C1Q208mvu67IIZhzUVfjzQ)
 
-Редактировать эскиз:
+   Редактировать эскиз:
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeuU6mELVy3PF6ImkxnpKYuraeJOTw7jxSD2ZxzJZ9LY94xaP9o83jNpqc7FhSr7d4611pmnLvNqShi1oIdfhJmm_enTqccO1PZNWLsVpGHBiDR4dahflVnWF5jLjU18WdmBQB1DAoLwYajbnnn?key=C1Q208mvu67IIZhzUVfjzQ)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeuU6mELVy3PF6ImkxnpKYuraeJOTw7jxSD2ZxzJZ9LY94xaP9o83jNpqc7FhSr7d4611pmnLvNqShi1oIdfhJmm_enTqccO1PZNWLsVpGHBiDR4dahflVnWF5jLjU18WdmBQB1DAoLwYajbnnn?key=C1Q208mvu67IIZhzUVfjzQ)
 
-Задать плоскость, в которой будет проводиться линия разделения
+   Задать плоскость, в которой будет проводиться линия разделения
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd8fMr1uJeKglWhJQ5raXy0Y3ASVDdmhFuJifVjOKBw0E8KfJXVqDtIAHeZAivVPc2Ppd4-S19z_tGaRqP55R2y3Q9FZCdTYmXMGwoMaMpQ6PoRoPCAw345GojI4zom_N7kxMAGAmfIgQJtZGdz?key=C1Q208mvu67IIZhzUVfjzQ)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd8fMr1uJeKglWhJQ5raXy0Y3ASVDdmhFuJifVjOKBw0E8KfJXVqDtIAHeZAivVPc2Ppd4-S19z_tGaRqP55R2y3Q9FZCdTYmXMGwoMaMpQ6PoRoPCAw345GojI4zom_N7kxMAGAmfIgQJtZGdz?key=C1Q208mvu67IIZhzUVfjzQ)
 
-Щелкнуть по плоскости элемента, затем выбрать инструмент и провести линию разделения.
+   Щелкнуть по плоскости элемента, затем выбрать инструмент и провести линию разделения.
 
-После этого нажать 2 раза на
+   После этого нажать 2 раза на
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfRVNoYbXNtnz3Scwsjlo5gxeF6Q-rqZaxMGZWHiurowuNAG8_zurodyTiz64IIMEz96md_FdX-RSme9fvzh3ThIQH9ByydYTm7YTwRAI9XnXjmKtVjwQwh4u2RsjQNwlFTZdgoUN-oMpv5nLLa?key=C1Q208mvu67IIZhzUVfjzQ)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfRVNoYbXNtnz3Scwsjlo5gxeF6Q-rqZaxMGZWHiurowuNAG8_zurodyTiz64IIMEz96md_FdX-RSme9fvzh3ThIQH9ByydYTm7YTwRAI9XnXjmKtVjwQwh4u2RsjQNwlFTZdgoUN-oMpv5nLLa?key=C1Q208mvu67IIZhzUVfjzQ)
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdJ3tZEUq7jzKH18BUvcOjrY9VzbYnFsuNmgJKHpBZ9ctVZdGiaYqkEqm08LQ5Pi9Kjpj5WkGOupZGPRJhKugGnpHsmaFddSFqbXfghsSO3TpaayofCDDRBgE7QXecksKE9hAVrUZKs4yaJZTiitQ?key=C1Q208mvu67IIZhzUVfjzQ)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdJ3tZEUq7jzKH18BUvcOjrY9VzbYnFsuNmgJKHpBZ9ctVZdGiaYqkEqm08LQ5Pi9Kjpj5WkGOupZGPRJhKugGnpHsmaFddSFqbXfghsSO3TpaayofCDDRBgE7QXecksKE9hAVrUZKs4yaJZTiitQ?key=C1Q208mvu67IIZhzUVfjzQ)
 
-1.  Выполненные элементы необходимо выбрать и сменить стадию на выполнено
+1. Выполненные элементы необходимо выбрать и сменить стадию на выполнено
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeZ5pkLY72pnj6dKmnM5eQEVWOiLD1CCF-AnaPVXR0ERqp4ZMnu-DVu14f_GkOvt-JnS7Ko0r48_Y0wYRHo1nw5GLimmQAAhC-xnZcjIRzggBH3aW7AxWv8E4yXyaKxid_LXviEADwg9OMWvnSaQA?key=C1Q208mvu67IIZhzUVfjzQ)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeZ5pkLY72pnj6dKmnM5eQEVWOiLD1CCF-AnaPVXR0ERqp4ZMnu-DVu14f_GkOvt-JnS7Ko0r48_Y0wYRHo1nw5GLimmQAAhC-xnZcjIRzggBH3aW7AxWv8E4yXyaKxid_LXviEADwg9OMWvnSaQA?key=C1Q208mvu67IIZhzUVfjzQ)
 
-1.  После внесения всех изменений в модель, открыть вид 3. Строительная модель.
+1. После внесения всех изменений в модель, открыть вид 3. Строительная модель.
 
 ### Присвоение статусов элементам модели {#sgw-присвоение-статусов-элементам-модели}
 
@@ -215,32 +215,32 @@ dateCreated: 2025-09-22T09:48:13.808Z
 
 ## Заполнение плановых дат {#sgw-заполнение-плановых-дат}
 
-1.  Создать виды работ с условиями привязки элементов. Удобнее воспользоваться Excel.
+1. Создать виды работ с условиями привязки элементов. Удобнее воспользоваться Excel.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdx3td1rxnAgSLnEQworIFP0JNjHO6CVpVaR115iXVE7WGNZY6iUVxy1XjIcI_FBqI_zkdzNw78zN3wE2QYCGZoU-a9CC3QQM5oJw9arpFhFDfoNUzu9wb0tXHbdVXtNeOAO3RhHg2HjJQ4zIpsZw?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdx3td1rxnAgSLnEQworIFP0JNjHO6CVpVaR115iXVE7WGNZY6iUVxy1XjIcI_FBqI_zkdzNw78zN3wE2QYCGZoU-a9CC3QQM5oJw9arpFhFDfoNUzu9wb0tXHbdVXtNeOAO3RhHg2HjJQ4zIpsZw?key=VU-jmFupEyGGoQhQjXGxCw)
 
-1.  Создать поисковые наборы по видам работ.
+1. Создать поисковые наборы по видам работ.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfR5-lVuFry2-BNd6OU2KPeecmML4KDT-Swrn7u-HrwpxKTrHWt9nC2tCAV-EB4Pxklh_-lsL9bplLQrnwKSspnm3Bt4RY2QphKfP9uuOLcyyhc6CYZFDL147cMfxOSXDqClQHTsjz5DEJy9MQVgg?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfR5-lVuFry2-BNd6OU2KPeecmML4KDT-Swrn7u-HrwpxKTrHWt9nC2tCAV-EB4Pxklh_-lsL9bplLQrnwKSspnm3Bt4RY2QphKfP9uuOLcyyhc6CYZFDL147cMfxOSXDqClQHTsjz5DEJy9MQVgg?key=VU-jmFupEyGGoQhQjXGxCw)
 
-1.  Выбрать команду “График работ”
+1. Выбрать команду “График работ”
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfQA8LPm22qMWPWOMetV0USKDicj6um27TZWab2thki6EwzN9iQN3O1uktUeiaOW3gKCF8gGvx8ZUE6ZSsAdLf3S3lApbRhOUZ2ssvL_eZKgHOaOgzzoE7ADYLZSMZQ4vzE40VHDHmuen2Xk8h1?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfQA8LPm22qMWPWOMetV0USKDicj6um27TZWab2thki6EwzN9iQN3O1uktUeiaOW3gKCF8gGvx8ZUE6ZSsAdLf3S3lApbRhOUZ2ssvL_eZKgHOaOgzzoE7ADYLZSMZQ4vzE40VHDHmuen2Xk8h1?key=VU-jmFupEyGGoQhQjXGxCw)
 
-1.  Внести дату окончания и дату завершения работ в график
+1. Внести дату окончания и дату завершения работ в график
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeg1qCf5psTPBLbERukgdN1G_um5pkhO4-dngo7vLpis-0dfxK7Kn3r-wpZITfg0Yznnqa5GgmVO3cvOCzgLuQlAVXHieKzujpsSszr6XbZJ8uZ3Bm5Q_k1G_hUDMxzQm7SRuomZnEIRNNgYQ_8?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeg1qCf5psTPBLbERukgdN1G_um5pkhO4-dngo7vLpis-0dfxK7Kn3r-wpZITfg0Yznnqa5GgmVO3cvOCzgLuQlAVXHieKzujpsSszr6XbZJ8uZ3Bm5Q_k1G_hUDMxzQm7SRuomZnEIRNNgYQ_8?key=VU-jmFupEyGGoQhQjXGxCw)
 
-Либо воспользоваться “Сетевой график”, а затем перенести информацию из него в календарный график.
+   Либо воспользоваться “Сетевой график”, а затем перенести информацию из него в календарный график.
 
-Инструкция по работе с графиком доступна по ссылке.
+   Инструкция по работе с графиком доступна по ссылке.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdTVxspy16rcdUVvBb9tCq76EknDrnAtbv_o9FD2FmJj6YeX1Hwq7vUesRXuW8O8Is0uJooxCHNZ1YeILLL2tEATCMz0wmwhFiBsplB0GZ4zznfTfSlYTzLg_3ZVkSGMaImQW8R7GrE13VktFvbqQ?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdTVxspy16rcdUVvBb9tCq76EknDrnAtbv_o9FD2FmJj6YeX1Hwq7vUesRXuW8O8Is0uJooxCHNZ1YeILLL2tEATCMz0wmwhFiBsplB0GZ4zznfTfSlYTzLg_3ZVkSGMaImQW8R7GrE13VktFvbqQ?key=VU-jmFupEyGGoQhQjXGxCw)
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdQ3BvN86nUxHQgifdElP_2HVnMQi05syUYpEaItnMXtC31_QFuPZn4S6mwqL3Qkpq14AXDD_CPN6elvmwqrf98JH-_V_HFgfk-8kn2e8ouMdgzf_Q1WPLvzcFu5SU0hV1Y3HL5i0MNSzcg5FRM?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdQ3BvN86nUxHQgifdElP_2HVnMQi05syUYpEaItnMXtC31_QFuPZn4S6mwqL3Qkpq14AXDD_CPN6elvmwqrf98JH-_V_HFgfk-8kn2e8ouMdgzf_Q1WPLvzcFu5SU0hV1Y3HL5i0MNSzcg5FRM?key=VU-jmFupEyGGoQhQjXGxCw)
 
-1.  Для внесения плановых дат завершения в конструкции нажать “Создать ПН”
+1. Для внесения плановых дат завершения в конструкции нажать “Создать ПН”
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcvE37NHRo4-TJx5hhst3366vm6jkGiPMM_4UT_GiihKMdiOTTZzwHp--uPX5WxrRDUMF7usYlSrIXQn3p4q6n5-UDw4ue1X1dg4tOPiNQderv32x94Ilo9XY-8phsF6qYvbRqLJGO9hAigGe3zzg?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcvE37NHRo4-TJx5hhst3366vm6jkGiPMM_4UT_GiihKMdiOTTZzwHp--uPX5WxrRDUMF7usYlSrIXQn3p4q6n5-UDw4ue1X1dg4tOPiNQderv32x94Ilo9XY-8phsF6qYvbRqLJGO9hAigGe3zzg?key=VU-jmFupEyGGoQhQjXGxCw)
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdjDITwucn8kmkxPNTvCdkCOKeFX6GaozIyGQmRWHCRevc143-c6NuISww2dJ-IH3jqgDXqWYcql3IRPP7NpTfdmco4XFk6qOeqDsHPUgj8ecwz8Qyz5Ibn-WvlQ8VmlxSC9olzPpwD0D3Hczr74Q?key=VU-jmFupEyGGoQhQjXGxCw)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdjDITwucn8kmkxPNTvCdkCOKeFX6GaozIyGQmRWHCRevc143-c6NuISww2dJ-IH3jqgDXqWYcql3IRPP7NpTfdmco4XFk6qOeqDsHPUgj8ecwz8Qyz5Ibn-WvlQ8VmlxSC9olzPpwD0D3Hczr74Q?key=VU-jmFupEyGGoQhQjXGxCw)

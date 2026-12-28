@@ -173,91 +173,91 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 Первым шагом является загрузка Minio. Мы будем использовать Ubuntu Server 22.04.
 
-1.1. Скачайте и установите пакет MinIO с сайта **https://min.io/docs/minio/linux/index.html**
+Скачайте и установите пакет MinIO с сайта **https://min.io/docs/minio/linux/index.html**
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdUeVOm7e1YJItqH3Q3KiAYMYU0DflJ7fclJMyHwqwqT9GIbuDKPflfO2xJq_WN0PHr-ODS-0qr65zMeVcZ_Oc6DnPeRD4tNpqtfaKBB9iUF_lwfpLBtzxqQgbZJ0Z6HlgRGUdrJm6JLRp3f2Dkmg?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
 ### Создание службы и запуск MinIO {#start_create_minIO}
 
-2.1. Создадим пользователя, от имени которого будет запускать службу приложения:
+1. Создадим пользователя, от имени которого будет запускать службу приложения:
 
-**sudo groupadd -r minio-user**
+   **sudo groupadd -r minio-user**
 
-**sudo useradd -M -r -g minio-user minio-user**
+   **sudo useradd -M -r -g minio-user minio-user**
 
-2.2. Добавим этому пользователю полные права на каталог, в котором будут Ваши данные:
+1. Добавим этому пользователю полные права на каталог, в котором будут Ваши данные:
 
-**sudo chown -R minio-user:minio-user /mnt/data/**
+   **sudo chown -R minio-user:minio-user /mnt/data/**
 
-2.3. Скачаем файл службы для приложения, чтобы MinIO работало в фоновом режиме:
+1. Скачаем файл службы для приложения, чтобы MinIO работало в фоновом режиме:
 
-**wget** [**https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service**](https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service)
+   **wget** [**https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service**](https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service)
 
-2.4. Переместим скачанный файл в каталог служб:
+1. Переместим скачанный файл в каталог служб:
 
-**sudo mv minio.service /lib/systemd/system/**
+   **sudo mv minio.service /lib/systemd/system/**
 
-2.5. Включим автозагрузку службы:
+1. Включим автозагрузку службы:
 
-**sudo systemctl enable minio.service**
+   **sudo systemctl enable minio.service**
 
-2.6. Отредактируем файл конфигурации службы:
+1. Отредактируем файл конфигурации службы:
 
-**sudo nano /etc/default/minio**
+   **sudo nano /etc/default/minio**
 
-Вставим в файл следующий текст:
+   Вставим в файл следующий текст:
 
-**\# Volume to be used for MinIO server.**
+   **\# Volume to be used for MinIO server.**
 
-**MINIO\_VOLUMES="/mnt/data"**
+   **MINIO\_VOLUMES="/mnt/data"**
 
-**\# Use if you want to run MinIO on a custom port.**
+   **\# Use if you want to run MinIO on a custom port.**
 
-**MINIO\_OPTS="--address :9000 --console-address :9090 --certs-dir /home/administrator/.minio/certs/"**
+   **MINIO\_OPTS="--address :9000 --console-address :9090 --certs-dir /home/administrator/.minio/certs/"**
 
-**\# Root user for the server.**
+   **\# Root user for the server.**
 
-**MINIO\_ROOT\_USER=minioadmin**
+   **MINIO\_ROOT\_USER=minioadmin**
 
-**\# Root secret for the server.**
+   **\# Root secret for the server.**
 
-**MINIO\_ROOT\_PASSWORD=miniopassword**
+   **MINIO\_ROOT\_PASSWORD=miniopassword**
 
-**\# set this for MinIO to reload entries with 'mc admin service restart'**
+   **\# set this for MinIO to reload entries with 'mc admin service restart'**
 
-**MINIO\_CONFIG\_ENV\_FILE=/etc/default/minio**
+   **MINIO\_CONFIG\_ENV\_FILE=/etc/default/minio**
 
-2.7. **ВАЖНО!** Требуется установить сертификат. См. раздел **«4.3. Подключение SSL сертификата»**. После этого переходите к шагу 2.8.
+1. **ВАЖНО!** Требуется установить сертификат. См. раздел [«Подключение SSL сертификата»](#SSL). После установки вернитесь к запуску службы.
 
-2.8. Запустим службу:
+1. Запустим службу:
 
-**sudo systemctl start minio.service**
+   **sudo systemctl start minio.service**
 
-2.9. Проверим статус запуска:
+1. Проверим статус запуска:
 
-**systemctl status minio.service**
+   **systemctl status minio.service**
 
-2.10. Зададим имя суперпользователя и его пароль:
+1. Зададим имя суперпользователя и его пароль:
 
-Откроем в редакторе файл:
+   Откроем в редакторе файл:
 
-**sudo nano /etc/environment**
+   **sudo nano /etc/environment**
 
-Добавим две строки:
+   Добавим две строки:
 
-**MINIO\_ROOT\_USER=minioadmin**
+   **MINIO\_ROOT\_USER=minioadmin**
 
-**MINIO\_ROOT\_PASSWORD=miniopassword**
+   **MINIO\_ROOT\_PASSWORD=miniopassword**
 
-**ВНИМАНИЕ!** Рекомендуется указать более сложный пароль.
+   **ВНИМАНИЕ!** Рекомендуется указать более сложный пароль.
 
-2.11. Запустим приложение в консоли:
+1. Запустим приложение в консоли:
 
-**sudo minio server --console-address :9090 --certs-dir /home/administrator/.minio/certs /mnt/data/**
+   **sudo minio server --console-address :9090 --certs-dir /home/administrator/.minio/certs /mnt/data/**
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcYJNXYp-5b-s-HFdzsOR-2uYKKil4zNdVV8T0Gn48K8B2G0SSwg1ChXTxIAsIwtlCTm5lPLmloG4O6R2MUwMGTCXFBYfnrJcOWgh22XWHJ3VxW3zubejE6O-s3g6OIbCe2XVjAkRGhcYUb009V?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcYJNXYp-5b-s-HFdzsOR-2uYKKil4zNdVV8T0Gn48K8B2G0SSwg1ChXTxIAsIwtlCTm5lPLmloG4O6R2MUwMGTCXFBYfnrJcOWgh22XWHJ3VxW3zubejE6O-s3g6OIbCe2XVjAkRGhcYUb009V?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-2.12. Приложение запущено, можно переходить к настройке MinIO
+1. Приложение запущено, можно переходить к настройке MinIO
 
 ### Подключение SSL сертификата {#SSL}
 
@@ -282,33 +282,33 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 Ключ доступа в Minio используется для авторизации доступа к объектному хранилищу из сервиса DOCS. Ключ доступа включает в себя идентификатор пользователя (Access Key) и секретный ключ (Secret Key), который используется для аутентификации пользователя и обеспечения безопасности данных. Без ключа доступа невозможно получить доступ к объектам в хранилище Minio.
 
-1.  Для создания ключа доступа перейдите во вкладку Access Keys ➤ Create access key
+1. Для создания ключа доступа перейдите во вкладку Access Keys ➤ Create access key
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeoocy1t3UC0xU4WbFU07kVXg0DK5Mg02ESJ2Z46jRVBIK-SSdAUaZTCBHtFiTWx-nDpVaiP7QR4kBXMlFIbSlmiKZdrk_8IYTerlSzENk9vLECYbeVAQfDK_5LLCOMbyqbJhI5EV7y9xdvpO8-wA?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeoocy1t3UC0xU4WbFU07kVXg0DK5Mg02ESJ2Z46jRVBIK-SSdAUaZTCBHtFiTWx-nDpVaiP7QR4kBXMlFIbSlmiKZdrk_8IYTerlSzENk9vLECYbeVAQfDK_5LLCOMbyqbJhI5EV7y9xdvpO8-wA?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-1.  Заполните поля **Access Key** и **Secret Key** самостоятельно или оставьте их как есть. Запомните данные поля, т.к. они понадобятся для подключения к DOCS. Нажмите Create.
+1. Заполните поля **Access Key** и **Secret Key** самостоятельно или оставьте их как есть. Запомните данные поля, т.к. они понадобятся для подключения к DOCS. Нажмите Create.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdmxIcwFtAUNB1ifVXsjiT3G5VUXRqg9E3N8cS-m58qVA4zMgA_TckRWpIyW5WXkHVSxLzUhubZKkaFXJZNUyMOh2zWT8YvFM5yegB3TWI54LJ89E0z1bPvYro7SMucDTVn-Ae8SkP2hymkOQR0?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdmxIcwFtAUNB1ifVXsjiT3G5VUXRqg9E3N8cS-m58qVA4zMgA_TckRWpIyW5WXkHVSxLzUhubZKkaFXJZNUyMOh2zWT8YvFM5yegB3TWI54LJ89E0z1bPvYro7SMucDTVn-Ae8SkP2hymkOQR0?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-1.  Ключ доступа создан
+1. Ключ доступа создан
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXehfx3T4INSNvFWGhMbfkn8xX_x9t10-pJiRma5ZU-AjNU5OMHkwZR9R0Xq2bkLqKyOX-ytRkps9l_HPPhQEhMHJFK5k2xrzfpl5k22wcK3Xygwi0C-cgzAyZDkFBvwLrVkbFsna6NkttoYZ3FK?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXehfx3T4INSNvFWGhMbfkn8xX_x9t10-pJiRma5ZU-AjNU5OMHkwZR9R0Xq2bkLqKyOX-ytRkps9l_HPPhQEhMHJFK5k2xrzfpl5k22wcK3Xygwi0C-cgzAyZDkFBvwLrVkbFsna6NkttoYZ3FK?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
 #### Создание бакета
 
 Для хранения файлов в Minio необходимо создать бакеты. Бакеты - это контейнеры, которые содержат файлы и папки.
 
-1.  Чтобы создать новый бакет перейдите во вкладку Buckets ➤ Create bucket
+1. Чтобы создать новый бакет перейдите во вкладку Buckets ➤ Create bucket
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXewlmCQegGkqjp6c6sjjCvuEJ6cp26CJhP24DSJ4mle8pSyudMxpnaSWdyamk_OUUmmfOHb5JVCRwq32YsjAb4dh8mUZP4fsE1Wmfw1F8dNcuzDoGckSYg3ApQqPCY_7ZWl_sJGWXpLQjcXaLyheQ?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXewlmCQegGkqjp6c6sjjCvuEJ6cp26CJhP24DSJ4mle8pSyudMxpnaSWdyamk_OUUmmfOHb5JVCRwq32YsjAb4dh8mUZP4fsE1Wmfw1F8dNcuzDoGckSYg3ApQqPCY_7ZWl_sJGWXpLQjcXaLyheQ?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-1.  Введите имя бакета, включите переключатель Versioning и нажмите Create Bucket
+1. Введите имя бакета, включите переключатель Versioning и нажмите Create Bucket
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeyMU5SjIi-NcXGNaOU8daZu42hWCZ_qdg6W9duF2R5THg4ePP1ABmNl6N_aaCh1d0vFPG60HAnX_pR5G-A9ygbKZlzjtsLy5tzgqAXpRq7cTGV0cGHQ9aiU7fxwCTj7WbDMuITIHFBtDyiPU6m2A?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeyMU5SjIi-NcXGNaOU8daZu42hWCZ_qdg6W9duF2R5THg4ePP1ABmNl6N_aaCh1d0vFPG60HAnX_pR5G-A9ygbKZlzjtsLy5tzgqAXpRq7cTGV0cGHQ9aiU7fxwCTj7WbDMuITIHFBtDyiPU6m2A?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
-1.  Бакет создан.
+1. Бакет создан.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNx_Fgjcjwu6OvMvbrDq1dOLFcS1Cb1q3p3EVtQVPsNmHkSojBKlqhBStTbGhPUmfHqBnpBv4Qe63CXlAscsF5GUIcQPMgDTGQKQei5vLBw2v8UWOettDFe1_zqHBkfshAtzwdt5JkD5NTDJfdqA?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNx_Fgjcjwu6OvMvbrDq1dOLFcS1Cb1q3p3EVtQVPsNmHkSojBKlqhBStTbGhPUmfHqBnpBv4Qe63CXlAscsF5GUIcQPMgDTGQKQei5vLBw2v8UWOettDFe1_zqHBkfshAtzwdt5JkD5NTDJfdqA?key=tGiWAnAfYwulDbckjXpJUQ =70%x)
 
 ### Подключение хранилища к сервису DOCS {#connection_storage}
 
@@ -348,36 +348,38 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ### Запуск MinIO {#start_minIO}
 
-2.1. Запустите командную строку Windows (cmd).
+1. Запустите командную строку Windows (cmd).
 
-Чтобы перейти в директорию, где находится файл minio.exe, введите команду cd ПРОБЕЛ ПУТЬ К ПАПКЕ. Например, cd C:\\MinIO  
+   Чтобы перейти в директорию, где находится файл minio.exe, введите команду cd ПРОБЕЛ ПУТЬ К ПАПКЕ. Например, cd C:\\MinIO
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdauvMememOq_jTXaLOY5bu7xBXnue101QNk5hBMU_c_n6EuPuPltIT7XaG4Vm2DKnyOVKch19dADOovjiXbYJTGzdX2XP_pgdGwl6ulKlZ--PFVpEZbz0Js1SxxRGTEikkAUXU32qQ8R2aMhSTew?key=EY_Ajf-Vc1Arr0LG5cmV9g =40%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdauvMememOq_jTXaLOY5bu7xBXnue101QNk5hBMU_c_n6EuPuPltIT7XaG4Vm2DKnyOVKch19dADOovjiXbYJTGzdX2XP_pgdGwl6ulKlZ--PFVpEZbz0Js1SxxRGTEikkAUXU32qQ8R2aMhSTew?key=EY_Ajf-Vc1Arr0LG5cmV9g =40%x)
 
-2.2. Создайте папку для хранения данных приложения следующей командой:  
-mkdir data  
-  
-**ВНИМАНИЕ!**  
-В этой папке будут храниться все Ваши файлы в будущем. Поэтому важно, чтобы сервер, на котором будет работать приложение MinIO был расположен (установлен) на отказоустойчивом дисковом RAID-массиве и на регулярной основе необходимо создавать резервные копии сервера (или хотя бы данной папки).  
+1. Создайте папку для хранения данных приложения следующей командой:
 
-2.3. Далее создайте в системе учетную запись и пароль суперпользователя для администрирования приложения. Это можно сделать следующими командами:  
-setx MINIO\_ROOT\_USER minioadmin  
-setx MINIO\_ROOT\_PASSWORD miniopassword  
-  
-**ВНИМАНИЕ!**  
-Рекомендуется указать более сложный пароль.  
- 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfLdZpGN1OrHcKCDjN4IW8eVnMG1yk_0_W1z69lm94rvQNg9JHiwEoCv2Xr1U5fm3Z65eMDhxp3qyobIM20V-bu_2OTBmgE5ECzEsat_pmX-OMGk8S4_OlCIiebl8IwVaB4Fw2kIR8t1oApAklh1Q?key=EY_Ajf-Vc1Arr0LG5cmV9g =40%x)
+   mkdir data
 
-2.4. Важным аспектом в подключении сервера к сервису DOCS является протокол HTTPS. Он обеспечивает безопасность передачи данных между клиентом и сервером, защищая их от перехвата и изменения. Поэтому необходимо установить SSL сертификат на сервере, где размещено приложение. Посмотрите, как это сделать в разделе **«5.3. Подключение SSL сертификата»**, а затем переходите к шагу 2.5.
+   **ВНИМАНИЕ!**
+   В этой папке будут храниться все Ваши файлы в будущем. Поэтому важно, чтобы сервер, на котором будет работать приложение MinIO был расположен (установлен) на отказоустойчивом дисковом RAID-массиве и на регулярной основе необходимо создавать резервные копии сервера (или хотя бы данной папки).
 
-2.5. Запустите приложение MinIO, используя команду:
+1. Далее создайте в системе учетную запись и пароль суперпользователя для администрирования приложения. Это можно сделать следующими командами:
 
-minio.exe server C:\\MinIO\\data --console-address :9090
+   setx MINIO\_ROOT\_USER minioadmin
+   setx MINIO\_ROOT\_PASSWORD miniopassword
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXemiO87edXG9iqly0CAtYd43q4ocqiY4fvhy10wgvq9Bd4-hHj3joqti2Mg0wuttu2tsgcz2aydoK_cZYVKNkbUwbUwqV0hIBt5RmpA2wVVVdr89Ek6E2clDsbeI8YpAcAotFRZo4vQq6U-2EOQ?key=EY_Ajf-Vc1Arr0LG5cmV9g =40%x)
+   **ВНИМАНИЕ!**
+   Рекомендуется указать более сложный пароль.
 
-2.6. Приложение запущено, можно приступить к его настройке.
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfLdZpGN1OrHcKCDjN4IW8eVnMG1yk_0_W1z69lm94rvQNg9JHiwEoCv2Xr1U5fm3Z65eMDhxp3qyobIM20V-bu_2OTBmgE5ECzEsat_pmX-OMGk8S4_OlCIiebl8IwVaB4Fw2kIR8t1oApAklh1Q?key=EY_Ajf-Vc1Arr0LG5cmV9g =40%x)
+
+1. Важным аспектом в подключении сервера к сервису DOCS является протокол HTTPS. Он обеспечивает безопасность передачи данных между клиентом и сервером, защищая их от перехвата и изменения. Поэтому необходимо установить SSL сертификат на сервере, где размещено приложение. Посмотрите, как это сделать в разделе [«Подключение SSL сертификата»](#connect_SSL), а затем вернитесь к запуску MinIO.
+
+1. Запустите приложение MinIO, используя команду:
+
+   minio.exe server C:\\MinIO\\data --console-address :9090
+
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXemiO87edXG9iqly0CAtYd43q4ocqiY4fvhy10wgvq9Bd4-hHj3joqti2Mg0wuttu2tsgcz2aydoK_cZYVKNkbUwbUwqV0hIBt5RmpA2wVVVdr89Ek6E2clDsbeI8YpAcAotFRZo4vQq6U-2EOQ?key=EY_Ajf-Vc1Arr0LG5cmV9g =40%x)
+
+1. Приложение запущено, можно приступить к его настройке.
 
 ### Подключение SSL сертификата {#connect_SSL}
 
@@ -413,33 +415,33 @@ mkdir C:\\Users\\minio\\.minio\\certs
 
 Ключ доступа в Minio используется для авторизации доступа к объектному хранилищу из сервиса DOCS. Ключ доступа включает в себя идентификатор пользователя (Access Key) и секретный ключ (Secret Key), который используется для аутентификации пользователя и обеспечения безопасности данных. Без ключа доступа невозможно получить доступ к объектам в хранилище Minio.
 
-1.  Для создания ключа доступа перейдите во вкладку Access Keys ➤ Create access key
+1. Для создания ключа доступа перейдите во вкладку Access Keys ➤ Create access key
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdR0H-BlKK9yIcst8na5HUn3M4CQ0oWzcjoHCrtdK85un4Oq-IK7WTpHVdkijlCuWmkZw2zjoM_b1-YPSzzvwE2l9dLFCFz5IHg_hxLnrBHndlTJhh9OBPnZH-iJnHZnL-9D-6rnCThEqaHcsNcSg?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdR0H-BlKK9yIcst8na5HUn3M4CQ0oWzcjoHCrtdK85un4Oq-IK7WTpHVdkijlCuWmkZw2zjoM_b1-YPSzzvwE2l9dLFCFz5IHg_hxLnrBHndlTJhh9OBPnZH-iJnHZnL-9D-6rnCThEqaHcsNcSg?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
-1.  Заполните поля **Access Key** и **Secret Key** самостоятельно или оставьте их как есть. Запомните данные поля, т.к. они понадобятся для подключения к DOCS. Нажмите Create.
+1. Заполните поля **Access Key** и **Secret Key** самостоятельно или оставьте их как есть. Запомните данные поля, т.к. они понадобятся для подключения к DOCS. Нажмите Create.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcr4qfJrRg7exERBYKQqa7pSgOAn_zZoIxD99fQ3jLtjGkUOch3rVuEgOjwP5eVY7iaBLgSeKZLvlUrMADwj_fgqqHK3kYosMT4_R83DoWeMY6v1CKsNzjXb3fT-9XlAq2-YEJbDJp0VdKQK7qhGw?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcr4qfJrRg7exERBYKQqa7pSgOAn_zZoIxD99fQ3jLtjGkUOch3rVuEgOjwP5eVY7iaBLgSeKZLvlUrMADwj_fgqqHK3kYosMT4_R83DoWeMY6v1CKsNzjXb3fT-9XlAq2-YEJbDJp0VdKQK7qhGw?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
-1.  Ключ доступа создан
+1. Ключ доступа создан
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXff9Pji_V9KgyZVp2NsQVmL91TujIu0gcH5zI7uI1X7gFtM4aTkTT3rGnOIkmdZrDQmXuniwbVTf5KB10uZSkTq1VuKOgp5g8YFXfUXUMYPY3lrQ1LE2c91L_th6rcu4KwzY7fwVDwlUiR-QnGsew?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXff9Pji_V9KgyZVp2NsQVmL91TujIu0gcH5zI7uI1X7gFtM4aTkTT3rGnOIkmdZrDQmXuniwbVTf5KB10uZSkTq1VuKOgp5g8YFXfUXUMYPY3lrQ1LE2c91L_th6rcu4KwzY7fwVDwlUiR-QnGsew?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
 #### Создание бакета
 
 Для хранения файлов в Minio необходимо создать бакеты. Бакеты - это контейнеры, которые содержат файлы и папки.
 
-1.  Чтобы создать новый бакет перейдите во вкладку Buckets ➤ Create bucket
+1. Чтобы создать новый бакет перейдите во вкладку Buckets ➤ Create bucket
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcgpg-g_pVY_99qdanaS1iI9_5aKifu1U26jizkJ4lzsmBSZzgq4fsldMklqACEh6xZ9QMDfj48IJzL-47_DWDfyVw7sw6qhfIa3kHg1ypnfPCuacZorSdDtPPLts-s1ns1CukLaWjMXo06sCeNRQ?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcgpg-g_pVY_99qdanaS1iI9_5aKifu1U26jizkJ4lzsmBSZzgq4fsldMklqACEh6xZ9QMDfj48IJzL-47_DWDfyVw7sw6qhfIa3kHg1ypnfPCuacZorSdDtPPLts-s1ns1CukLaWjMXo06sCeNRQ?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
-1.  Введите имя бакета, включите переключатель Versioning и нажмите Create Bucket
+1. Введите имя бакета, включите переключатель Versioning и нажмите Create Bucket
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfiwrPJgBJyrQsDiU2EK6L0TYBoh5cX1rdBAvpCb7EibtRK_I0MVo0qsT9rDiCGCzZmU1LC4hQ_N4UAEOmyls56eCcZXddB_cq8HJAgRF2T7SkFsybrmLpVeATEhi9SAtD1ZVeH85yaNJ4ee4L5?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfiwrPJgBJyrQsDiU2EK6L0TYBoh5cX1rdBAvpCb7EibtRK_I0MVo0qsT9rDiCGCzZmU1LC4hQ_N4UAEOmyls56eCcZXddB_cq8HJAgRF2T7SkFsybrmLpVeATEhi9SAtD1ZVeH85yaNJ4ee4L5?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
-1.  Бакет создан.
+1. Бакет создан.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfmmOikuCdVx_3xMafj2SYwoyNxpNAVznDzwDcNobGDmb0vlNKuDrsKdkpSDmTho-6Ih_-CK5XF1vWZf6brqHXYh_aTAVgvttGdqpXOXoMzu_FMJyVi0Iy6EuCWgJbkV-kWcICTSkQzirC4yoJZQw?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
+   ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfmmOikuCdVx_3xMafj2SYwoyNxpNAVznDzwDcNobGDmb0vlNKuDrsKdkpSDmTho-6Ih_-CK5XF1vWZf6brqHXYh_aTAVgvttGdqpXOXoMzu_FMJyVi0Iy6EuCWgJbkV-kWcICTSkQzirC4yoJZQw?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
 ### Подключение хранилища к сервису DOCS {#storage_connection}
 
