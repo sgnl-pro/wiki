@@ -2,7 +2,7 @@
 title: СПРАВКА ПО SIGNAL
 description: Текущая версия: 2026.23 от 24.12.2026
 published: true
-date: 2026-12-26T16:29:33.269Z
+date: 2026-12-28T05:27:28.045Z
 tags: 
 editor: markdown
 dateCreated: 2025-06-24T16:23:47.235Z
@@ -12,10 +12,10 @@ dateCreated: 2025-06-24T16:23:47.235Z
 {.is-info}
 
 - [ОБЩИЕ СВЕДЕНИЯ](/general)
-- [SIGNAL <span style="background: linear-gradient(45deg, #2D4E67, #112538); color: white; padding: 2px 6px; border-radius: 4px;">HUB</span>](/hub)
-- [SIGNAL <span style="background: linear-gradient(45deg, #00D1FF, #0695D7); color: white; padding: 2px 6px; border-radius: 4px;">DOCS</span>](/docs)
-- [SIGNAL <span style="background: linear-gradient(45deg, #FF5867, #88383F); color: white; padding: 2px 6px; border-radius: 4px;">FORMS</span>](/forms)
-- [SIGNAL <span style="background: linear-gradient(45deg, #A09EFF, #4B47FF); color: white; padding: 2px 6px; border-radius: 4px;">DASHBOARD</span>](/dash)
-- [SIGNAL <span style="background: linear-gradient(45deg, #83E6C7, #00CD8D); color: white; padding: 2px 6px; border-radius: 4px;">INSPECTION</span>](/insp)
-- [SIGNAL <span style="background: linear-gradient(45deg, #7AA6CF, #7D96AD); color: white; padding: 2px 6px; border-radius: 4px;">TOOLS</span>](/tools)
+- [<span style="background: linear-gradient(45deg, #2D4E67, #112538); color: white; padding: 2px 6px; border-radius: 4px;">HUB</span>](/hub)
+- [<span style="background: linear-gradient(45deg, #00D1FF, #0695D7); color: white; padding: 2px 6px; border-radius: 4px;">DOCS</span>](/docs)
+- [<span style="background: linear-gradient(45deg, #FF5867, #88383F); color: white; padding: 2px 6px; border-radius: 4px;">FORMS</span>](/forms)
+- [<span style="background: linear-gradient(45deg, #A09EFF, #4B47FF); color: white; padding: 2px 6px; border-radius: 4px;">DASHBOARD</span>](/dash)
+- [<span style="background: linear-gradient(45deg, #83E6C7, #00CD8D); color: white; padding: 2px 6px; border-radius: 4px;">INSPECTION</span>](/insp)
+- [<span style="background: linear-gradient(45deg, #7AA6CF, #7D96AD); color: white; padding: 2px 6px; border-radius: 4px;">TOOLS</span>](/tools)
 {.links-list}
