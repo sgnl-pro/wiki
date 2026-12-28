@@ -40,16 +40,16 @@ dateCreated: 2025-09-19T13:05:45.034Z
 > Для синхронизации и отправки фотографий учётной записи нужна роль администратора приложения INSPECTION в выбранном проекте.
 {.is-warning}
 
-1. Установите приложение SIGNAL Photomaker ([_Android_](https://play.google.com/store/apps/details?id=com.sgnl.photomaker)) ([_iOS_](https://apps.apple.com/ru/app/signal-photomaker/id1667758079)).
+1. Установите приложение SIGNAL Photomaker ([Android](https://play.google.com/store/apps/details?id=com.sgnl.photomaker)) ([iOS](https://apps.apple.com/ru/app/signal-photomaker/id1667758079)).
 2. Откройте приложение и выполните вход.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfKt_XyxWzsm0KG8Xuvdq9gcGAHoAf_VltoDbWW_XjYzjikFGcNR6_n3BPZSWoxKqsD2xLOgoL53vTRDqNcvLoVugwlFJvQ9BrQOAVG82tnntP1MEhTm8aOwbuX1sv6cZc?key=gy3O9PPi0kuoVUMlP_VmKCvd)
 
-3. На вкладке «Подключения» нажмите «Выберите компанию» и из списка выберите компанию и проект.
+3. На вкладке «Подключения» нажмите **«Выберите компанию»** и из списка выберите компанию и проект.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfgPNqsqDBE10XEMB5kPXJVei0gr8ejoREWA3ebSoAZ2SlTvHhdLQrIkavpIap9p5pm6mEPg0bpPeChztD4uJNIUyF4IVEMKnmkN3sRKsubTMFiYqe58Y6HXyyppgD-ekA?key=gy3O9PPi0kuoVUMlP_VmKCvd)
 
-4. Нажмите «Синхронизация», чтобы скачать актуальные планы и точки выбранного проекта.
+4. Нажмите **«Синхронизация»**, чтобы скачать актуальные планы и точки выбранного проекта.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe5m5oLZi6zrbNNSI-QWSzmcmgFnrkUAFRVDDtnuwKA2soObfKZLbbOZbndN1YPh5Ddk11QJnagy0rjd5ubdOTlKcS9JTV_kWqvSajgk5WuwsSiolEWLifk4I-0Ha5WJA?key=gy3O9PPi0kuoVUMlP_VmKCvd)
 
@@ -61,7 +61,7 @@ dateCreated: 2025-09-19T13:05:45.034Z
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfiCrVPhdjSwADSWiRUMXLMCFhiBN_kHKm03RV2LVDTWj44ufjMb2GNH6pw0F3ywyjtJ0TSlCDsJAaInzc95D_NnDBsE3x4JoFwi2aQqD11tvO0IUm-PS6N3rH8WSlAcOA?key=gy3O9PPi0kuoVUMlP_VmKCvd)
 
-7. Вернитесь в приложение и нажмите «Камера». В поле «Адрес» выберите «Ricoh Theta», «Insta360» или «Другое». Для варианта «Другое» введите адрес камеры. При необходимости введите логин и пароль от камеры. Нажмите «Сохранить».
+7. Вернитесь в приложение и нажмите **«Камера»**. В поле «Адрес» выберите **«Ricoh Theta»**, **«Insta360»** или **«Другое»**. Для варианта «Другое» введите адрес камеры. При необходимости введите логин и пароль от камеры. Нажмите **«Сохранить»**.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcH61k4zCx9P3lU0u690U1EN_2jVjUJOZrbDzkpgHRvDhsylStU_54MheKPAU3rwotmESJzkU-gLtUzzmX9u38SRbLxRADKbjvfZM_TjP-XO38X2ngGAzC0rWBTVyHtqA?key=gy3O9PPi0kuoVUMlP_VmKCvd)
 
@@ -71,15 +71,15 @@ dateCreated: 2025-09-19T13:05:45.034Z
 
 ### Процесс съёмки {#shooting}
 
-1. Перейдите на вкладку «Фото». Выберите блок и план.
+1. Перейдите на вкладку **«Фото»**. Выберите блок и план.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXePlWCYHONz2kIC7KI8jDLg_C7-iOv7KFYVc4mi5vR6K9kgaGMKIq-DjaTvAde75xVjs5UBLo_0Mz7q6XFuLipaesUL_dZJAcHRqBKvErhf7yBUKXoQIZtSsvm0nsBctw?key=vTxplXHFa2SEhygoU6L-RBfS)
 
-2. Выберите точку на плане и нажмите «Снять», чтобы сделать фотографию. На одну точку можно снять несколько фотографий. После съёмки точка окрасится в зелёный цвет.
+2. Выберите точку на плане и нажмите **«Снять»**, чтобы сделать фотографию. На одну точку можно снять несколько фотографий. После съёмки точка окрасится в зелёный цвет.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeXL10ETP4Nmv1DEGpSnwvv2U2wJelYgaibP7Kpcebw_e3vxS6FF76rMJuttWIij7FB0bB214p7G7KrRgxuSRfwWUntRSxLyfEBeY84cjDZ24soSaRUXq9KafRl1ARdKA?key=vTxplXHFa2SEhygoU6L-RBfS)
 
-3. Для просмотра результата выберите фото и нажмите «Просмотр». При необходимости фотографию можно удалить кнопкой «Удалить». Это действие нельзя отменить.
+3. Для просмотра результата выберите фото и нажмите **«Просмотр»**. При необходимости фотографию можно удалить кнопкой «Удалить». Это действие нельзя отменить.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXek0jIAj6tcKQwZemGyqkltEEN3pdxa10BtW2ukCKqpqpDVcP9_7DuAunMIIkx6kqnvoIRd_mNAdovYlBClkdYb_TAqcb_MXlEHau-ZAc8UxcN6D6yEEAT29U4b6fGtVL8?key=vTxplXHFa2SEhygoU6L-RBfS)
 
@@ -99,7 +99,7 @@ dateCreated: 2025-09-19T13:05:45.034Z
 
 #### Точка недоступна {#point-no-access}
 
-Если попасть на точку нельзя, выберите её и нажмите «Нет доступа». Точка станет жёлтой, а статус будет передан в INSPECTION при отправке данных. Чтобы снять отметку, нажмите «Нет доступа» ещё раз.
+Если попасть на точку нельзя, выберите её и нажмите **«Нет доступа»**. Точка станет жёлтой, а статус будет передан в INSPECTION при отправке данных. Чтобы снять отметку, нажмите **«Нет доступа»** ещё раз.
 
 #### Рекомендации по съёмке {#shooting-tips}
 
@@ -111,8 +111,8 @@ dateCreated: 2025-09-19T13:05:45.034Z
 
 | Камера | Объектив на стороне с дисплеем | Положение |
 | --- | --- | --- |
-| Theta Z1 | Направлен на **_юг_** плана | Лицом к вам |
-| Insta360 X3 | Направлен на **_север_** плана | Отвёрнут от вас |
+| Theta Z1 | Направлен на **юг** плана | Лицом к вам |
+| Insta360 X3 | Направлен на **север** плана | Отвёрнут от вас |
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdx1B4hMceAh_c5SRf812Edlk3zLpPpDKXxRPcYjnJ1BVToLiaI6fsTUB0dPtIATOOAjtYKZiQgWjXkpsWntzt80qr28qfSLK99Rw-l841HqEpD5J6KLQbmxhViEhDu0Q0?key=vTxplXHFa2SEhygoU6L-RBfS)
 
@@ -128,17 +128,17 @@ dateCreated: 2025-09-19T13:05:45.034Z
 ### Выгрузка фотографий {#upload}
 
 1. Отключите Wi-Fi камеры и подключите рабочий Wi-Fi или мобильную сеть (при использовании безлимитных тарифов).
-2. Перейдите на вкладку «Отправка». Для выгрузки фотографий и статусов «Нет доступа» в сервис INSPECTION нажмите «Отправить все». Дождитесь окончания выгрузки данных.
+2. Перейдите на вкладку **«Отправка»**. Для выгрузки фотографий и статусов «Нет доступа» в сервис INSPECTION нажмите **«Отправить все»**. Дождитесь окончания выгрузки данных.
 
 > **ВАЖНО!** Не выключайте экран и не сворачивайте приложение.
 {.is-warning}
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcDXIUegQQyQkSIPVzPH-5MrTpIJ3cEin3AwQUf9CqXgpOxkns5KQ6G-6lftxaNn28R6vxwlfaYcneYEgFIgXK05UkpW4c9KIrVENLo2cGD-S36_FPUUWNrN6FQlTyjjZY?key=cChAI6W8Da_WPdp3lE1Q7yzh)
 
-> Чтобы прервать отправку, нажмите «Остановить». Если подряд возникнет три ошибки, отправка прекратится. Приложение покажет, сколько элементов отправлено. Неотправленные данные останутся в списке: нажмите «Отправить все» ещё раз.
+> Чтобы прервать отправку, нажмите **«Остановить»**. Если подряд возникнет три ошибки, отправка прекратится. Приложение покажет, сколько элементов отправлено. Неотправленные данные останутся в списке: нажмите **«Отправить все»** ещё раз.
 {.is-info}
 
-3. После отправки приложение предложит удалить отправленные файлы с устройства. Нажмите «Удалить», чтобы освободить память смартфона.
+3. После отправки приложение предложит удалить отправленные файлы с устройства. Нажмите **«Удалить»**, чтобы освободить память смартфона.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd3rL-x2pJ_A8Nvd7m3rtsYTM8xIfPCKG9YN5GlSwhzkSOoiBUq5NE-Bq98HyeY43e58fqEoW9muO8DM6A-tmMPIrgjsNNjrn5Jf3fruG9xhB6Hm4Gdb1D3x-ksYA8YX38?key=cChAI6W8Da_WPdp3lE1Q7yzh)
 

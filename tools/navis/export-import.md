@@ -23,13 +23,13 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1688032395353.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXegzUCrkIhA-tKWzFjTH1K_hpNnxPTRLjTq3vJWI9R0h4WyAApb1DpZwU3Ac-sDFcFdsWNZxKW-Ipq2hrzGKKhlrBktH5ebD4Np5jTb1VwyRNbpvIeey6Am3vhk5Ze8-PJ9CK3LOgtFQlpt4w360w?key=-KzkGDDT81BdFYGDwCfMVA)
 
-2\. Откроется окно настройки экспорта свойств в Excel. Выберите свойства для экспорта и нажмите “ОК”
+2\. Откроется окно настройки экспорта свойств в Excel. Выберите свойства для экспорта и нажмите **«ОК»**
 
 ![image-1683279591986.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeubpsIHUemONJj-EIwysRTS7g3iryHOR-QimMIuOyqH91dBDoPg_SAr7Unt_BmzQNaCgYCR-HuLpdD7C7T6cCLoUC27XfQz6ajoTTpNYf82BbWjoav41MQZFE9UWFySdzlockADx8ColvwHXY1NQ?key=-KzkGDDT81BdFYGDwCfMVA)
 
--   В верхней части окна выберите предварительно созданные [_“Условные свойства”_](https://wiki.sgnl.pro/ru/tools/navis/settings#conditional), которые требуется экспортировать
--   В нижней части окна добавьте дополнительные свойства в виде пары “Категория-Свойство”
--   Для импорта дополнительных свойств нажмите кнопку  и выберите файл Excel со следующей структурой: В столбце А записывается “Категория”, в столбце В записывается “Свойство”
+-   В верхней части окна выберите предварительно созданные [«Условные свойства»](https://wiki.sgnl.pro/ru/tools/navis/settings#conditional), которые требуется экспортировать
+-   В нижней части окна добавьте дополнительные свойства в виде пары «Категория-Свойство»
+-   Для импорта дополнительных свойств нажмите кнопку  и выберите файл Excel со следующей структурой: В столбце А записывается «Категория», в столбце В записывается «Свойство»
 
 ![image-1683705738363.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcVAiHKlwL65Y1-Iuataf9TU_qoJEwSvpZKc96sBamRNwX_cRlw4cHJ94IOs4ig6tbZwtcdN_yt6BKwLZ0AOhB3q-E7tPUn8Ov0PO8LM7oiBbn3TOS9hQ7xp2t31Ly7lmEh7ZXYWxXRB8-_DD3CvQ?key=-KzkGDDT81BdFYGDwCfMVA)
 
@@ -41,23 +41,23 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ### Экспорт S {#export_s}
 
-> Инструмент позволяет выгрузить в Excel все свойства из вкладки “SIGNAL” с их значениями для всех или выбранных элементов.  Например, можно экспортировать свойства SIGNAL, подкорректировать их и загрузить обратно в модель.
+> Инструмент позволяет выгрузить в Excel все свойства из вкладки «SIGNAL» с их значениями для всех или выбранных элементов.  Например, можно экспортировать свойства SIGNAL, подкорректировать их и загрузить обратно в модель.
 {.is-info}
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Экспорт S
 
 ![image-1688031690563.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcR7WkC1WIcyRUmEDN6z6aqfFPTuYB6o_5cHe93KLutr16h0kjOooAZBsOWcKNMFVm9jKvSykTSX33eXgzoQp3cfLpXnppWEQkplM7VwXfNOMPg1tiiDoRAHD3ulT0ZrWL5w2imGggz7s1Ruk2K?key=dTJjJFsG32zncwAjgIeraw)
 
-2\. Выгрузится Excel файл со всеми элементами и свойствами из вкладки “SIGNAL”.
+2\. Выгрузится Excel файл со всеми элементами и свойствами из вкладки «SIGNAL».
 
 ![image-1683730343464.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcXGc2uEdhZGPqOQQKInf8WDymLjQ-G0R79FzWRA1AwSoOnlT5FJYWg4yAYNwnQlvuBYkhZY3lnK__tY4w0nJl2njqZqQ-wN8dCBq0qL3KyjDMfa2yxM5fK5SIxKq8Up0-V3RGppwQykJCIqYF7?key=dTJjJFsG32zncwAjgIeraw)
 
 ### Объемы по ПН {#by_searchsets}
 
-> Инструмент позволяет выгрузить в Excel объемы (м3, м2, м, кг, шт) по поисковым наборам. Например, можно выгрузить поисковый набор “Completed” и посмотреть объем завершенных элементов
+> Инструмент позволяет выгрузить в Excel объемы (м3, м2, м, кг, шт) по поисковым наборам. Например, можно выгрузить поисковый набор «Completed» и посмотреть объем завершенных элементов
 {.is-info}
   
-> Для корректного экспорта количественных показателей требуется, чтобы в конце наименования ПН была указана единица измерения. Например: _4.1.1.1 Устройство стен -1 этажа **[м³]**_
+> Для корректного экспорта количественных показателей требуется, чтобы в конце наименования ПН была указана единица измерения. Например: _4.1.1.1 Устройство стен -1 этажа [м³]_
   ![image-1683284919110.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfaT4kJhQISuA9mpCGsyk6D6bJu2iolSo9GCNj-O0EjnwYAS8J6ksqNpwMKJUzffPQhJkpnk933HXeXE7pEj-CoVS0IRXj2gJoG_HjX_p-Ead3MDBS5LAxYHVOUQXaV_uRO60BKvLRG6UgK9tnXuw?key=cFPg5WmNNNH9gozh3mLdew =40%x)
 {.is-warning}  
 
@@ -65,7 +65,7 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1688032465907.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfnNaJdtH85QOjcxYRwXMpRj5lMjjIwuW5_UiHTFRY_KN_aGM7XtqMJdA4jYjZ0yF5JBD6bNbkeH3qgrbGEtPMVSjYbZ80FBWGw5nL3O4crA26cXClCY3VSTpdqn2PLVG6yHFD3kw_fB6_cLi9C?key=cFPg5WmNNNH9gozh3mLdew)
 
-2\. Откроется окно с настройками экспорта. Из выпадающего списка выберите предварительно созданную папку с поисковыми наборами и нажмите “ОК”.
+2\. Откроется окно с настройками экспорта. Из выпадающего списка выберите предварительно созданную папку с поисковыми наборами и нажмите **«ОК»**.
 
 ![image-1683284883767.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXccLNzRLTugZp6MUa5l9-psXR_I9Vh6A7mle5cgZiwV4iWELjji8M8OZhS71VpH2ok4uRPZbAqYLheN3Vs-U1h19izqYgSrsrU3Cx5fO_effsjBZPe-WoP_iYizI10xOKp5yZ9LoUFVYRipI8qdeA?key=cFPg5WmNNNH9gozh3mLdew)
 
@@ -88,15 +88,15 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 3\. Откроется окно настройки экспорта.
 
-На вкладке “Данные проекта” выберите из выпадающего списка предварительно созданный проект.
+На вкладке «Данные проекта» выберите из выпадающего списка предварительно созданный проект.
 
 ![image-1683285152764.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf-I76rxOM2vjD_lL_cyVBIvqTbZJXqY_qUKAl-tqn3lYOfc0-mDj-tI9wlUG3yxVRNQ48mpd-QBkH5nKhuG1295iIhBb0HP3029F1mutT_OXmgBIUBa_e4QPDpQnsbwzqGTJyB03J6o6kA1XLw6w?key=I28DQ3jlUDdY_hHHRkh90Q)
 
-На Вкладке “Виды работ” выберите период выполнения работ и сами виды работ. Затем нажмите “ОК”
+На Вкладке «Виды работ» выберите период выполнения работ и сами виды работ. Затем нажмите **«ОК»**
 
 ![image-1683285166279.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcqA7f2NOVIdqFiIhj503Es9tjtLlYFgwFU65_468d4XQLVNO1XHjZAf_AAcDKHSagoJbkIMKVsgny0p1fi_PJjVCrJNjI3pY60LY2e2hPQcnMOJINXnrksU1srItXQJr5fkmcBdU6aH8A5ENzoSg?key=I28DQ3jlUDdY_hHHRkh90Q)
 
--   ***Переключатель “Экспорт изображения”*** позволяет выгрузить изображение элементов, выполненных за указанный период.
+-   Переключатель **«Экспорт изображения»** позволяет выгрузить изображение элементов, выполненных за указанный период.
 
 4\. Выгрузится Excel файл в виде КС-2 и изображение элементов
 
@@ -113,12 +113,12 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1688029438856.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXckQ4UxXzWrPQgt3TU3OKBO8N38TIg3qJmAnD2pxEDtKliz8A7hw89wDn3FpB9liIb6cMjRcPdEB1A2nWkWsGXcow2ii21PqluM45djC-yvA9V5DzPpuEGtZcCLkaryIarzS_NeBVfbEmGsadcQgQ?key=wV8BOgO_ZhjQUUapWSdqAQ)
 
-2\. Выберите статус работ и дату выполнения работ, и нажмите “ОК”.
+2\. Выберите статус работ и дату выполнения работ, и нажмите **«ОК»**.
 
 ![image-1683285388773.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe1LL0UL863U9OwV4ke9gL1QX3rPNPMdHde79YiZOYh_qqrD3s5Tf_F_3J7IT-scECSAuLwVm9cWY9FGpib5Hecxw2sY3bMweOSqGsj_-2F1aLZyf3pQBkyKpi7MiK3_o8tXr9g7IUyoFkq-tbp?key=wV8BOgO_ZhjQUUapWSdqAQ)
 
--   Требуется, чтобы в панели “Наборы” был создан поисковый набор “Работы” с правильно заполненными условиями. Создать ПН можно с помощью инструмента [_“Работы”_](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs)
--   Выполненные работы отмечаются инструментом [_“Завершить или Принять”_](https://wiki.sgnl.pro/ru/tools/navis/approval)
+-   Требуется, чтобы в панели «Наборы» был создан поисковый набор «Работы» с правильно заполненными условиями. Создать ПН можно с помощью инструмента [«Работы»](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs)
+-   Выполненные работы отмечаются инструментом [«Завершить или Принять»](https://wiki.sgnl.pro/ru/tools/navis/approval)
 
 3\. Выгрузится Excel файл, содержащий объем видов работ, фактический объем и процент выполнения работ.
 
@@ -129,19 +129,19 @@ dateCreated: 2025-09-21T11:51:01.935Z
 > Инструмент позволяет выгрузить процент выполнения работ в файл XML, изначально выгруженный из Primavera.
 {.is-info}
 
-***Алгоритм использования:*** экспортировав виды работ из Primavera в формате XML импортируете их в Tools for Navisworks командой “Импорт из Primavera” (см. [_Виды работ_](https://wiki.sgnl.pro/ru/tools/navis/panel#jobs)). Далее отмечаете через команды [_“Завершить/Принять”_](https://wiki.sgnl.pro/ru/tools/navis/approval) даты выполнения работ. Теперь процент выполнения работ можно загрузить в тот же самый XML с помощью данной команды "Процент Primavera". И наконец, импортировать XML файл обратно в Primavera, чтобы наблюдать процент выполнения.
+**Алгоритм использования:** экспортировав виды работ из Primavera в формате XML импортируете их в Tools for Navisworks командой «Импорт из Primavera» (см. [Виды работ](https://wiki.sgnl.pro/ru/tools/navis/panel#jobs)). Далее отмечаете через команды [«Завершить/Принять»](https://wiki.sgnl.pro/ru/tools/navis/approval) даты выполнения работ. Теперь процент выполнения работ можно загрузить в тот же самый XML с помощью данной команды «Процент Primavera». И наконец, импортировать XML файл обратно в Primavera, чтобы наблюдать процент выполнения.
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Процент Primavera
 
 ![image-1688032533804.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcquNWaquIO7uokR6MRjGIKdfsg77MCq_BMu8Rmzj_5nhvwZRKjo3BlCPTWMqedVhW3wa0CZi3csylvQSnzr7FBT_NPdfN-CP4ABhOxJWQ1atppSrirJ5dN2geypu3GjBE2enHEjmQBmJMmaQz6Fw?key=LTk-Q5Atb8KI51pphss9TQ)
 
-2\. Выберите статус работ и дату выполнения работ, и нажмите “ОК”.
+2\. Выберите статус работ и дату выполнения работ, и нажмите **«ОК»**.
 
 ![image-1683285550586.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeXKjkeBwxQYcaIs-KYXcGg4YM-sz9zyqS3sucA3sLdCPx7Ie2vJ9GlaW6QeiIrZuKRYD9EKrEG-sn75wsudj3uNNcx7gVsdjBHRQWFxlUVsOAsHfeWfAQXW72RamkuwNqQK-RBl_enT09eBapGBQ?key=LTk-Q5Atb8KI51pphss9TQ)
 
--   Требуется, чтобы в панели “Наборы” был создан поисковый набор “Работы” с правильно заполненными условиями. Создать ПН можно с помощью инструмента [_“Работы”_](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs)
+-   Требуется, чтобы в панели «Наборы» был создан поисковый набор «Работы» с правильно заполненными условиями. Создать ПН можно с помощью инструмента [«Работы»](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs)
 
-3\. Выберите файл формата XML, ранее выгруженный из Primavera и нажмите “Открыть”
+3\. Выберите файл формата XML, ранее выгруженный из Primavera и нажмите **«Открыть»**
 
 ![image-1683285577865.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeB0ZEfy5bSmTjPp5Crh3dc7GOnta7736AM2t7cWQLK2nTWzIGLfO0gJd01Zw_MCx1D87Dac8pjiAV01Eu00ryosmy2DaGmf7pHjvskY_Mg6JmXg-3aeVyphutPWopIU63XafguhoxoZeHvbSwW?key=LTk-Q5Atb8KI51pphss9TQ)
 
@@ -158,11 +158,11 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1688032564761.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdnyoTx_0oDEj_V8k2ESlxqeu0VthnxAlXsTnrepNfNpahtOobm8ljxVqdQBGuLohnfNSlqRtTVbJFdVN9inEPvyN666KRznY53mdIiUf3DwJdECMgBVjuSHd2TCRHKuj3eh9pnzhs2H849bw0DnA?key=62pCUWyo5iGQFN3Lbl_jdA)
 
-2\. Выберите из выпадающего списка статус, по которому требуется выгрузить объемы: Принято или Завершено. Требуется, чтобы в панели “Наборы” были созданы соответствующие поисковые наборы: Accepted или Completed.
+2\. Выберите из выпадающего списка статус, по которому требуется выгрузить объемы: Принято или Завершено. Требуется, чтобы в панели «Наборы» были созданы соответствующие поисковые наборы: Accepted или Completed.
 
 ![image-1683286174401.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdrKwlsWHAumxYPAKP6QuyHmFvdEu9trGtB_5LCJRtIqC_xERajqqvJKwgMqdkd4zsKr5X9mrRIZrwslpl3LsAq9-9BX1HWQA7pK1Sb_bwxVVyYxbF3XA2Gsx4Z7RRUBeIx6XMDPwMR_Xgt3DTY?key=62pCUWyo5iGQFN3Lbl_jdA)
 
--   Также дополнительно можно разбить по “Типу конструкции” и по “Местоположению”, указав соответствующие пары “Категория-Свойство”  
+-   Также дополнительно можно разбить по «Типу конструкции» и по «Местоположению», указав соответствующие пары «Категория-Свойство»
 
 3\. Выгрузится Excel файл, содержащий даты выполнения работ и сами работы, разбивку по категориям и уровню, объем выполненных работ и id элементов, входящих в указанные работы.
 
@@ -174,18 +174,18 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ### Импорт S {#import_s}
 
-> Инструмент позволяет загрузить в модель все свойства из вкладки “SIGNAL” с их значениями из файла Excel. Например, можно экспортировать свойства SIGNAL через команду [_“Экспорт S”_](https://wiki.sgnl.pro/ru/tools/navis/export-import#export_s), подкорректировать заполненные виды работ и загрузить обратно в модель.
+> Инструмент позволяет загрузить в модель все свойства из вкладки «SIGNAL» с их значениями из файла Excel. Например, можно экспортировать свойства SIGNAL через команду [«Экспорт S»](https://wiki.sgnl.pro/ru/tools/navis/export-import#export_s), подкорректировать заполненные виды работ и загрузить обратно в модель.
 {.is-info}
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Импорт S
 
 ![image-1688032357143.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXf99PB3Pet8NZiyzJBQvtzwazJ1xGktp5QCMkkvNONpyjrlGW26hDxiFtTXJdCGsPs5eP8kxJjKJbdtjcFZpsnFi8kQxoZGxB75TDq9LGTD_iKmM0pzeLWNLrOcThEeW8AVM4FIQWbGOroDKEEOuw?key=KD2AFX1X_Roj_sSOrILGEA)
 
-2\. Выберите Excel файл и нажмите “Открыть”
+2\. Выберите Excel файл и нажмите **«Открыть»**
 
 ![image-1683730399526.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcdVbYlIzlGXMRHROGqeGkgpEa8_gzIiR-JUV2zbyqvsvRxhd3Ms1mG8BHvT6NOHIlQqJIL8wMUnkLpeobrCI4925BuS2NAz0ArYhH9kH8WJjPvPBBeJrgwSVzPkpdutycuDG7kxZr9DdTrc-laKQ?key=KD2AFX1X_Roj_sSOrILGEA)
 
-3\. Будут добавлены или обновлены значения свойств элементов во вкладке “SIGNAL”
+3\. Будут добавлены или обновлены значения свойств элементов во вкладке «SIGNAL»
 
 ![image-1683730416161.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfk1blngtT4ZeAfVAkGjbCX-zOdA3lY1BrpUzjfxle-j_2cbkPPVZdw951iYIcySzVBxM7m1ytgt-hdHrVU2-RpzI-8ezkesXK04hctKelFw9pz6EGB6I9jUyLq8kFoKaG7tqSJaZHfGddd2Y77?key=KD2AFX1X_Roj_sSOrILGEA)
 
@@ -198,7 +198,7 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1688029692605.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeSboCvSDWJsRPpyD8DfLylK8E9mfKnVj1bs4ATHO2lynbPB7czKUaBZsveySW14b_VuJ7vuQUmIQkN76D-I8FQm-vDTshsSs0am4MuF0-1694IwzTk-mo4rqTP6YkBdJOZHNTyqtNxwzwO_lSV?key=HN--DieFzm94qLpYmm381Q)
 
-2\. В открывшемся окне выберите файл формата Excel и нажмите “Открыть”
+2\. В открывшемся окне выберите файл формата Excel и нажмите **«Открыть»**
 
 ![image-1688029717377.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeyw2-IX1hKqJOiSXh8zf7wPgZD_8SXPjXgHRqJfR4DE-v5ZWshW9vuQpZu-rngwl62Zd2HNK_WYgmeSoo2xCh2gnnL_HdXyBfkJuIaH2nF3SIjj2NXUS-xJ8vsgaYjXcMWVI9OIzD5Rax_51IBeQ?key=HN--DieFzm94qLpYmm381Q)
 
@@ -206,17 +206,17 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1688029735806.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfKxMtEODfg1cZ2U1qZ9FOjI0fxqfobBQ3y2xHtKrPqG7JIo3TBr7fFO6Wbx41LkOIR6DyMYpaEPyYKgGraA7YrgIwU1FQBDdUiT5kaCGr4lhQlxU7VYf9_ZusAtshLNBCYte51Zja029JTfJuZ4A?key=HN--DieFzm94qLpYmm381Q)
 
--   Первые три столбца (A,B,C) отвечают за свойства и их значения, по которым плагин будет искать элементы, в которые требуется вписать процент. Свойства записываются в виде “Категория-Свойство”. Не обязательно все три столбца могут быть заполнены.
+-   Первые три столбца (A,B,C) отвечают за свойства и их значения, по которым плагин будет искать элементы, в которые требуется вписать процент. Свойства записываются в виде «Категория-Свойство». Не обязательно все три столбца могут быть заполнены.
 
 ![image-1688029749243.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc11dseJn0Bl2xScET6Oqvj8ZJhf8hTl6Ub8r2JD31f6UZsyKbYAFz5xFTdnMqaqjsmR77FMb5xxwZzTX2k98ieR2F-2XK093uj6ythcWPSnuveaWFf9OWmeRGTiQt1yxFsrebVaX4uUIZvY8MF?key=HN--DieFzm94qLpYmm381Q)
 
--   В последующих столбцах указываются виды работ и процент выполнения. Данные значения плагин запишет в элементы. Если у вида работ отсутствует КОД , то указывается только наименование работы, например, Розеточная сеть. Если у работы присутствует КОД, то указывается так: КОД “пробел” - “пробел” НАИМЕНОВАНИЕ. (Например, 4.1.1 - Монтаж ОВ1).
+-   В последующих столбцах указываются виды работ и процент выполнения. Данные значения плагин запишет в элементы. Если у вида работ отсутствует КОД , то указывается только наименование работы, например, Розеточная сеть. Если у работы присутствует КОД, то указывается так: КОД «пробел» - «пробел» НАИМЕНОВАНИЕ. (Например, 4.1.1 - Монтаж ОВ1).
 
-3\. После импорта в свойствах элементов во вкладке “SIGNAL” появляется соответствующее свойство “P\_{Вид работы}”, а также значение процента выполненной работы
+3\. После импорта в свойствах элементов во вкладке «SIGNAL» появляется соответствующее свойство «P\_{Вид работы}», а также значение процента выполненной работы
 
 ![image-1688029773683.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXexk-syYlThmDK8ZJXLDUXLRa91MGrbdYpatTD5dJ8O2h9v8GrQrXsJ5SDFq-K6G0MP6m6MsnlKp7Hwk-JbOA6m8aLt_1PjG8cQnEPHGC6YWHwtnU1PiOs-vd8zDr3kuTWKVVl8BST5c8LogGwQyA?key=HN--DieFzm94qLpYmm381Q)
 
-4\. Для того чтобы раскрасить элементы по проценту воспользуйтесь инструментом [_“Раскрасить”_](https://wiki.sgnl.pro/ru/tools/navis/coloring#painting)
+4\. Для того чтобы раскрасить элементы по проценту воспользуйтесь инструментом [«Раскрасить»](https://wiki.sgnl.pro/ru/tools/navis/coloring#painting)
 
 ![image-1688029788328.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfbMj8BMK1d6LFnZ8BVbvnJYhKmLtFRTfqLuEI8AGaxqQxR3t3vgFLI0W8TUHxqsdqz1bFViVqMrs8-Ga2fegJP9QjsZkoH32vk4qMw4WjPeApLpvUJQU1JG3dlPg2nU7huikb04mRzVkEQ7-PUCg?key=HN--DieFzm94qLpYmm381Q)
 
@@ -229,20 +229,20 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 1\. Сперва создайте точки обзора в Navisworks. Для создания точки обзора необходимо выбрать место, где Вы хотите получить панорамное фото, и расположить свой вид в этом месте.
 
-> **Внимание!** Следует выровнять вид точно по вертикали с помощью команды "Выровнять камеру по вертикали". В противном случае, если камера не будет строго параллельна полу, при публикации в INSPECTION изображение сошьется некорректно.
+> **Внимание!** Следует выровнять вид точно по вертикали с помощью команды «Выровнять камеру по вертикали». В противном случае, если камера не будет строго параллельна полу, при публикации в INSPECTION изображение сошьется некорректно.
 {.is-warning}
 
 ![image-1690287893433.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdOE6P1ONM0VQ0jWuYR_xuelJCHcoBob-ozCuBn48C87IXKlTCWJhJV9woECgIVqAAjI7nbrmzrRVIi12RF1z2dWJUh7AAwZy2a6fIZKxc63Y0nVMx9Uc4rRyjkTY8Y2FmzWXnA1W6miht5laCLtQ?key=KyV5yw2WEWnh8F9TlW6UOw)
 
 После этого нужно сохранить точку обзора, дав ей соответствующее название. Рекомендуется соблюдать структуру дерева БЛОК-ЭТАЖ-ТОЧКА для автоматического сопоставления точек обзора с точками INSPECTION (см. пункт 4).
 
-2\. В [_настройках SIGNAL_](https://wiki.sgnl.pro/ru/tools/navis/settings#general) выберите проект, в который необходимо выгрузить панорамы 360
+2\. В [настройках SIGNAL](https://wiki.sgnl.pro/ru/tools/navis/settings#general) выберите проект, в который необходимо выгрузить панорамы 360
 
 ![image-1697611332210.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfjyXVFRlwO6XZvfvbk4wTiKUkIN0UHIqmtFxNgO7Bk4C3v29DTwMpNJ2f67y1jdGY7GllUBQSIjS2zfSL_HnB6XOa7Yn1T7gjE7QXs7bVxwi4EK83OQG1d6LiEMEc9ohDdqTYs1LUTIqNRSoTSbQ?key=KyV5yw2WEWnh8F9TlW6UOw)
 
 3\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Публикация Фото360
 
-4\. В открывшемся окне в левой части раскройте нужный план, а в правой части сопоставьте точку из INSPECTION с точкой обзора из Navisworks, выбрав последнюю из списка в столбце "Точка обзора".
+4\. В открывшемся окне в левой части раскройте нужный план, а в правой части сопоставьте точку из INSPECTION с точкой обзора из Navisworks, выбрав последнюю из списка в столбце «Точка обзора».
 
 Для автоматического сопоставления точек обзора с точками из INSPECTION нажмите ОПРЕДЕЛИТЬ вверху окна.
 
@@ -258,7 +258,7 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1697611394261.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfWOc_tOa_X6l6ieWV2bW-BVPD6Df3Bph0tW3Y3oPzNaQ4f38-iMWwPz6r2T7YGb-zI2QR3eLO4WBVIYTsBO7CE1g-QmrgxiNGnz6X4yVu-FYiAeEhk2BtdUe8cyHKBjxhvy7XT8ljWLqGugACO?key=KyV5yw2WEWnh8F9TlW6UOw)
 
-8\. Нажмите “Опубликовать” и дождитесь окончания загрузки фотографий в сервис INSPECTION
+8\. Нажмите **«Опубликовать»** и дождитесь окончания загрузки фотографий в сервис INSPECTION
 
 ### Экспорт Фото360 {#photo360_export}
 
@@ -267,7 +267,7 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 1\. Для создания точки обзора необходимо выбрать место, где Вы хотите получить панорамное фото, и расположить свой вид в этом месте.
 
-> **Внимание!** Следует выровнять вид точно по вертикали с помощью команды "Выровнять камеру по вертикали". В противном случае, если камера не будет строго параллельна полу, при публикации в INSPECTION изображение сошьется некорректно.
+> **Внимание!** Следует выровнять вид точно по вертикали с помощью команды «Выровнять камеру по вертикали». В противном случае, если камера не будет строго параллельна полу, при публикации в INSPECTION изображение сошьется некорректно.
 {.is-warning}
 
 ![image-1690287893433.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXful1WyKJ_4zN3hceUFRKoLdKy_Ih1Ed9k9LeZA0mZN6YCz7E2--eHzB4WgUuQkaL5_mLXUGkN7t81r9fuIjNwEfIac9kwklGSzZbWqc77pcpMtzvEDSKVgMDBWuYz7l8V6YNsdk_KrOPuGIdWyCQ?key=3tbzJ1qi-ZaW-pOGnn24Bg)
@@ -278,7 +278,7 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1683703522906.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfOV--Sbqye_EN6y1brAwH6THcAiSfeD-ANQgyzBuQwXjkP9uwHyaL0gonKyry4jsDwd22l__rGhy-VKzO1hVPmr_gMcOqSd5oHxmwuVf0Qe7ZVUzXUQt1j-JyxxuhP1-DCbC8sZyp4wy64Nr8W3w?key=3tbzJ1qi-ZaW-pOGnn24Bg)
 
-3\. Выберите необходимые точки обзора, укажите настройки освещения и разрешение фотографии. Нажмите “ОК”.
+3\. Выберите необходимые точки обзора, укажите настройки освещения и разрешение фотографии. Нажмите **«ОК»**.
 
 ![image-1690287874369.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdkbla0m3mNnuzfLm5RstcuDZUqc7sSRDffNrB294924kQpI4zdY96dyavSDuktmpahUC90DwquWInoRDwhrQpXv1dJ0SYQJq5fZBNPgWYBVCabZs4kk8k3raiVSOxWsuzH8vqygud2_YJqd6mbbg?key=3tbzJ1qi-ZaW-pOGnn24Bg)
 
@@ -297,7 +297,7 @@ dateCreated: 2025-09-21T11:51:01.935Z
 > Инструмент позволяет выгрузить в Excel стоимость объемов по видам работ.
 {.is-info}
 
-Требуется, чтобы в панели “Наборы” были созданы поисковые наборы по видам работ. Это можно сделать с помощью команды [_“Работы”_](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs) В самих видах работ должна быть заполнена “Расценка” по видам работ. ([_см. Виды работ_](https://wiki.sgnl.pro/ru/tools/navis/panel#jobs))
+Требуется, чтобы в панели «Наборы» были созданы поисковые наборы по видам работ. Это можно сделать с помощью команды [«Работы»](https://wiki.sgnl.pro/ru/tools/navis/search-sets#jobs) В самих видах работ должна быть заполнена «Расценка» по видам работ. ([см. Виды работ](https://wiki.sgnl.pro/ru/tools/navis/panel#jobs))
 
 1\. Нажмите на вкладке SIGNAL PRO на панели Экспорт | Импорт ➤ Бюджет
 
@@ -316,16 +316,16 @@ dateCreated: 2025-09-21T11:51:01.935Z
 
 ![image-1684412432686.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdOS0SLp8slQdvquw2tsD2P4MtW7dHstNlQiucu_clso6fG7QYRyp4OkKqmTgVOcyKbzNVLXIHJOmPFaWNR4nD_gN_7Vv6wPVdUvUa_qDOPcbGK8nHUNWuPhnxPKDfowgN4ThPLHX2auTiDdelq?key=8JcA12ShPt774T8o6GOrbw)
 
-2\. Откроется окно настройки отчета. Добавьте отчет, нажав "+"
-Заполните необходимые данные и нажмите “ЭКСПОРТ В PDF” и “ЭКСПОРТ В EXCEL”.
+2\. Откроется окно настройки отчета. Добавьте отчет, нажав **«+»**
+Заполните необходимые данные и нажмите **«ЭКСПОРТ В PDF»** и **«ЭКСПОРТ В EXCEL»**.
 
 ![image-1684412451395.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc2ht_O_30HGHv-ycZvNrT7GTVIydjJttaYVmQcnjQvz9jIu3w3K3JIyQpHUO8wCHHJ7Dg4pFB58Dl9M8WtrqJsop4tnph0qWWNkiGiFtpEkmNpSp2fTeTbHUjjR5uW0w7W5NdsRGZHPegG0d1n?key=8JcA12ShPt774T8o6GOrbw)
 
--   ***В строке “Статус”*** из выпадающего списка выберите статус элементов, по которому необходимо составить отчет: “Выполнено” или “Завершено”
--   ***В строке “Тип графика”*** из выпадающего списка выберите
+-   В строке **«Статус»** из выпадающего списка выберите статус элементов, по которому необходимо составить отчет: «Выполнено» или «Завершено»
+-   В строке **«Тип графика»** из выпадающего списка выберите
 -   Из выпадающего списка видов работ выберите работу, по которой необходимо составить отчет, и единицы измерения работ.
--   ***В строках “План: Начало” и ”План: Окончание”*** укажите границу плановых работ, а также укажите плановый объем работ.
--   Нажмите , чтобы проверить правильность составленного графика
+-   В строках **«План: Начало»** и **«План: Окончание»** укажите границу плановых работ, а также укажите плановый объем работ.
+-   Нажмите, чтобы проверить правильность составленного графика
 
 3\. В Excel будет выгружена таблица, а в PDF график с плановым и фактическим объемом работ
 

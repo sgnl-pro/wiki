@@ -18,7 +18,7 @@ dateCreated: 2025-09-18T13:42:30.202Z
 
 **Настройка карточки**
 
-Вставьте адрес страницы в поле URL и нажмите «Сохранить». Если формат адреса неверный, карточка покажет ошибку.
+Вставьте адрес страницы в поле URL и нажмите **«Сохранить»**. Если формат адреса неверный, карточка покажет ошибку.
 
 ![image-1719554083018.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcrpOUzn9Hq0aneP8zqIai7LM8LC8wYnqWU4MfFxA-O6IvKaTzWawdHlHryUy1x4r0RAIXehNsLABIff7WMQI5DYesEVMRHV6phX1clqaz5Nnm_k6zGLf9YG_jlqPNl40RUlIBXSt56VHGvu3LVZw?key=8c0YXLpx6avetSwh7IusKA)
 

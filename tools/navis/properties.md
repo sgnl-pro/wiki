@@ -21,13 +21,13 @@ dateCreated: 2025-09-21T11:57:03.438Z
 1\. Нажмите на вкладке SIGNAL на панели Свойства ➤ Копировать
 
 
-2\. Выберите слева из списка пару “Категория-Свойство” откуда будет копироваться значение свойства. Впишите справа пару “Категория-Свойство” куда будет копироваться значение свойства. Нажмите “ОК”.
+2\. Выберите слева из списка пару «Категория-Свойство» откуда будет копироваться значение свойства. Впишите справа пару «Категория-Свойство» куда будет копироваться значение свойства. Нажмите **«ОК»**.
 
 ![image-1683703639215.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXffPNkS2jaMP2NRH7grA165B_HgoYom32yLRO2idjs6GsdlQwxaTx1C-eJCvkiSMnNo22KEwOHuog-Ex_2m2iC45yVHHkE8R_H280FMpe15QQvSEEh6XLxV3heJqXOZC59xHkGN2OiXeMP_ZQSOWg?key=FunggUEiEdLck2XnZpDGBQ)
 
 ![image-1683703647367.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdHtzwi1hPInnzxBWmufs2n1qyFQIdn-ulBC9P9JlbQmHUTGL7wHg9QTSoaTnFWhLRg6bkEX9QipFrqkQg7G3LvXt4ShmeAwtm-4jF3R46bJuflRU2tTZ3MNYQVfvOrumnn40VQjDHfMjJOIjFd?key=FunggUEiEdLck2XnZpDGBQ)
 
--   **Переключатель “Создать ПН”** позволяет создать поисковые наборы
+-   Переключатель **«Создать ПН»** позволяет создать поисковые наборы
 
 3\. После копирования произойдет следующее:
 
@@ -44,17 +44,17 @@ dateCreated: 2025-09-21T11:57:03.438Z
 
 1\. Выберите элементы и нажмите на вкладке SIGNAL на панели Свойства ➤ Удалить
 
-2\. Выберите параметры SIGNAL, которые требуется удалить и нажмите “ОК”. Плагин удалит значения свойств и сами свойства.
+2\. Выберите параметры SIGNAL, которые требуется удалить и нажмите **«ОК»**. Плагин удалит значения свойств и сами свойства.
 
 ![image-1683703773937.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeNwLiOxDb2LHLcXopdTKMDmAx19S09AJIuFlO-ycYjeNffJSiPZIZVnqeS8BS5SuXkzLfx7coX2uD3MrmYLD3eSUOyx1b4TehpsAALz2JY737GTRbLItqtuKvKo2hPFMF-hkIfYzlp15L7-qONHQ?key=bf5wcfC5ZPUq7JWSSAFMKQ)
 
 ## Копировать из R {#copy_from_revit}
 
-> Инструмент используется для копирования S параметров согласования из вкладки “Объект” в вкладку “SIGNAL”, если присвоение статусов ([_закрытие работ_](https://wiki.sgnl.pro/ru/tools/revit/acceptance)) производилось в Revit.
+> Инструмент используется для копирования S параметров согласования из вкладки «Объект» в вкладку «SIGNAL», если присвоение статусов ([закрытие работ](https://wiki.sgnl.pro/ru/tools/revit/acceptance)) производилось в Revit.
 {.is-info}
 
 1\. Нажмите на вкладке SIGNAL на панели Свойства ➤ Копировать из R
 
-2\. В элементах, которым присвоены статусы, свойства*“S Completed”, “S Accepted” и “S Planned”, а также “S Work”, “S Unit”, “S Color”, “S Contractor”* из вкладки “Объект” скопируются в вкладку “SIGNAL”
+2\. В элементах, которым присвоены статусы, свойства*«S Completed», «S Accepted» и «S Planned», а также «S Work», «S Unit», «S Color», «S Contractor»* из вкладки «Объект» скопируются в вкладку «SIGNAL»
 
 ![image-1683289905105.png](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdZpnoNRIzJc1aMt6ACEobZoRGg5bdR3RGMRKI6-TSG3WkCIzK7iMOAHTiaXxDgnj64jfrYcljtZexOWFnRxEKmrCO_c2V6TSH13UZYPEixsiItfqqVWxYOWgH4Oop3Y3-vR0BjUElmvbLm-sCE?key=Hmk684qvnczX_w97ZRPBTg)  

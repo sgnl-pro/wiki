@@ -12,9 +12,9 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ## DOCS Backup {#backup}
 
-В SIGNAL DOCS возможно настроить резервное копирование файлов проекта на сервер компании. Для этого необходимо скачать [_клиент резервного копирования_](https://docs.sgnl.pro/s/i/e2f95796-0278-462c-930d-614f2d472c2f) и заполнить файл настроек.
+В SIGNAL DOCS возможно настроить резервное копирование файлов проекта на сервер компании. Для этого необходимо скачать [клиент резервного копирования](https://docs.sgnl.pro/s/i/e2f95796-0278-462c-930d-614f2d472c2f) и заполнить файл настроек.
 
-1.  Скачать [_клиент резервного копирования_](https://docs.sgnl.pro/s/i/e2f95796-0278-462c-930d-614f2d472c2f) и распаковать его в папку резервной копии.
+1.  Скачать [клиент резервного копирования](https://docs.sgnl.pro/s/i/e2f95796-0278-462c-930d-614f2d472c2f) и распаковать его в папку резервной копии.
 
 >Папка резервной копии должна располагаться на диске с достаточным объемом свободной памяти
 {.is-warning}
@@ -29,7 +29,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
   
   **1. ClientID и ClientSecret**
  Эти данные нужно получить в HUB во вкладке Настройки в графе Интеграции.
- Нажмите «Добавить», укажите название интеграции, необходимые права доступа (`scopes`), проекты и, при необходимости, срок действия. Выдавайте интеграции только те права и проекты, которые нужны для резервного копирования.
+ Нажмите **«Добавить»**, укажите название интеграции, необходимые права доступа (`scopes`), проекты и, при необходимости, срок действия. Выдавайте интеграции только те права и проекты, которые нужны для резервного копирования.
   
   ![chrome_0k2vfh3idp.png](/chrome_0k2vfh3idp.png)
 
@@ -46,7 +46,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
   Сам код можно скопировать в адресной строке браузера при открытии необходимого проекта.
   ![chrome_dn4xcdikna.png](/chrome_dn4xcdikna.png)
   
-  Код нужно вставить между скобками в графе "Projects":
+  Код нужно вставить между скобками в графе `Projects`:
   
 ![applicationframehost_sehcmyjhtu.png](/applicationframehost_sehcmyjhtu.png)
   
@@ -127,13 +127,13 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfA-jlQlniAW5fsdycAdj7244FidT5eI-xFV9EFKDGavP4l2jdGa7qFcI1SkrNpC-E_1anK54eYpWMt5kHjnxvoaUGPBUAMVswrf-2PspKfGA7SGjEk72coj1_AI3vo8g?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
 
-Затем можно перейти на 3й шаг настройки сценария Открытие и сохранение. Далее выбрать в поле Закрытие файла “Закрыть с сохранением как” и настроить публикацию либо в DOCS вместе с конвертацией Tangl, либо напрямую в Tangl (если не требуется публикация в DOCS)
+Затем можно перейти на 3й шаг настройки сценария Открытие и сохранение. Далее выбрать в поле Закрытие файла «Закрыть с сохранением как» и настроить публикацию либо в DOCS вместе с конвертацией Tangl, либо напрямую в Tangl (если не требуется публикация в DOCS)
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfF4lXcpNOU6YD-lRvXV9dsXG8wamVKPTnF4iddOjIpafnwHt0_CBiXvtps34mJ2u2JmLiR7okknRyWjCGB8h6oTgQmuqKDnxfD6en7eQLK6HY7eMvmk0ddRD1l0hRYeGc?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
 
 При публикации в DOCS будут браться данные об аккаунте Tangl из настроек DOCS для выбранного проекта в TOOLS.
 
-Затем вернитесь на вкладку Задания, установите сценарии для выбранных моделей и заполните дни недели и время в которое должна запускаться серверная обработка. Но изначально мы рекомендуем протестировать настройки вручную, нажав “Запустить задание”.
+Затем вернитесь на вкладку Задания, установите сценарии для выбранных моделей и заполните дни недели и время в которое должна запускаться серверная обработка. Но изначально мы рекомендуем протестировать настройки вручную, нажав **«Запустить задание»**.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdxp7iF-b60TojjGdFllT_a6A1MeyNrmWVlvY9vu6ydCEbun5SMD2tN-RubjqutdyKXp-LsbCoZ-aRKVUPIA8T_5cHmNDri8OrxvzqJTEvJvNAn7azXuZLByxi1GJScJcU?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
 
@@ -141,7 +141,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ### Публикация только в Tangl через серверную обработку {#publish_only_tangl}
 
-При публикации только в Tangl требуется заполнить поля доступов для Tangl клиента. Их можно взять со страницы [_https://auth.tangl.cloud/client\_api_](https://auth.tangl.cloud/client_api) или перейдя в шестеренке вверху в API.
+При публикации только в Tangl требуется заполнить поля доступов для Tangl клиента. Их можно взять со страницы [https://auth.tangl.cloud/client\_api](https://auth.tangl.cloud/client_api) или перейдя в шестеренке вверху в API.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfb4Lgf7EicLemR-tyXyjPWDc9wPCG2G6FMxSmc9bspVrsp4HQdTCK39eA172Y75t_L6o22-tUofyDowevnUKNWvsTJdhnK0PYZWSNU3XP5hZ2saVMk5qjHQLml_Qd0ng?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
 
@@ -157,7 +157,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXd4fHg_EFy0d0gcheE46pMepJ2AWQ8eQFXY-vFKEd_X7tTnLf7o13s-khpyBQ7gjRM7bII0NKGoV3gc5j9V6sO15QRBabCHBk8FwSAiQFeJ1EE3hWeLw53ydoOYyyTU0Uc?key=XUWJ4SKiaeLKMYM5NHZ2KA =70%x)
 
-Тут же можно проверить что все корректно введено нажав “Тест соединения”.
+Тут же можно проверить что все корректно введено нажав **«Тест соединения»**.
 
 Если все настроено корректно, вы увидите следующее сообщение:
 
@@ -191,7 +191,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 1. Скачаем файл службы для приложения, чтобы MinIO работало в фоновом режиме:
 
-   **wget** [**https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service**](https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service)
+   **wget** [https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service](https://raw.githubusercontent.com/minio/minio-service/master/linux-systemd/minio.service)
 
 1. Переместим скачанный файл в каталог служб:
 
@@ -261,7 +261,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ### Подключение SSL сертификата {#SSL}
 
-Вам необходимо заранее приобрести в специализированных центрах (например, [_https://www.reg.ru/_](https://www.reg.ru/))  коммерческий сертификат для доменного имени Вашего хранилища. Например, если адрес хранилища будет s3.YOURDOMAIN.RU, тогда сертификат необходим или непосредственно для адреса s3.YOURDOMAIN.RU, или сертификат домена типа WIldcard (\*.YOURDOMAIN.RU).
+Вам необходимо заранее приобрести в специализированных центрах (например, [https://www.reg.ru/](https://www.reg.ru/))  коммерческий сертификат для доменного имени Вашего хранилища. Например, если адрес хранилища будет s3.YOURDOMAIN.RU, тогда сертификат необходим или непосредственно для адреса s3.YOURDOMAIN.RU, или сертификат домена типа WIldcard (\*.YOURDOMAIN.RU).
 
 Сохраните сертификат и закрытый ключ в двух файлах:
 
@@ -272,7 +272,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ### Настройка MinIO {#settings_MinIO}
 
-После запуска Minio вы можете перейти в веб-интерфейс хранилища. Для этого откройте браузер и перейдите по адресу: [_https://localhost:9090_](https://localhost:9090/)
+После запуска Minio вы можете перейти в веб-интерфейс хранилища. Для этого откройте браузер и перейдите по адресу: [https://localhost:9090](https://localhost:9090/)
 
 Введите имя и пароль суперпользователя, которые указали при настройке MinIO.
 
@@ -336,11 +336,11 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 Создайте пользователя Windows (или Active Directory) от имени которого будете запускать приложение MinIO. Например, CONTOSO\\minio.
 
-Добавьте созданную учетную запись (пользователя) в локальную группу “Администраторы” на сервере, где будет работать приложение MinIO.
+Добавьте созданную учетную запись (пользователя) в локальную группу «Администраторы» на сервере, где будет работать приложение MinIO.
 
 Подключитесь к удаленному рабочему столу пользователя CONTOSO\\minio на этом сервере.
 
-Перейдите на официальный сайт Minio ([_https://min.io/download_](https://min.io/download)), выберите версию для Windows и скачайте файл minio.exe.
+Перейдите на официальный сайт Minio ([https://min.io/download](https://min.io/download)), выберите версию для Windows и скачайте файл minio.exe.
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfBaSAtl26r-6-_CMf__rZFT_1hV3zIHGvdnhMjKgXvGEjui7mOMpPrrSrVzbuHlBT7gnhlEoovUc-MjFHePvma6dg1leU6petFzEUl8d4ME5Z1WG7AWSZUyRHkX5-DHvgZDmUsOlgNrADxyvh0KA?key=EY_Ajf-Vc1Arr0LG5cmV9g =70%x)
 
@@ -383,7 +383,7 @@ dateCreated: 2025-09-09T15:46:40.736Z
 
 ### Подключение SSL сертификата {#connect_SSL}
 
-Вам необходимо заранее приобрести в специализированных центрах (например, [_https://www.reg.ru/_](https://www.reg.ru/))  коммерческий сертификат для доменного имени Вашего хранилища. Например, если адрес хранилища будет s3.YOURDOMAIN.RU, тогда сертификат необходим или непосредственно для адреса s3.YOURDOMAIN.RU, или сертификат домена типа WIldcard (\*.YOURDOMAIN.RU).
+Вам необходимо заранее приобрести в специализированных центрах (например, [https://www.reg.ru/](https://www.reg.ru/))  коммерческий сертификат для доменного имени Вашего хранилища. Например, если адрес хранилища будет s3.YOURDOMAIN.RU, тогда сертификат необходим или непосредственно для адреса s3.YOURDOMAIN.RU, или сертификат домена типа WIldcard (\*.YOURDOMAIN.RU).
 
 Сохраните сертификат и закрытый ключ в двух файлах:
 
@@ -405,7 +405,7 @@ mkdir C:\\Users\\minio\\.minio\\certs
 
 ### Настройка MinIO {#tuning_minIO}
 
-После запуска Minio вы можете перейти в веб-интерфейс хранилища. Для этого откройте браузер и перейдите по адресу: [_https://localhost:9090_](https://localhost:9090/)
+После запуска Minio вы можете перейти в веб-интерфейс хранилища. Для этого откройте браузер и перейдите по адресу: [https://localhost:9090](https://localhost:9090/)
 
 Введите имя и пароль суперпользователя, которые указали при настройке MinIO.
 
@@ -459,41 +459,41 @@ mkdir C:\\Users\\minio\\.minio\\certs
 
 ## Настройка AD FS {#Settings_AD_FS}
 
-> *Подключение Active Directory к SIGNAL HUB позволяет связать корпоративную структуру учетных записей с сервисом и обеспечить управляемый доступ пользователей к функциональности HUB. Это дает несколько практических преимуществ. Например пользователи могут входить в SIGNAL HUB под корпоративными учетными данными, без создания отдельных логинов и паролей.*
+> Подключение Active Directory к SIGNAL HUB позволяет связать корпоративную структуру учетных записей с сервисом и обеспечить управляемый доступ пользователей к функциональности HUB. Это дает несколько практических преимуществ. Например пользователи могут входить в SIGNAL HUB под корпоративными учетными данными, без создания отдельных логинов и паролей.
   
   1. Создайте группу (Application Group → Add Application Group).
   
 ![chrome_ur7cd3vdvw.png](/chrome_ur7cd3vdvw.png)
-  2. Укажите имя, например «Signal», выберите тип «Server application» и нажмите «Next».
+  2. Укажите имя, например «Signal», выберите тип **«Server application»** и нажмите **«Next»**.
   
   ![chrome_rqes3si0dc.png](/chrome_rqes3si0dc.png)
   3. Сохраните значение «Client Identifier». В поле «Redirect URI» укажите адрес возврата (`Return URL`) из **«Настройки» → «AD и SSO»** в HUB.
   
 ![chrome_gz0xeviuyv.png](/chrome_gz0xeviuyv.png)
 ![chrome_miasscv5ho.png](/chrome_miasscv5ho.png)
-  4. Включите «Generate a shared secret» и сохраните полученное значение.
+  4. Включите **«Generate a shared secret»** и сохраните полученное значение.
   
   ![chrome_miasscv5ho.png](/chrome_miasscv5ho.png)
-  5. Проверьте конфигурацию и нажмите «Next».
+  5. Проверьте конфигурацию и нажмите **«Next»**.
   
   ![chrome_miasscv5ho.png](/chrome_miasscv5ho.png)
   ![chrome_ppfc1vtlmb.png](/chrome_ppfc1vtlmb.png)
-  6. Выберите созданный объект и откройте «Properties» → «Add application». Укажите тип «Web API».
+  6. Выберите созданный объект и откройте **«Properties»** → **«Add application»**. Укажите тип «Web API».
   
   ![chrome_qtg8ww1cgp.png](/chrome_qtg8ww1cgp.png)
   7. В поле «Identifier» укажите сохранённый «Client Identifier».
   
   ![chrome_niq1ll4veq.png](/chrome_niq1ll4veq.png)
-  8. На этапе «Access Control Policy» выберите «Permit everyone».
+  8. На этапе «Access Control Policy» выберите **«Permit everyone»**.
   
   ![chrome_upxsrbcvin.png](/chrome_upxsrbcvin.png)
-  9. В разделе «Permitted scopes» выберите «allatclaims» и «openid».
+  9. В разделе «Permitted scopes» выберите **«allatclaims»** и **«openid»**.
   
   ![chrome_r3jvrjlqpi.png](/chrome_r3jvrjlqpi.png)
   10. Проверьте настройки и завершите конфигурацию.
   
   11. Для работы авторизации нужны данные о пользователе, для чего необходимо настроить их передачу в токене OpenID.
-Выберите созданное «Web API», нажмите «Edit» и перейдите на вкладку «Issuance Transform Rules». Нажмите «Add Rule…», затем «Next».
+Выберите созданное «Web API», нажмите **«Edit»** и перейдите на вкладку **«Issuance Transform Rules»**. Нажмите **«Add Rule…»**, затем «Next».
   
 ![chrome_qllzldi601.png](/chrome_qllzldi601.png)
   12. В поле «Attribute store» укажите «Active Directory».
