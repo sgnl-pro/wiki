@@ -136,12 +136,12 @@ dateCreated: 2025-09-12T13:32:58.722Z
 
 **Подготовка и чтение одного планового отчёта**
 
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 16px 0;">
-<div style="border: 1px solid #90CAF9; border-radius: 5px; padding: 12px 16px;"><strong>Управление</strong><br>Создать и заполнить отчёт</div>
+<div>
+<div><strong>Управление</strong><br>Создать и заполнить отчёт</div>
 <span aria-hidden="true">→</span>
-<div style="border: 1px solid #90CAF9; border-radius: 5px; padding: 12px 16px;"><strong>Публикация</strong><br>Открыть отчёт читателям</div>
+<div><strong>Публикация</strong><br>Открыть отчёт читателям</div>
 <span aria-hidden="true">→</span>
-<div style="border: 1px solid #90CAF9; border-radius: 5px; padding: 12px 16px;"><strong>Отчёт</strong><br>Смотреть результат и выбирать дату</div>
+<div><strong>Отчёт</strong><br>Смотреть результат и выбирать дату</div>
 </div>
 
 **«Привязка» подключается при необходимости:** Google Таблица или XLSX из DOCS → синхронизация → заполнение карточек этого же отчёта. Публикация выполняется в «Управлении»; отдельная копия карточек при этом не создаётся.

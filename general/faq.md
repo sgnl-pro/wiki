@@ -80,12 +80,12 @@ dateCreated: 2025-09-12T09:34:38.591Z
   
 | Обозначение | Результат фильтрации |
 |-------------|----------------------|
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">1</span></div> | Файлы, загруженные за предыдущий день |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">7</span></div> | Файлы, загруженные за предыдущую неделю |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">DOCX</span></div> | Файлы форматов `.docx`, `.doc`, `.xls`, `.xlsx`, `.txt`, `.pptx`, `.ppt` |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">PDF</span></div> | Файлы форматов `.pdf`, `.xps` |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">JPG</span></div> | Файлы форматов `.jpg`, `.jpeg`, `.png`, `.gif`, `.avif`, `.apng`, `.webp`, `.ai`, `.psd`, `.cdr`, `.svg`, `.avi`, `.mpeg`, `.mpg`, `.mp2`, `.m2v`, `.m4v`, `.mp4`, `.mpeg`, `.mpe`, `.mpv`, `.vob`, `.mkv`, `.webm` |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">CAD</span></div> | Файлы форматов `.cad`, `.dwg`, `.rvt`, `.rfa`, `.rte`, `.nwc`, `.nwd`, `.dwf`, `.dxf`, `.dgn`, `.rvn`, `.fbx`, `.3ds`, `.3dm`, `.skp`, `.rng`, `.pln`, `.obj`, `.dae`, `.nwf`, `.dfx`, `.stl`, `.ifc` |
+| 1 | Файлы, загруженные за предыдущий день |
+| 7 | Файлы, загруженные за предыдущую неделю |
+| DOCX | Файлы форматов `.docx`, `.doc`, `.xls`, `.xlsx`, `.txt`, `.pptx`, `.ppt` |
+| PDF | Файлы форматов `.pdf`, `.xps` |
+| JPG | Файлы форматов `.jpg`, `.jpeg`, `.png`, `.gif`, `.avif`, `.apng`, `.webp`, `.ai`, `.psd`, `.cdr`, `.svg`, `.avi`, `.mpeg`, `.mpg`, `.mp2`, `.m2v`, `.m4v`, `.mp4`, `.mpeg`, `.mpe`, `.mpv`, `.vob`, `.mkv`, `.webm` |
+| CAD | Файлы форматов `.cad`, `.dwg`, `.rvt`, `.rfa`, `.rte`, `.nwc`, `.nwd`, `.dwf`, `.dxf`, `.dgn`, `.rvn`, `.fbx`, `.3ds`, `.3dm`, `.skp`, `.rng`, `.pln`, `.obj`, `.dae`, `.nwf`, `.dfx`, `.stl`, `.ifc` |
 
 У файлов будет указан путь до папки, чтобы сразу оказаться в нужном разделе:
   
@@ -192,11 +192,11 @@ dateCreated: 2025-09-12T09:34:38.591Z
   
 | Обозначение | Результат фильтрации |
 |-------------|----------------------|
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">Выдано мной</span></div> | Замечания, автором которых вы являетесь |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">На мне</span></div> | Замечания, в которых вы указаны как ответственный |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">Просрочено</span></div> | Замечания, у которых прошла дата устранения |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">1</span></div> | Замечания, дата устранения которых заканчивается завтра
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">3</span></div> | Замечания, дата устранения которых заканчивается через 3 дня |
+| Выдано мной | Замечания, автором которых вы являетесь |
+| На мне | Замечания, в которых вы указаны как ответственный |
+| Просрочено | Замечания, у которых прошла дата устранения |
+| 1 | Замечания, дата устранения которых заканчивается завтра
+| 3 | Замечания, дата устранения которых заканчивается через 3 дня |
  
 Также вы можете воспользоваться расширенными фильтрами в правом верхнем углу. Откроется панель с фильтрами по статусу, ответственным, названию файла, датам и другим свойствам. Например для фильтрации всех замечаний, назначенных на себя, можно выбрать фильтр по ответственному и указать свою учетную запись:
   
@@ -247,10 +247,10 @@ dateCreated: 2025-09-12T09:34:38.591Z
   
 | Обозначение | Результат фильтрации |
 |-------------|----------------------|
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">Роли проекта</span></div> | Согласования, ответственными за которые являются пользователи с одной из выбранных ролей |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">На мне</span></div> | Согласования, в которых вы указаны как ответственный |
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">1</span></div> | Согласования, начатые сегодня или вчера
-| <div style="text-align: center;"><span style="background: #ECF0F3; color: #44AEDE; padding: 6px 20px; border-radius: 20px; font-weight: 800; display: inline-block;">7</span></div> | Согласования, начатые за последнюю неделю |
+| Роли проекта | Согласования, ответственными за которые являются пользователи с одной из выбранных ролей |
+| На мне | Согласования, в которых вы указаны как ответственный |
+| 1 | Согласования, начатые сегодня или вчера
+| 7 | Согласования, начатые за последнюю неделю |
  
 Также вы можете воспользоваться расширенными фильтрами в правом верхнем углу. Откроется панель с фильтрами по статусу, ответственным, типам, датам и другим свойствам.
   
